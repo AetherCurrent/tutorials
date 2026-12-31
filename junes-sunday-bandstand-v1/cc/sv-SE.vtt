@@ -1,0 +1,494 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.720
+Guide · Förr besökte man en elektronisk anslagstavla
+
+00:00:03.720 --> 00:00:07.360
+Guide · genom att ringa upp en annan dator på telefon.
+
+00:00:07.360 --> 00:00:12.800
+[Ett modem kopplar upp sig.]
+
+00:00:12.800 --> 00:00:14.240
+June · Är det trasigt?
+
+00:00:14.240 --> 00:00:17.200
+Mina · Nej, vännen. Det kopplar upp sig.
+
+00:00:17.200 --> 00:00:18.520
+June · Gör det ont?
+
+00:00:18.520 --> 00:00:22.760
+Mina · Bara om någon lyfter luren där nere.
+
+00:00:22.760 --> 00:00:24.800
+June · Får vi höra igen?
+
+00:00:24.800 --> 00:00:25.920
+Mina · Varför?
+
+00:00:25.920 --> 00:00:28.000
+June · Jag tror de grälar.
+
+00:00:28.000 --> 00:00:30.600
+[Modemen försöker igen.]
+
+00:00:30.760 --> 00:00:34.640
+Guide · Därifrån kommer namnet BBS.
+
+00:00:34.640 --> 00:00:37.000
+Guide · Bulletin Board System, en elektronisk anslagstavla.
+
+00:00:37.000 --> 00:00:42.120
+Guide · I dag är Aethers BBS en webbserver på din egen dator.
+
+00:00:42.120 --> 00:00:45.960
+Guide · Så länge datorn är på och tavlan är online
+
+00:00:45.960 --> 00:00:48.800
+Guide · kan dina vänner hälsa på i en webbläsare.
+
+00:00:48.800 --> 00:00:52.320
+Mina · Ska vi lägga ut vår efter maten?
+
+00:00:52.320 --> 00:00:54.800
+June · Kan vi behålla ljudet?
+
+00:00:55.020 --> 00:01:00.240
+Tom · Hon är mitt barnbarn. Jag får familjepris. Två kakor och en stol.
+
+00:01:00.820 --> 00:01:06.840
+Guide · Det är Tom. Han hjälper sitt barnbarn June att lägga ut sin första konsert på nätet.
+
+00:01:07.420 --> 00:01:13.640
+Guide · Klicka på det röda häftstiftet längst ner. Här redigerar du din BBS.
+
+00:01:14.220 --> 00:01:20.240
+Guide · Listan till vänster är din, liksom verktygen nedanför och cellernas kanter.
+
+00:01:20.820 --> 00:01:26.340
+Guide · Besökarna ser inget av det. Vi tittar på skillnaden i bildspelet.
+
+00:01:26.920 --> 00:01:32.840
+Guide · Klicka på namnet. Till höger ser du var rubriken och bilderna ska vara.
+
+00:01:33.420 --> 00:01:39.640
+Tom · Ser du ögat bredvid sidan? Klicka på det. Där! Precis vad jag letade efter.
+
+00:01:40.320 --> 00:01:45.740
+Guide · Klicka igen för att få tillbaka verktygen.
+
+00:01:46.320 --> 00:01:52.240
+Guide · Under dem finns en stor grön knapp med en pil utåt. Det är View site.
+
+00:01:52.820 --> 00:01:58.640
+Guide · Den öppnar ytterdörren. Sidan med guldstjärnan är den första man ser.
+
+00:01:59.220 --> 00:02:04.440
+Guide · Klicka på häftstiftet igen. Tillbaka vid arbetsbordet gör vi en sida.
+
+00:02:04.950 --> 00:02:09.900
+Guide · Öppna Site settings i din BBS. Ge webbplatsen en titel,
+
+00:02:10.050 --> 00:02:14.850
+Guide · välj visningsnamn och skriv en kort beskrivning. Välj sedan Apply.
+
+00:02:15.420 --> 00:02:21.340
+Guide · Vi gör en konsertsida från grunden. Leta efter Site överst i listan till vänster.
+
+00:02:21.920 --> 00:02:27.440
+Guide · Klicka på bladet med ett plus. Skriv Sunday concert under Page name.
+
+00:02:28.020 --> 00:02:34.240
+Guide · Två rader och två kolumner. Välj Apply. Nu har vi fyra rutor.
+
+00:02:34.820 --> 00:02:41.340
+Guide · Fältet är sidhuvudet, skilt från de fyra cellerna. Där sätter vi Junes namn.
+
+00:02:41.920 --> 00:02:48.140
+Guide · Klicka mitt i fältet. Här redigerar du sidhuvudet. Exemplet har bild, rubrik och länkar.
+
+00:02:48.720 --> 00:02:54.440
+Guide · Öppna listan uppe till vänster i panelen. Välj New header så bevaras exemplet.
+
+00:02:55.020 --> 00:03:01.040
+Guide · Kalla det Willowbank. Så hittar vi det i listan. Publiken ser inte det namnet.
+
+00:03:01.620 --> 00:03:07.740
+Guide · Vi avsätter 15 procent av skärmen. Välj Apply för att skapa ett tomt fält.
+
+00:03:08.320 --> 00:03:14.940
+Guide · Klicka där och skriv June’s Sunday Bandstand. Det är vad besökarna får se.
+
+00:03:15.520 --> 00:03:21.640
+Guide · Markera texten. Öppna typsnittsmenyn överst. Jag väljer Georgia, 24 punkter, och klickar på OK.
+
+00:03:22.220 --> 00:03:28.240
+Guide · Välj Apply under rubriken. På sidan står det nu Current Header, Willowbank.
+
+00:03:28.820 --> 00:03:34.940
+Guide · Rubriken syns när vi öppnar webbplatsen. Under den finns alla fyra celler kvar.
+
+00:03:35.520 --> 00:03:41.540
+Guide · Klicka i cellen uppe till vänster. Den blå ramen visar precis vilken cell du ändrar.
+
+00:03:42.120 --> 00:03:48.240
+Guide · Välj landskapsbilden bland verktygen. Vi tar en sjö ur bildbiblioteket.
+
+00:03:48.820 --> 00:03:54.940
+Guide · Klicka i den tomma cellen till höger för programmet. Se att ramen följer med.
+
+00:03:55.520 --> 00:04:01.540
+Guide · En tom cell börjar med textverktyget T. Skriv platsen och sedan en tid per rad.
+
+00:04:02.120 --> 00:04:08.240
+Guide · Ljudprov kvart i två. June spelar klockan två. Picknicken börjar halv tre.
+
+00:04:08.820 --> 00:04:15.040
+Guide · Klicka i nästa cell för att avsluta. Bilden ligger kvar till vänster och programmet till höger.
+
+00:04:15.620 --> 00:04:21.740
+Guide · Nu nere till vänster. June har en lapp till gästerna. Förra året fick vi dela på locket.
+
+00:04:22.320 --> 00:04:28.640
+Guide · Vi sätter ett annat foto mitt emot lappen. Klicka först i den tomma cellen nere till höger.
+
+00:04:29.220 --> 00:04:36.040
+Guide · Klicka på bildverktyget. Öppna bildlistan överst och välj Forest sunlight.
+
+00:04:36.620 --> 00:04:42.740
+Guide · Vi kollar. Klicka på ögat vid Sunday concert. Alla fyra cellerna gör sitt jobb.
+
+00:04:43.320 --> 00:04:50.040
+Guide · I den här versionen lämnar förhandsvisningen en lucka i stället för rubriken. Kolla även webbplatsen.
+
+00:04:50.620 --> 00:04:56.840
+Guide · Klicka på ögat för att redigera och på stjärnan vid Sunday concert. Guldstjärnan anger startsidan.
+
+00:04:57.420 --> 00:05:03.640
+Guide · Välj View site. Där är rubriken över båda raderna. Verktygen är borta.
+
+00:05:04.220 --> 00:05:09.940
+Guide · Via häftstiftet kan du ändra vilken cell som helst utan att göra om sidhuvudet.
+
+00:05:10.520 --> 00:05:16.740
+Guide · Ramen runt sidan syns bara i redigeraren. Titta uppe till höger för att dela webbplatsen.
+
+00:05:17.320 --> 00:05:23.440
+Guide · En överstruken mikrofon betyder att tavlan är offline. Det är webbplatsens strömbrytare.
+
+00:05:24.020 --> 00:05:29.840
+Guide · Klicka en gång för att sända. Vänta på den röda mikrofonen. Nu är vi online.
+
+00:05:30.420 --> 00:05:36.240
+Guide · Låt datorn vara på med Aether igång. Det är här sidorna finns.
+
+00:05:36.820 --> 00:05:43.140
+Guide · Klicka på View site. Titta på det långa adressfältet längst ner i fönstret.
+
+00:05:43.720 --> 00:05:49.640
+Guide · Vi har dolt vår adress för inspelningen. Din finns där, klar att kopiera.
+
+00:05:50.220 --> 00:05:55.840
+Guide · Ett knep. Ett vänsterklick tömmer fältet för en ny adress.
+
+00:05:56.420 --> 00:06:02.740
+Guide · Högerklicka därför medan adressen syns. Välj Select All i menyn.
+
+00:06:03.320 --> 00:06:08.740
+Guide · När hela adressen är markerad, håll ner Ctrl och tryck på C. Där har du länken.
+
+00:06:09.320 --> 00:06:16.040
+Guide · Öppna Chrome eller en annan webbläsare. Klistra in med Ctrl+V i adressfältet och tryck på Enter.
+
+00:06:16.620 --> 00:06:22.640
+Guide · Vänner kan öppna länken på mobilen utan att installera Aether.
+
+00:06:23.220 --> 00:06:29.340
+Guide · En gratis webbplats har en unik adress. De till synes slumpmässiga tecknen identifierar värddatorn.
+
+00:06:29.920 --> 00:06:36.640
+Guide · De ingår i adressen. Ta med dem när du delar den. Titeln kan ändras utan att länken ändras.
+
+00:06:37.220 --> 00:06:43.440
+Guide · Med Premium kan du välja ett ledigt namn som är lätt att minnas. Junes gratisadress fungerar som den är.
+
+00:06:44.020 --> 00:06:50.340
+Guide · För att stänga webbplatsen, gå tillbaka till redigeraren, klicka på den röda mikrofonen och välj Apply.
+
+00:06:50.920 --> 00:06:57.040
+Guide · Lämna gärna ett meddelande under öppettiderna. Klicka på den överstrukna mikrofonen för att öppna igen.
+
+00:06:57.620 --> 00:07:03.440
+Guide · Välj Slideshows till vänster. Klicka direkt på fotot i rutnätet.
+
+00:07:04.020 --> 00:07:10.040
+Guide · Ge det en titel. Seconds per photo anger hur länge varje foto visas.
+
+00:07:10.620 --> 00:07:16.240
+Guide · Välj Coastal sunset i listan. Ovanför ser du bilden, titeln och en rad om kusten.
+
+00:07:16.820 --> 00:07:23.640
+Guide · Välj Add item för att lägga till ett foto. Välj bild och skriv en egen bildtext.
+
+00:07:24.220 --> 00:07:30.440
+Guide · Ordna bilderna med Move up och Move down. Välj Apply för att spara.
+
+00:07:31.020 --> 00:07:37.340
+Guide · Jag avbryter för att bevara exemplet. Klicka på ögat och sedan på Play i bilden.
+
+00:07:37.920 --> 00:07:43.740
+Guide · Bildspelet visas i helskärm. Klicka på krysset uppe till höger för att gå tillbaka.
+
+00:07:44.320 --> 00:07:50.240
+Guide · June vill att publiken ska få bestämma fortsättningen. Öppna Interactive stories.
+
+00:07:50.820 --> 00:07:56.540
+Guide · Klicka på texten i rutnätet. Varje avsnitt har ett namn. Här är Start.
+
+00:07:57.120 --> 00:08:03.440
+Guide · Vi tar en av Junes idéer. Klicka på Add item. Vi kallar avsnittet Bandstand.
+
+00:08:04.020 --> 00:08:10.640
+Guide · I texten hör June en melodi från dammen. En anka har morfars triangel.
+
+00:08:11.220 --> 00:08:17.040
+Guide · Skriv två inledande hakparenteser och de ord läsaren ska se.
+
+00:08:17.620 --> 00:08:23.540
+Guide · Follow the music, följ musiken. Sedan ett bindestreck, ett större än-tecken och målets namn.
+
+00:08:24.120 --> 00:08:30.140
+Guide · Vi tar Song ur listan. Avsluta med två hakparenteser. Det är ett val.
+
+00:08:30.720 --> 00:08:37.240
+Guide · Länka också till Bandstand i ett tidigare avsnitt. Hur ska man annars komma dit?
+
+00:08:37.820 --> 00:08:43.940
+Guide · Apply sparar ditt arbete. Jag avbryter utkastet och visar originalberättelsen.
+
+00:08:44.520 --> 00:08:50.540
+Guide · Klicka på ögat. Ser du de två understrukna valen? Vi söker en ledtråd. Nu är vi ute.
+
+00:08:51.120 --> 00:08:57.340
+Guide · Välj FAQ. Klicka bland frågorna till höger för att öppna hela listan.
+
+00:08:57.920 --> 00:09:03.540
+Guide · Välj en fråga för att se svaret. Klicka på Add item för ett nytt par.
+
+00:09:04.120 --> 00:09:10.340
+Guide · Överst, var ses vi till Junes konsert? Under det, vi ses vid pilträdet.
+
+00:09:10.920 --> 00:09:17.140
+Guide · Välj Apply. Klicka på ögat, rulla längst ner och öppna den nya frågan. Där är svaret.
+
+00:09:17.720 --> 00:09:23.740
+Guide · News är annorlunda. Vill du skriva ner vad som hänt varje vecka? Det är en blogg.
+
+00:09:24.320 --> 00:09:30.240
+Guide · Pennan överst öppnar redigeraren. Välj New i listan för ett privat utkast.
+
+00:09:30.820 --> 00:09:36.740
+Guide · Kolla datum och tid. Ge inlägget en kort titel. Junes heter The Piccolo Arrived Early.
+
+00:09:37.320 --> 00:09:43.940
+Guide · Skriv i det stora fältet nedanför. Knapparna ovanför lägger till bild, film eller ljud.
+
+00:09:44.520 --> 00:09:50.140
+Guide · Samla inlägg med hashtaggar. Disketten sparar utkastet. Leta efter Draft saved.
+
+00:09:50.720 --> 00:09:56.640
+Guide · Publish är ett eget steg. Använd det först när alla får läsa inlägget.
+
+00:09:57.220 --> 00:10:03.140
+Guide · Vi provar med siffror. Leta efter Charts nära listans början. Klicka i första stora cellen.
+
+00:10:03.720 --> 00:10:09.740
+Guide · Även om cellen ser tom ut i redigeraren öppnar ett klick Chart view options.
+
+00:10:10.320 --> 00:10:16.340
+Guide · Välj en CSV-fil med rader av siffror. Vi tar exemplet Monthly visitors.
+
+00:10:16.920 --> 00:10:22.940
+Guide · Öppna Chart type. Ett stapeldiagram gör det lätt att jämföra månader.
+
+00:10:23.520 --> 00:10:29.040
+Guide · Show values visar talen vid staplarna. Show legend förklarar färgerna.
+
+00:10:29.620 --> 00:10:35.340
+Guide · Välj Apply och klicka på ögat. Samma tal visas som staplar och nedanför som tårtbitar.
+
+00:10:35.950 --> 00:10:39.610
+Guide · Tom har redan gjort en liten webbsida.
+
+00:10:39.810 --> 00:10:44.610
+Guide · Där är vykortet. Och äntligen tiden för valsen.
+
+00:10:45.400 --> 00:10:48.560
+Guide · Mina har till och med lagt ut repetitionen.
+
+00:10:49.560 --> 00:10:53.340
+Mina · Nu tillsammans på tre. Redo?
+
+00:10:53.400 --> 00:10:55.130
+Mina · Och ett…
+
+00:10:55.150 --> 00:10:56.850
+[En mes ropar.]
+
+00:10:57.010 --> 00:10:58.570
+June · Han hann före!
+
+00:10:58.760 --> 00:11:01.110
+Mina · Nästan till två.
+
+00:11:01.900 --> 00:11:04.790
+Guide · Piccolaflöjtisten har en egen provspelning.
+
+00:11:05.490 --> 00:11:09.240
+[En mes ropar och flyger iväg.]
+
+00:11:09.750 --> 00:11:11.860
+Guide · Och morfar har ritat en karta.
+
+00:11:12.440 --> 00:11:17.490
+Guide · June har lagt till en checklista. Förra året tog ingen med muggar.
+
+00:11:18.240 --> 00:11:23.540
+Guide · Toms Premium-konto täcker upp till fem datorer, hans egen inräknad.
+
+00:11:24.190 --> 00:11:29.390
+Guide · Då finns plats för fyra vänner. Mina kan vara med utan extra kostnad.
+
+00:11:30.290 --> 00:11:34.890
+Guide · Öppna Settings. Välj Manage Registration och sedan Manage computers.
+
+00:11:35.540 --> 00:11:39.740
+Guide · Varje rad är en dator. Tom använder den första.
+
+00:11:40.190 --> 00:11:44.740
+Guide · Mina ger honom sitt Aether-ID eller mejladressen hon registrerade sig med.
+
+00:11:45.190 --> 00:11:50.640
+Guide · Tom fyller i den här, väljer Find computers och kontrollerar datornamnet.
+
+00:11:51.090 --> 00:11:56.440
+Guide · Markera rätt rad för en tillgänglig dator och välj Add selected.
+
+00:11:57.040 --> 00:12:01.690
+Guide · Mina behåller sin dator. Tom behåller räkningen.
+
+00:12:02.580 --> 00:12:07.800
+Tom · Så. Muggarna, stolarna och triangeln är med. Vad har jag glömt?
+
+00:12:08.380 --> 00:12:12.600
+Tom · Visst ja. Mitt barnbarn. June! Vi kommer för sent!
+
+00:12:13.670 --> 00:12:17.040
+Guide · De kom fram till parken. Vill du se hur konserten gick?
+
+00:12:17.620 --> 00:12:23.140
+Guide · Nu besöker vi Junes webbplats. Titta längst ner på sidan, precis i mitten.
+
+00:12:23.720 --> 00:12:28.740
+Guide · Klicka på anteckningsboken för att öppna bloggen. Senaste inlägget är A Day in the Park.
+
+00:12:29.320 --> 00:12:35.040
+Guide · Sök efter äldre berättelser med några ord i sökfältet eller välj ett snävare datumintervall.
+
+00:12:35.620 --> 00:12:41.340
+Guide · Ser du ordet park med en fyrkant framför? Klicka på #park för fler berättelser om samma sak.
+
+00:12:41.920 --> 00:12:47.240
+Guide · Än så länge finns bara en. Du ser titel, datum och ett smakprov.
+
+00:12:47.820 --> 00:12:53.340
+Guide · Klicka på titeln för hela berättelsen. Läs i lugn och ro vad June tyckte om publiken.
+
+00:13:07.920 --> 00:13:12.240
+Guide · Sex ankor. Och morfar är säker på att de kom för triangeln.
+
+00:13:12.820 --> 00:13:17.640
+Guide · Klicka på Blog under Junes namn för att gå tillbaka till listan.
+
+00:13:18.220 --> 00:13:23.740
+Guide · Du kanske gillar hur June berättar. Vad läser hon själv helst?
+
+00:13:24.320 --> 00:13:30.140
+Guide · Klicka på bokraden längst ner till vänster om anteckningsboken. Det är Library.
+
+00:13:30.720 --> 00:13:36.840
+Guide · Du bläddrar i samlingen som tavlans ägare delar. Prova samma knapp på en annan tavla.
+
+00:13:37.420 --> 00:13:42.840
+Guide · Du kanske möter någon som samlar gamla radioprogram eller gillar trädgårdsarbete lika mycket som du.
+
+00:13:43.420 --> 00:13:48.340
+Guide · Vi letar upp en bok. Välj Print. Nu har vi Books och News.
+
+00:13:48.920 --> 00:13:54.540
+Guide · Öppna Books. Varje kort ger ett smakprov. Prova A Flower Book.
+
+00:13:55.120 --> 00:14:01.240
+Guide · Här är beskrivningen. Gå tillbaka för att byta bok. Klicka på Library överst för att börja om.
+
+00:14:01.820 --> 00:14:06.840
+Guide · Hur hittar du webbplatser som personen rekommenderar? Leta efter bandet till höger.
+
+00:14:07.420 --> 00:14:13.340
+Guide · Det öppnar Reviews. Ägaren har grupperat länkarna efter aktivitet. Här är Build och Create.
+
+00:14:13.920 --> 00:14:19.640
+Guide · Rulla ner till Read. Där finns en länk till en samling gratisböcker med en liten notis under.
+
+00:14:20.220 --> 00:14:24.740
+Guide · Klicka på namnet för att gå till webbplatsen. Så kan du upptäcka ett helt nytt bibliotek.
+
+00:14:25.320 --> 00:14:31.040
+Guide · Och pratbubblan vid bandet? Det är Chat. Så träffade Mina Tom.
+
+00:14:31.620 --> 00:14:37.440
+Guide · Du kan läsa i webbläsaren. Öppna tavlan i Aether och logga in för att delta.
+
+00:14:38.020 --> 00:14:43.540
+Guide · Vi återskapar deras första samtal på exempeltavlor så att ingen får ett meddelande.
+
+00:14:44.120 --> 00:14:50.040
+Guide · June besökte Minas tavla med morfar. Hon hade en fråga till en musiker.
+
+00:14:50.620 --> 00:14:55.940
+Guide · Hur får man en mes att vänta till tre? Morfar har försökt förklara två gånger.
+
+00:14:56.520 --> 00:15:02.540
+Guide · Ovanför frågan visar Posted on var den skrevs. June skrev den på Minas tavla.
+
+00:15:03.120 --> 00:15:09.140
+Guide · Nu är vi Mina. Vi har läst frågan och vill fråga morfar något på hans tavla.
+
+00:15:09.720 --> 00:15:15.440
+Guide · Öppna Choose a board to continue on under Junes meddelande. De här tavlorna ingår i samtalet.
+
+00:15:16.020 --> 00:15:21.340
+Guide · Välj Toms tavla och klicka på Reply. Då hamnar vi i Toms chatt.
+
+00:15:21.920 --> 00:15:27.540
+Guide · Skriv svaret i Message. Läs knappen innan du skickar. Där står Post on Tom.
+
+00:15:28.120 --> 00:15:34.040
+Guide · Mina frågar om fågeln kan läsa noter. Nu är det Toms tur att läsa och skriva.
+
+00:15:34.620 --> 00:15:40.640
+Guide · Under hennes meddelande väljer han Minas tavla, klickar på Reply och skickar svaret dit.
+
+00:15:41.220 --> 00:15:46.840
+Guide · Bara takterna med pauser. Jag heter Tom, förresten. Junes morfar.
+
+00:15:47.420 --> 00:15:53.340
+Guide · Ser du länken under svaret? Den tar dig tillbaka till frågan på Toms tavla.
+
+00:15:53.920 --> 00:15:59.740
+Guide · Så går samtalet mellan de två rummen. Varje läsare kan bli nästa skribent.
+
+00:16:00.320 --> 00:16:05.440
+Guide · June säger att hon förde dem samman. Mesen tar fortfarande åt sig hela äran.
+

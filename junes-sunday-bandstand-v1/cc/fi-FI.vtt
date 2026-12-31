@@ -1,0 +1,494 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.720
+Opas · Ennen sähköisellä ilmoitustaululla käytiin
+
+00:00:03.720 --> 00:00:07.360
+Opas · soittamalla puhelimella toiseen tietokoneeseen.
+
+00:00:07.360 --> 00:00:12.800
+[Modeemi muodostaa puhelinyhteyden.]
+
+00:00:12.800 --> 00:00:14.240
+June · Onko se rikki?
+
+00:00:14.240 --> 00:00:17.200
+Mina · Ei, kulta. Se muodostaa yhteyttä.
+
+00:00:17.200 --> 00:00:18.520
+June · Sattuuko se?
+
+00:00:18.520 --> 00:00:22.760
+Mina · Vain jos joku nostaa luurin alakerrassa.
+
+00:00:22.760 --> 00:00:24.800
+June · Saadaanko kuulla se uudestaan?
+
+00:00:24.800 --> 00:00:25.920
+Mina · Miksi?
+
+00:00:25.920 --> 00:00:28.000
+June · Taidan kuulla riitelyä.
+
+00:00:28.000 --> 00:00:30.600
+[Modeemit yrittävät uudelleen.]
+
+00:00:30.760 --> 00:00:34.640
+Opas · Siitä tulee nimi BBS.
+
+00:00:34.640 --> 00:00:37.000
+Opas · Bulletin Board System eli sähköinen ilmoitustaulu.
+
+00:00:37.000 --> 00:00:42.120
+Opas · Nykyään Aetherin BBS on verkkopalvelin omalla tietokoneellasi.
+
+00:00:42.120 --> 00:00:45.960
+Opas · Kun tietokoneesi on päällä ja taulusi verkossa,
+
+00:00:45.960 --> 00:00:48.800
+Opas · ystävät voivat käydä siellä selaimella.
+
+00:00:48.800 --> 00:00:52.320
+Mina · Laitetaanko omamme verkkoon illallisen jälkeen?
+
+00:00:52.320 --> 00:00:54.800
+June · Saadaanko pitää se ääni?
+
+00:00:55.020 --> 00:01:00.240
+Tom · Hän on lapsenlapseni. Saan perhehinnan. Kaksi keksiä ja tuoli.
+
+00:01:00.820 --> 00:01:06.840
+Opas · Tässä on Tom. Hän auttaa lapsenlastaan Junea viemään ensimmäisen konserttinsa verkkoon.
+
+00:01:07.420 --> 00:01:13.640
+Opas · Napsauta alareunan punaista nastaa. Täällä muokataan BBS:ää.
+
+00:01:14.220 --> 00:01:20.240
+Opas · Vasen luettelo, sen alla olevat työkalut ja solujen reunat ovat sinua varten.
+
+00:01:20.820 --> 00:01:26.340
+Opas · Vieraat eivät näe niitä. Katsotaan eroa diaesityksen avulla.
+
+00:01:26.920 --> 00:01:32.840
+Opas · Napsauta sen nimeä. Oikealla näet otsikon ja kuvien paikat.
+
+00:01:33.420 --> 00:01:39.640
+Tom · Näetkö silmän sivun vieressä? Napsauta sitä. Siinä! Juuri tuota etsin.
+
+00:01:40.320 --> 00:01:45.740
+Opas · Napsauta samaa painiketta uudestaan, niin työkalut palaavat.
+
+00:01:46.320 --> 00:01:52.240
+Opas · Työkalujen alla on iso vihreä painike, jossa nuoli osoittaa ulos. Se on View site.
+
+00:01:52.820 --> 00:01:58.640
+Opas · Se avaa etuoven. Kultatähdellä merkitty sivu näkyy ensin.
+
+00:01:59.220 --> 00:02:04.440
+Opas · Napsauta taas nastaa. Palasimme työpöydän ääreen. Tehdään sivu.
+
+00:02:04.950 --> 00:02:09.900
+Opas · Avaa BBS:ssä Site settings. Anna sivustolle otsikko,
+
+00:02:10.050 --> 00:02:14.850
+Opas · valitse näyttönimi ja kirjoita lyhyt kuvaus. Valitse Apply.
+
+00:02:15.420 --> 00:02:21.340
+Opas · Tehdään konserttisivu alusta asti. Etsi vasemman luettelon yläosasta Site.
+
+00:02:21.920 --> 00:02:27.440
+Opas · Napsauta plusmerkillä varustettua arkkia. Kirjoita Page name -kenttään Sunday concert.
+
+00:02:28.020 --> 00:02:34.240
+Opas · Kaksi riviä ja kaksi saraketta. Valitse Apply. Nyt meillä on neljä paikkaa.
+
+00:02:34.820 --> 00:02:41.340
+Opas · Palkki on ylätunniste, erillään neljästä solusta. Laitetaan Junen nimi ylös.
+
+00:02:41.920 --> 00:02:48.140
+Opas · Napsauta palkin keskikohtaa. Tässä muokataan ylätunnistetta. Esimerkissä on kuva, otsikko ja linkkejä.
+
+00:02:48.720 --> 00:02:54.440
+Opas · Avaa paneelin vasemman yläkulman luettelo. Valitse New header, niin esimerkki säilyy.
+
+00:02:55.020 --> 00:03:01.040
+Opas · Anna nimeksi Willowbank. Sillä se löytyy luettelosta. Yleisö ei näe nimeä.
+
+00:03:01.620 --> 00:03:07.740
+Opas · Varataan sille 15 prosenttia näytöstä. Valitse Apply, niin saat tyhjän palkin.
+
+00:03:08.320 --> 00:03:14.940
+Opas · Napsauta palkkia ja kirjoita June’s Sunday Bandstand. Tämän ihmiset näkevät.
+
+00:03:15.520 --> 00:03:21.640
+Opas · Valitse teksti. Avaa yläreunan fonttivalikko. Valitsen Georgian, 24 pistettä, ja napsautan OK.
+
+00:03:22.220 --> 00:03:28.240
+Opas · Valitse otsikon alla Apply. Sivun palkissa lukee nyt Current Header, Willowbank.
+
+00:03:28.820 --> 00:03:34.940
+Opas · Näet otsikon, kun avaamme sivuston. Alla ovat yhä kaikki neljä solua.
+
+00:03:35.520 --> 00:03:41.540
+Opas · Napsauta vasenta yläsolua. Sininen kehys osoittaa, mitä solua muutat.
+
+00:03:42.120 --> 00:03:48.240
+Opas · Valitse työkalujen pieni maisemakuva. Otetaan kuvakirjastosta järvi.
+
+00:03:48.820 --> 00:03:54.940
+Opas · Napsauta ohjelmaa varten oikeanpuoleista tyhjää solua. Tarkista, että kehys siirtyi.
+
+00:03:55.520 --> 00:04:01.540
+Opas · Tyhjä solu avautuu tekstityökalulla T. Kirjoita paikka ja kukin aika omalle rivilleen.
+
+00:04:02.120 --> 00:04:08.240
+Opas · Äänikoe varttia vaille kaksi. June soittaa kahdelta. Piknik alkaa puoli kolmelta.
+
+00:04:08.820 --> 00:04:15.040
+Opas · Lopeta napsauttamalla seuraavaa solua. Kuva jää vasemmalle ja ohjelma oikealle.
+
+00:04:15.620 --> 00:04:21.740
+Opas · Nyt vasen alasolu. Junella on vieraille viesti. Viime vuonna jouduimme jakamaan kannen.
+
+00:04:22.320 --> 00:04:28.640
+Opas · Laitetaan viestiä vastapäätä toinen kuva. Napsauta ensin oikeaa tyhjää alasolua.
+
+00:04:29.220 --> 00:04:36.040
+Opas · Napsauta kuvatyökalua. Avaa ikkunan yläreunan kuvaluettelo. Valitse Forest sunlight.
+
+00:04:36.620 --> 00:04:42.740
+Opas · Tarkistetaan. Napsauta silmää kohdan Sunday concert vieressä. Kaikki neljä solua toimivat.
+
+00:04:43.320 --> 00:04:50.040
+Opas · Tässä versiossa esikatselu jätti otsikon kohdalle aukon. Tarkistetaan myös itse sivusto.
+
+00:04:50.620 --> 00:04:56.840
+Opas · Muokkaa napsauttamalla silmää ja sitten tähteä kohdan Sunday concert vieressä. Kultatähti merkitsee etusivun.
+
+00:04:57.420 --> 00:05:03.640
+Opas · Valitse View site. Otsikko on kahden rivin yläpuolella. Työkalut ovat poissa.
+
+00:05:04.220 --> 00:05:09.940
+Opas · Nastan kautta voit muuttaa mitä tahansa solua tekemättä ylätunnistetta uudelleen.
+
+00:05:10.520 --> 00:05:16.740
+Opas · Sivun kehys näkyy vain muokkaimessa. Jos haluat jakaa sivuston, katso oikeaan yläkulmaan.
+
+00:05:17.320 --> 00:05:23.440
+Opas · Yliviivattu mikrofoni tarkoittaa, että taulu on poissa verkosta. Se on sivuston kytkin.
+
+00:05:24.020 --> 00:05:29.840
+Opas · Aloita lähetys napsauttamalla kerran. Odota punaista mikrofonia. Nyt olemme verkossa.
+
+00:05:30.420 --> 00:05:36.240
+Opas · Jätä tietokone päälle ja Aether käyntiin. Sivut sijaitsevat siellä.
+
+00:05:36.820 --> 00:05:43.140
+Opas · Napsauta View site. Katso ikkunan alareunan pitkää osoitekenttää.
+
+00:05:43.720 --> 00:05:49.640
+Opas · Peitimme osoitteemme tätä tallennetta varten. Sinun osoitteesi on siinä kopioitavissa.
+
+00:05:50.220 --> 00:05:55.840
+Opas · Pieni vinkki. Vasen napsautus tyhjentää kentän uutta osoitetta varten.
+
+00:05:56.420 --> 00:06:02.740
+Opas · Napsauta siis näkyvää osoitetta hiiren oikealla painikkeella. Valitse valikosta Select All.
+
+00:06:03.320 --> 00:06:08.740
+Opas · Kun koko osoite on valittu, pidä Ctrl pohjassa ja paina C. Tässä on linkkisi.
+
+00:06:09.320 --> 00:06:16.040
+Opas · Avaa Chrome tai muu selain. Liitä osoiteriville painamalla Ctrl+V ja paina Enter.
+
+00:06:16.620 --> 00:06:22.640
+Opas · Ystävät voivat avata saman linkin puhelimella asentamatta Aetheria.
+
+00:06:23.220 --> 00:06:29.340
+Opas · Ilmaissivusto saa yksilöllisen osoitteen. Satunnaisen näköiset merkit yksilöivät palvelimena toimivan koneen.
+
+00:06:29.920 --> 00:06:36.640
+Opas · Ne kuuluvat osoitteeseen. Säilytä ne jakaessasi sen. Otsikon vaihtaminen ei muuta linkkiä.
+
+00:06:37.220 --> 00:06:43.440
+Opas · Premiumilla voit valita vapaan, helposti muistettavan nimen. Junen ilmainen osoite toimii sellaisenaan.
+
+00:06:44.020 --> 00:06:50.340
+Opas · Sulje sivusto palaamalla muokkaimeen, napsauttamalla punaista mikrofonia ja valitsemalla Apply.
+
+00:06:50.920 --> 00:06:57.040
+Opas · Voit jättää viestin aukioloaikojen alle. Avaa uudelleen napsauttamalla yliviivattua mikrofonia.
+
+00:06:57.620 --> 00:07:03.440
+Opas · Valitse vasemmalta Slideshows. Napsauta valokuvaa ruudukossa.
+
+00:07:04.020 --> 00:07:10.040
+Opas · Anna sille otsikko. Seconds per photo määrittää, kauanko kukin kuva näkyy.
+
+00:07:10.620 --> 00:07:16.240
+Opas · Valitse luettelosta Coastal sunset. Yllä näkyvät kuva, otsikko ja rivi rannikosta.
+
+00:07:16.820 --> 00:07:23.640
+Opas · Lisää uusi valitsemalla Add item. Valitse kuva ja kirjoita sille kuvateksti.
+
+00:07:24.220 --> 00:07:30.440
+Opas · Järjestä diat valinnoilla Move up ja Move down. Tallenna muutokset valitsemalla Apply.
+
+00:07:31.020 --> 00:07:37.340
+Opas · Perun, jotta esimerkki säilyy. Napsauta silmää ja sitten kuvan Play-painiketta.
+
+00:07:37.920 --> 00:07:43.740
+Opas · Esitys avautuu koko näyttöön. Palaa napsauttamalla oikean yläkulman ristiä.
+
+00:07:44.320 --> 00:07:50.240
+Opas · June haluaa yleisön päättävän jatkosta. Avaa Interactive stories.
+
+00:07:50.820 --> 00:07:56.540
+Opas · Napsauta ruudukon tekstiä. Jokaisella tarinan osalla on nimi. Tässä on Start.
+
+00:07:57.120 --> 00:08:03.440
+Opas · Lisätään Junen idea. Napsauta Add item. Annetaan osalle nimeksi Bandstand.
+
+00:08:04.020 --> 00:08:10.640
+Opas · Tekstissä June kuulee lammelta sävelmän. Ankalla on vaarin triangeli.
+
+00:08:11.220 --> 00:08:17.040
+Opas · Kirjoita kaksi avaavaa hakasuljetta ja lukijalle näytettävät sanat.
+
+00:08:17.620 --> 00:08:23.540
+Opas · Follow the music eli seuraa musiikkia. Sitten yhdysmerkki, suurempi kuin -merkki ja kohteen nimi.
+
+00:08:24.120 --> 00:08:30.140
+Opas · Käytetään luettelossa olevaa nimeä Song. Sulje kahdella hakasulkeella. Siinä yksi vaihtoehto.
+
+00:08:30.720 --> 00:08:37.240
+Opas · Muista linkittää aiemmasta osasta kohtaan Bandstand. Miten sinne muuten pääsisi?
+
+00:08:37.820 --> 00:08:43.940
+Opas · Apply tallentaa työsi. Perun luonnoksen ja näytän alkuperäisen tarinan.
+
+00:08:44.520 --> 00:08:50.540
+Opas · Napsauta silmää. Näetkö kaksi alleviivattua vaihtoehtoa? Etsitään vihjettä. Nyt olemme ulkona.
+
+00:08:51.120 --> 00:08:57.340
+Opas · Valitse FAQ. Napsauta oikeanpuoleista kysymysryhmää avataksesi koko luettelon.
+
+00:08:57.920 --> 00:09:03.540
+Opas · Valitse kysymys nähdäksesi vastauksen. Luo uusi pari napsauttamalla Add item.
+
+00:09:04.120 --> 00:09:10.340
+Opas · Yläkenttään, missä tavataan Junen konserttia varten? Alle, tavataan pajun luona.
+
+00:09:10.920 --> 00:09:17.140
+Opas · Valitse Apply. Napsauta silmää, vieritä alas ja avaa uusi kysymys. Siinä vastaus.
+
+00:09:17.720 --> 00:09:23.740
+Opas · News on erilainen. Ehkä haluat kirjata viikon tapahtumat muistiin. Se on blogi.
+
+00:09:24.320 --> 00:09:30.240
+Opas · Yläreunan kynä avaa kirjoitustilan. Aloita yksityinen luonnos valitsemalla New.
+
+00:09:30.820 --> 00:09:36.740
+Opas · Tarkista päivä ja aika. Anna tekstille lyhyt otsikko. Junen otsikko on The Piccolo Arrived Early.
+
+00:09:37.320 --> 00:09:43.940
+Opas · Kirjoita alla olevaan isoon tilaan. Yläpainikkeilla voit lisätä kuvan, videon tai ääntä.
+
+00:09:44.520 --> 00:09:50.140
+Opas · Ryhmittele tekstejä aihetunnisteilla. Levyke tallentaa luonnoksen. Etsi teksti Draft saved.
+
+00:09:50.720 --> 00:09:56.640
+Opas · Publish on erillinen vaihe. Käytä sitä vasta kun kaikki saavat lukea tekstin.
+
+00:09:57.220 --> 00:10:03.140
+Opas · Kokeillaan lukuja. Etsi luettelon yläosasta Charts. Napsauta ensimmäistä isoa solua.
+
+00:10:03.720 --> 00:10:09.740
+Opas · Vaikka solu näyttäisi tyhjältä, napsautus avaa Chart view options -valinnat.
+
+00:10:10.320 --> 00:10:16.340
+Opas · Valitse CSV eli tiedosto, jossa on lukurivejä. Käytetään esimerkkiä Monthly visitors.
+
+00:10:16.920 --> 00:10:22.940
+Opas · Avaa Chart type. Pylväskaavio helpottaa kuukausien vertailua.
+
+00:10:23.520 --> 00:10:29.040
+Opas · Show values näyttää luvut pylväiden vieressä. Show legend selittää värit.
+
+00:10:29.620 --> 00:10:35.340
+Opas · Valitse Apply ja napsauta silmää. Samat luvut näkyvät pylväinä ja alempana viipaleina.
+
+00:10:35.950 --> 00:10:39.610
+Opas · Tom on jo tehnyt pienen verkkosivun.
+
+00:10:39.810 --> 00:10:44.610
+Opas · Siinä on postikortti. Ja vihdoin valssin kellonaika.
+
+00:10:45.400 --> 00:10:48.560
+Opas · Mina on julkaissut jopa harjoitukset.
+
+00:10:49.560 --> 00:10:53.340
+Mina · Nyt yhdessä kolmella. Valmiina?
+
+00:10:53.400 --> 00:10:55.130
+Mina · Ja yksi…
+
+00:10:55.150 --> 00:10:56.850
+[Tiainen ääntelee.]
+
+00:10:57.010 --> 00:10:58.570
+June · Se ehti ensin!
+
+00:10:58.760 --> 00:11:01.110
+Mina · Melkein päästiin kahteen.
+
+00:11:01.900 --> 00:11:04.790
+Opas · Pikkolon soittajalla on oma koesoitto.
+
+00:11:05.490 --> 00:11:09.240
+[Tiainen ääntelee ja lentää pois.]
+
+00:11:09.750 --> 00:11:11.860
+Opas · Ja vaari on piirtänyt kartan.
+
+00:11:12.440 --> 00:11:17.490
+Opas · June lisäsi muistilistan. Viime vuonna kukaan ei tuonut mukeja.
+
+00:11:18.240 --> 00:11:23.540
+Opas · Tomin Premium-tili kattaa viisi tietokonetta hänen omansa mukaan lukien.
+
+00:11:24.190 --> 00:11:29.390
+Opas · Tilaa jää neljälle ystävälle. Mina voi tulla mukaan ilman lisämaksua.
+
+00:11:30.290 --> 00:11:34.890
+Opas · Avaa Settings. Valitse Manage Registration ja sitten Manage computers.
+
+00:11:35.540 --> 00:11:39.740
+Opas · Jokainen rivi on yksi kone. Tom käyttää ensimmäistä.
+
+00:11:40.190 --> 00:11:44.740
+Opas · Mina antaa hänelle Aether-tunnuksensa tai rekisteröinnissä käyttämänsä sähköpostiosoitteen.
+
+00:11:45.190 --> 00:11:50.640
+Opas · Tom syöttää sen tähän, valitsee Find computers ja tarkistaa koneen nimen.
+
+00:11:51.090 --> 00:11:56.440
+Opas · Valitse vapaan koneen rivi ja sitten Add selected.
+
+00:11:57.040 --> 00:12:01.690
+Opas · Mina pitää oman koneensa. Tom pitää laskun.
+
+00:12:02.580 --> 00:12:07.800
+Tom · No niin. Mukit, tuolit ja triangeli. Mitä unohdin?
+
+00:12:08.380 --> 00:12:12.600
+Tom · Ai niin. Lapsenlapseni. June! Me myöhästymme!
+
+00:12:13.670 --> 00:12:17.040
+Opas · He pääsivät puistoon. Haluatko nähdä, miten konsertti meni?
+
+00:12:17.620 --> 00:12:23.140
+Opas · Nyt vierailemme Junen sivustolla. Katso sivun alareunan keskelle.
+
+00:12:23.720 --> 00:12:28.740
+Opas · Napsauta muistikirjaa avataksesi blogin. Uusin kirjoitus on A Day in the Park.
+
+00:12:29.320 --> 00:12:35.040
+Opas · Etsi vanhempia tarinoita muutamalla hakusanalla tai rajaa päivämääriä.
+
+00:12:35.620 --> 00:12:41.340
+Opas · Näetkö sanan park edessä risuaidan? Napsauta #park ja löydät saman aiheen tarinat.
+
+00:12:41.920 --> 00:12:47.240
+Opas · Vasta yksi löytyi. Näet otsikon, päivämäärän ja pienen näytteen.
+
+00:12:47.820 --> 00:12:53.340
+Opas · Avaa koko tarina napsauttamalla otsikkoa. Saat hetken lukea, mitä June ajatteli yleisöstä.
+
+00:13:07.920 --> 00:13:12.240
+Opas · Kuusi ankkaa. Vaari on varma, että ne tulivat triangelin takia.
+
+00:13:12.820 --> 00:13:17.640
+Opas · Palaa luetteloon napsauttamalla Blog Junen nimen alla.
+
+00:13:18.220 --> 00:13:23.740
+Opas · Pidät ehkä Junen tarinankerronnasta. Mitä hän itse lukee mielellään?
+
+00:13:24.320 --> 00:13:30.140
+Opas · Napsauta alhaalla muistikirjan vasemmalla puolella olevaa kirjariviä. Se on Library.
+
+00:13:30.720 --> 00:13:36.840
+Opas · Selaat taulun omistajan jakamaa kokoelmaa. Kokeile samaa painiketta toisella taululla.
+
+00:13:37.420 --> 00:13:42.840
+Opas · Saatat tavata vanhojen radio-ohjelmien keräilijän tai itsesi kaltaisen puutarhaharrastajan.
+
+00:13:43.420 --> 00:13:48.340
+Opas · Etsitään kirja. Valitse Print. Nyt näemme Books ja News.
+
+00:13:48.920 --> 00:13:54.540
+Opas · Avaa Books. Kortit antavat esimakua sisällöstä. Kokeile A Flower Book.
+
+00:13:55.120 --> 00:14:01.240
+Opas · Tässä kuvaus. Palaa takaisin valitaksesi toisen kirjan. Aloita alusta napsauttamalla ylhäällä Library.
+
+00:14:01.820 --> 00:14:06.840
+Opas · Miten löydät tämän henkilön suosittelemat sivustot? Etsi oikealta nauha.
+
+00:14:07.420 --> 00:14:13.340
+Opas · Se avaa kohdan Reviews. Linkit on ryhmitelty toiminnan mukaan. Tässä ovat Build ja Create.
+
+00:14:13.920 --> 00:14:19.640
+Opas · Vieritä kohtaan Read. Siellä on linkki ilmaiseen kirjakokoelmaan ja alla lyhyt huomautus.
+
+00:14:20.220 --> 00:14:24.740
+Opas · Käy sivustolla napsauttamalla nimeä. Näin voit löytää kokonaisen kirjaston.
+
+00:14:25.320 --> 00:14:31.040
+Opas · Entä puhekupla nauhan vieressä? Se on Chat. Näin Mina tapasi Tomin.
+
+00:14:31.620 --> 00:14:37.440
+Opas · Voit lukea selaimessa. Osallistu avaamalla taulu Aetherissa ja kirjautumalla sisään.
+
+00:14:38.020 --> 00:14:43.540
+Opas · Toistetaan heidän ensikeskustelunsa esimerkkitauluilla, jotta kukaan ei saa viestiä.
+
+00:14:44.120 --> 00:14:50.040
+Opas · June kävi vaarinsa kanssa Minan taululla. Hänellä oli kysymys muusikolle.
+
+00:14:50.620 --> 00:14:55.940
+Opas · Miten tiaisen saa odottamaan kolmeen? Vaari on yrittänyt selittää sen kahdesti.
+
+00:14:56.520 --> 00:15:02.540
+Opas · Kysymyksen yllä Posted on kertoo, mihin se kirjoitettiin. June kirjoitti sen Minan taululle.
+
+00:15:03.120 --> 00:15:09.140
+Opas · Nyt olemme Mina. Luimme kysymyksen ja haluamme kysyä vaarilta jotakin hänen taulullaan.
+
+00:15:09.720 --> 00:15:15.440
+Opas · Avaa Junen viestin alta Choose a board to continue on. Nämä taulut kuuluvat keskusteluun.
+
+00:15:16.020 --> 00:15:21.340
+Opas · Valitse Tomin taulu ja napsauta Reply. Siirrymme Tomin keskusteluun.
+
+00:15:21.920 --> 00:15:27.540
+Opas · Kirjoita vastaus Message-kenttään. Lue painike ennen lähetystä. Siinä lukee Post on Tom.
+
+00:15:28.120 --> 00:15:34.040
+Opas · Mina kysyy, osaako lintu lukea nuotteja. Nyt on Tomin vuoro lukea ja kirjoittaa.
+
+00:15:34.620 --> 00:15:40.640
+Opas · Hän valitsee viestin alta Minan taulun, napsauttaa Reply ja lähettää vastauksensa sinne.
+
+00:15:41.220 --> 00:15:46.840
+Opas · Vain kohdat, joissa on taukoja. Olen muuten Tom. Junen vaari.
+
+00:15:47.420 --> 00:15:53.340
+Opas · Näetkö vastauksen alla linkin? Se vie takaisin kysymykseen Tomin taululla.
+
+00:15:53.920 --> 00:15:59.740
+Opas · Näin keskustelu kulkee huoneesta toiseen. Jokainen lukija voi olla seuraava kirjoittaja.
+
+00:16:00.320 --> 00:16:05.440
+Opas · June sanoo esitelleensä heidät toisilleen. Tiainen ottaa silti kaiken kunnian.
+

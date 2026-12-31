@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Ghid · Unde e programul concertului de duminică? L-ai primit prin e-mail, dar la ce adresă?
+
+00:00:06.600 --> 00:00:13.900
+Ghid · În familie aveți Gmail, Yahoo, Hotmail și o adresă de la furnizorul de internet.
+
+00:00:13.900 --> 00:00:19.700
+Ghid · Jos pe pagina principală Aether Current, imediat după fluture, apasă plicul albastru.
+
+00:00:19.700 --> 00:00:25.400
+Ghid · Acesta e panoul de e-mail. La început e o cameră mare și goală.
+
+00:00:25.400 --> 00:00:31.100
+Ghid · Păstrează adresele. Conectează pe rând conturile pe care ai voie să le folosești.
+
+00:00:31.100 --> 00:00:36.900
+Ghid · Apoi poți căuta programul în mai multe căsuțe deodată. Îți arăt cum.
+
+00:00:36.900 --> 00:00:42.800
+Ghid · Scurtăturile colorate deschid site-uri. Pentru primul cont caută caseta goală sub Compose.
+
+00:00:42.800 --> 00:00:48.600
+Ghid · Apasă săgeata din dreapta. Alege Add or reconnect email.
+
+00:00:48.600 --> 00:00:54.300
+Ghid · În fereastră apasă Choose provider. Caută serviciul tău de e-mail.
+
+00:00:54.300 --> 00:01:01.100
+Ghid · Dacă lipsește, alege Other provider / ISP. Vedem imediat cu Mina.
+
+00:01:01.100 --> 00:01:08.000
+Ghid · Urmărește doar exemplul potrivit contului tău. Începem cu prietenul nostru Tom.
+
+00:01:08.000 --> 00:01:15.000
+Ghid · Tom alege serviciul lui, Yahoo Mail. Apoi vedem ce faci dacă al tău lipsește.
+
+00:01:15.000 --> 00:01:21.000
+Ghid · Tom are nevoie de două lucruri. Adresa completă indică serviciului Yahoo ce căsuță vrea.
+
+00:01:21.000 --> 00:01:28.000
+Ghid · Parola de aplicație permite accesul Aether. Pe site Tom se conectează ca de obicei.
+
+00:01:28.000 --> 00:01:35.000
+Ghid · În Email address scrie adresa întreagă, inclusiv partea de după arond.
+
+00:01:35.000 --> 00:01:42.000
+Ghid · Reply name este numele pe care îl văd ceilalți. Tom scrie Tom Mercer.
+
+00:01:42.000 --> 00:01:49.000
+Ghid · E doar o etichetă. Schimbarea numelui nu schimbă căsuța.
+
+00:01:49.000 --> 00:01:57.000
+Ghid · Parola de aplicație dă acces la căsuță. Alege Create app password.
+
+00:01:57.000 --> 00:02:05.000
+Ghid · Intră pe site-ul Yahoo ca de obicei. Confirmă identitatea în privat.
+
+00:02:05.000 --> 00:02:12.000
+Ghid · Dacă meniurile s-au mutat, caută „parole de aplicație” în ajutor. Verifică contul.
+
+00:02:12.000 --> 00:02:20.000
+Ghid · La Account Security caută External connections și alege Create app password.
+
+00:02:20.000 --> 00:02:27.000
+Ghid · Numește aplicația Aether ca s-o recunoști. Alege Generate password. Ține parola secretă.
+
+00:02:27.000 --> 00:02:35.000
+Ghid · Lipește parola generată de Yahoo în App password for Aether Current.
+
+00:02:35.000 --> 00:02:42.000
+Ghid · Pe calculatorul propriu decizi dacă Windows o reține. Alege Connect.
+
+00:02:42.000 --> 00:02:49.000
+Ghid · Connect e gri fiindcă am lăsat goale câmpurile private. Nu am conectat contul lui Tom pe ecran.
+
+00:02:49.000 --> 00:02:54.000
+Mina · Îmi trebuie altă adresă pentru Mailo?
+
+00:02:54.000 --> 00:02:59.000
+Ghid · Păstreaz-o pe a ta, Mina. Înapoi la listă.
+
+00:02:59.000 --> 00:03:05.000
+Ghid · Pentru un serviciu absent alege Other provider / ISP.
+
+00:03:05.000 --> 00:03:13.000
+Ghid · Iată formularul Minei. Îi trebuie și setările de primire și trimitere de la furnizor.
+
+00:03:13.000 --> 00:03:20.000
+Ghid · Folosește adresa completă și numele pe care vrei să-l vadă ceilalți când răspunzi.
+
+00:03:20.000 --> 00:03:28.000
+Ghid · Email or app password înseamnă că furnizorul decide ce parolă trebuie.
+
+00:03:28.000 --> 00:03:35.000
+Ghid · În Mailo parolele de aplicație sunt la Opțiuni, Securitate. Crearea cere verificare în doi pași.
+
+00:03:35.000 --> 00:03:42.000
+Ghid · Pentru serverele actuale Mailo caută Sincronizare în opțiunile poștei web.
+
+00:03:42.000 --> 00:03:49.000
+Ghid · Compară numele serverelor, porturile și securitatea cu instrucțiunile actuale ale furnizorului.
+
+00:03:49.000 --> 00:03:57.000
+Ghid · IMAP primește mesajele. Mina folosește mail.mailo.com, portul 993, cu SSL/TLS.
+
+00:03:57.000 --> 00:04:05.000
+Ghid · SMTP le trimite. Tot mail.mailo.com, de data asta portul 465 cu SSL/TLS.
+
+00:04:05.000 --> 00:04:12.000
+Mina · Aha, numele coincid. Trebuie să fiu atentă la cele două numere.
+
+00:04:12.000 --> 00:04:20.000
+Ghid · Verifică ambele rânduri și apasă Connect. Aether testează ambele conexiuni înainte de salvare.
+
+00:04:20.000 --> 00:04:28.000
+Ghid · Te-ai blocat? Ce buton e gri și pe pagina cui ești?
+
+00:04:28.000 --> 00:04:36.000
+Ghid · Vezi formularul lui Tom. A scris numele. Ce lipsește?
+
+00:04:36.000 --> 00:04:44.000
+Ghid · Adresa și parola de aplicație sunt încă necompletate.
+
+00:04:44.000 --> 00:04:52.000
+Ghid · Dar dacă site-ul furnizorului nu te lasă să creezi o parolă de aplicație?
+
+00:04:52.000 --> 00:05:00.000
+Ghid · Poți citi mesajele pe site? Dacă nu, rezolvă asta cu ei mai întâi.
+
+00:05:00.000 --> 00:05:08.000
+Ghid · Dacă da, caută „aplicații de e-mail terțe” în ajutor. Programe ca acesta.
+
+00:05:08.000 --> 00:05:16.000
+Ghid · Unii cer aprobarea aplicației pe site. Alții dau o parolă separată.
+
+00:05:16.000 --> 00:05:24.000
+Ghid · Dacă lipsește opțiunea, vezi dacă se cere verificarea în doi pași, încă o confirmare a identității.
+
+00:05:24.000 --> 00:05:32.000
+Ghid · Contul e nou? Întreabă dacă trebuie să aștepți. Fiecare furnizor are regulile lui.
+
+00:05:32.000 --> 00:05:40.000
+Ghid · Yahoo recomandă un browser cu care te conectezi de câteva zile.
+
+00:05:40.000 --> 00:05:48.000
+Ghid · La serviciu sau la școală poate fi nevoie de aprobarea administratorului pentru aplicații de e-mail.
+
+00:05:48.000 --> 00:05:56.000
+Ghid · Aș întreba dacă pot folosi adresa în altă aplicație și cum mă conectez.
+
+00:05:56.000 --> 00:06:04.000
+Ghid · Spune ce opțiune lipsește. Nu divulga parole sau coduri de verificare.
+
+00:06:04.000 --> 00:06:12.000
+Ghid · După conectare roagă un prieten să scrie. Răspunde și verifică dacă a primit răspunsul.
+
+00:06:12.000 --> 00:06:20.000
+Ghid · Dacă ajunge doar scrisoarea lui, verifică setările de trimitere. Nu le modifica pe cele de primire.
+
+00:06:20.000 --> 00:06:28.000
+Ghid · Dacă poți doar trimite, compară setările de primire cu instrucțiunile furnizorului.
+
+00:06:28.000 --> 00:06:35.600
+Ghid · Adaugă alt cont din același meniu sub Compose. Alege o adresă ca să schimbi căsuța.
+
+00:06:35.600 --> 00:06:42.000
+Ghid · Iată căsuța Minei. Caută mesajul lui Tom cu subiectul The Bandstand.
+
+00:06:42.000 --> 00:06:47.120
+Ghid · Mina a venit din New York să-și vadă prietenul Tom pe insula Vancouver.
+
+00:06:47.120 --> 00:06:52.360
+Ghid · Ea e June, nepoata lui Tom, de nouă ani. Mama a adus-o la sală.
+
+00:06:52.360 --> 00:06:56.680
+Ghid · Repetă cu Mina pentru concertul de duminică. June cântă la pian.
+
+00:06:56.680 --> 00:07:02.600
+Ghid · Acasă Tom a găsit o carte poștală în taburetul pianului și i-a scris Minei.
+
+00:07:02.600 --> 00:07:06.380
+June · Ia ascultă. Ți-a scris bunicul.
+
+00:07:06.380 --> 00:07:10.720
+June · „Ți-o scanez pentru album?” Of, bunicule.
+
+00:07:10.720 --> 00:07:14.730
+June · Era semnul meu de carte în primul manual de pian.
+
+00:07:14.730 --> 00:07:17.330
+Mina · Când ai deschis ultima oară cartea?
+
+00:07:17.330 --> 00:07:20.620
+June · Nu ajungeam la pedale.
+
+00:07:20.620 --> 00:07:25.000
+Mina · Uite stegulețul roșu! Îmi trimiți imaginea?
+
+00:07:25.000 --> 00:07:31.000
+Ghid · Deschide mesajul să-l citești. Iată altă scrisoare de la Tom despre repetiție.
+
+00:07:31.000 --> 00:07:38.000
+Ghid · Prima săgeată albastră din dreapta sus răspunde expeditorului.
+
+00:07:38.000 --> 00:07:45.000
+Ghid · Verifică adresa în To înainte de trimitere. Aici o pui într-un mesaj nou.
+
+00:07:45.000 --> 00:07:51.000
+Ghid · Pe Yahoo Tom vede răspunsul Minei. Da, doar partea cu imaginea.
+
+00:07:51.000 --> 00:07:57.000
+Mina · Lasă marginile, bine? Îmi plac colțurile tocite.
+
+00:07:57.000 --> 00:08:01.160
+June · Duminică cânt la pian. Mai exersăm numărătoarea?
+
+00:08:01.160 --> 00:08:03.520
+Mina · Până unde am ajuns data trecută?
+
+00:08:03.520 --> 00:08:07.640
+June · Am intrat când ai tras aer în piept înainte să începi.
+
+00:08:13.000 --> 00:08:19.000
+Ghid · Înapoi în e-mail alege Compose în stânga sus.
+
+00:08:19.000 --> 00:08:26.000
+Ghid · New message reunește adresele, subiectul și zona de scris.
+
+00:08:26.000 --> 00:08:33.000
+Ghid · Verifică întâi From. Mina începe subiectul cu Bandstand rehearsal.
+
+00:08:33.000 --> 00:08:40.000
+Ghid · Scrie câteva cuvinte. Ciorna e utilă chiar și fără destinatar.
+
+00:08:40.000 --> 00:08:46.000
+Ghid · Închide nota neterminată cu crucea din dreapta sus.
+
+00:08:46.000 --> 00:08:52.000
+Ghid · Deschide Drafts. Un mesaj așteaptă.
+
+00:08:52.000 --> 00:08:59.000
+Ghid · Alege numărătoarea după subiect. Caută primul rând scris.
+
+00:08:59.000 --> 00:09:06.000
+Ghid · Nota revine în Compose. Pentru trimitere mai trebuie adresa lui Tom.
+
+00:09:06.000 --> 00:09:13.000
+Ghid · Microfonul de la capătul To deschide Audio email.
+
+00:09:13.000 --> 00:09:20.000
+Ghid · Vezi camera în direct. Am acoperit imaginea pentru intimitate.
+
+00:09:20.000 --> 00:09:27.000
+Ghid · Attach permite zece secunde. Aici e selectat Stream audio pentru un minut.
+
+00:09:27.000 --> 00:09:34.000
+Ghid · Pentru transmisie BBS-ul trebuie să fie online la primire. Pentru numărătoare alege Attach.
+
+00:09:34.000 --> 00:09:42.000
+Ghid · Apasă Record când ești gata. Așteaptă o bătaie înainte să numeri.
+
+00:09:42.000 --> 00:09:49.000
+Mina · Unu… doi… trei. Minunat! Am ajuns până la trei.
+
+00:09:49.000 --> 00:09:57.000
+Ghid · Ascultă și verifică To înainte de trimitere. În ciorna Minei încă lipsește adresa lui Tom.
+
+00:09:57.000 --> 00:10:05.000
+Ghid · E încă o ciornă. Nu e niciun atașament audio de redat în Aether sau Yahoo.
+
+00:10:05.000 --> 00:10:11.000
+Mina · Stai. Avem public pe pervaz.
+
+00:10:11.000 --> 00:10:18.000
+Ghid · Apasă camera de lângă microfon ca să deschizi Video email.
+
+00:10:18.000 --> 00:10:24.000
+Ghid · Previzualizarea e deasupra Record. Sub buton sunt două metode de trimitere.
+
+00:10:24.000 --> 00:10:31.000
+Ghid · Attach permite un clip de zece secunde atașat la mesaj.
+
+00:10:31.000 --> 00:10:38.000
+Ghid · Aici e selectat Stream video. Mina are până la șaizeci de secunde.
+
+00:10:38.000 --> 00:10:46.000
+Ghid · Citește anunțul. BBS-ul trebuie să fie online când destinatarul primește mesajul.
+
+00:10:46.000 --> 00:10:52.000
+Ghid · Scena e regizată. Privește creanga de la geamul Minei.
+
+00:10:52.000 --> 00:10:58.010
+[Un pițigoi strigă și își ia zborul.]
+
+00:10:58.010 --> 00:11:00.080
+June · Tocmai a făcut o plecăciune?
+
+00:11:00.080 --> 00:11:04.000
+Mina · Da. Dă un bis în gardul viu.
+
+00:11:07.000 --> 00:11:14.000
+Ghid · Oprește înregistrarea și revezi clipul. Alege imaginea felicitării înainte de confirmare.
+
+00:11:14.000 --> 00:11:21.000
+Ghid · Urmărim alt exemplu până în căsuța Minei.
+
+00:11:21.000 --> 00:11:28.000
+Ghid · E un atașament MP4 obișnuit. Caută caseta video sub mesaj.
+
+00:11:28.000 --> 00:11:35.000
+Ghid · Tom e în To. Mina s-a adăugat la Bcc ca să primească o copie ascunsă.
+
+00:11:35.000 --> 00:11:41.000
+Ghid · Avionul verde de hârtie trimite mesajul. Verifică acum căsuța destinatarului.
+
+00:11:41.000 --> 00:11:48.000
+Ghid · Iată copia Minei. Caută miniatura video sub mesaj.
+
+00:11:48.000 --> 00:11:55.000
+Ghid · Apas-o. Aether deschide MP4-ul și arată zborul pițigoiului.
+
+00:11:55.000 --> 00:12:03.000
+Ghid · Mina a primit un fișier. În poșta web caută la același subiect un player, descărcare sau link.
+
+00:12:03.000 --> 00:12:10.000
+Ghid · Atașamentul rulează în Aether. Yahoo și transmisia mai trebuie testate separat.
+
+00:12:10.000 --> 00:12:17.000
+Ghid · Acum partea cu imaginea. Mina îi trimite scanarea lui Tom și păstrează o copie.
+
+00:12:17.000 --> 00:12:23.000
+Ghid · Folosește agrafa de lângă To pentru un fișier obișnuit.
+
+00:12:23.000 --> 00:12:30.000
+Ghid · Verifică miniatura și numele fișierului sub scrisoare înainte de Send.
+
+00:12:30.000 --> 00:12:37.000
+Ghid · Cartea poștală așteaptă trimiterea în Outbox.
+
+00:12:37.000 --> 00:12:44.000
+Ghid · Apoi caută în Sent. Verifică dosarul și subiectul.
+
+00:12:44.000 --> 00:12:50.000
+Ghid · La celălalt capăt Mina deschide copia în Aether.
+
+00:12:50.000 --> 00:12:57.000
+Ghid · Vezi fotografia în scrisoare și miniatura între atașamente.
+
+00:12:57.000 --> 00:13:01.440
+Ghid · Clic dreapta pe miniatură pentru vizualizare, salvare sau tipărire.
+
+00:13:01.440 --> 00:13:03.160
+[Cartea poștală umple ecranul.]
+
+00:13:03.160 --> 00:13:04.000
+[O rață măcăne.]
+
+00:13:04.000 --> 00:13:10.000
+Mina · O pun în album lângă programele de duminică.
+
+00:13:10.000 --> 00:13:17.000
+Ghid · Cărțile de jos deschid biblioteca. Poți trimite o imagine și cu un Echo salvat.
+
+00:13:17.000 --> 00:13:24.000
+Ghid · Începe cu imaginea și un titlu. Îi spunem Willowbank Park.
+
+00:13:24.000 --> 00:13:26.000
+Ghid · Iată categoriile.
+
+00:13:26.000 --> 00:13:28.000
+[Deschide Print, apoi Documents.]
+
+00:13:28.000 --> 00:13:31.000
+[Mergi sus de tot. Spirala este „Create Echo”.]
+
+00:13:31.000 --> 00:13:38.000
+Ghid · În ciornă apasă spirala de lângă agrafă pentru o felicitare salvată.
+
+00:13:38.000 --> 00:13:45.000
+Ghid · În Attach Echo from Library alege dosarul în stânga și felicitarea în dreapta.
+
+00:13:45.000 --> 00:13:52.000
+Ghid · Attach e gri fiindcă nu ai ales felicitarea. Verifică dosarul și felicitarea înainte să trimiți.
+
+00:13:52.000 --> 00:13:59.000
+Ghid · Pentru ce ai primit în bibliotecă deschide Incoming Feeds și alege Email.
+
+00:13:59.000 --> 00:14:06.000
+Ghid · Folosește contul care a primit mesajul. Caută data sosirii.
+
+00:14:06.000 --> 00:14:13.000
+Ghid · Observă zeroul de lângă Mina. JPEG-ul e în e-mail, dar aici nu e o felicitare de clasat după dată.
+
+00:14:13.000 --> 00:14:20.000
+Ghid · Iată ambele destinații. Pentru a păstra felicitarea caută Move to permanent Library.
+
+00:14:20.000 --> 00:14:27.000
+Ghid · Mina vrea copia în Private Library. Public Library e pentru partajare.
+
+00:14:27.000 --> 00:14:34.000
+Ghid · După mutare redeschide dosarul țintă și verifică imaginea. Originalul rămâne în e-mail.
+
+00:14:34.000 --> 00:14:38.680
+Mina · Apropo de programe… unde e cel de duminică?
+
+00:14:38.680 --> 00:14:42.020
+June · „Iată programul de duminică.” Unde, bunicule?
+
+00:14:42.020 --> 00:14:43.330
+Mina · Știi ce?
+
+00:14:43.330 --> 00:14:46.120
+Mina · Trimite-mi o hartă să-l găsesc pe ultimul.
+
+00:14:54.000 --> 00:14:59.000
+[Capitolul 2 · Organizează mesajele primite]
+
+00:14:59.000 --> 00:15:05.000
+Ghid · Înapoi prin plic. Acum știm că scrisoarea e pe acolo.
+
+00:15:05.000 --> 00:15:12.000
+Ghid · Aceeași corespondență. Picnicul, repetiția și cartea poștală sunt trei mesaje distincte.
+
+00:15:12.000 --> 00:15:18.000
+Mina · Să aflăm când începe primul vals.
+
+00:15:18.000 --> 00:15:25.000
+Ghid · Să facem loc buletinelor informative. Iată un abonament de la o firmă de semințe.
+
+00:15:25.000 --> 00:15:31.000
+Ghid · Caută semnul diez albastru în dreapta rândului expeditorului.
+
+00:15:31.000 --> 00:15:38.000
+Ghid · Se deschide Edit hashtags. O etichetă grupează scrisorile de la același expeditor.
+
+00:15:38.000 --> 00:15:45.000
+Ghid · Scrie Newsletters în stânga sus. Apasă Add lângă nume.
+
+00:15:45.000 --> 00:15:52.000
+Ghid · Eticheta nouă e în dreapta. Săgeata în jos înseamnă Filed, arhivat.
+
+00:15:52.000 --> 00:15:59.000
+Ghid · Plicul setează Inbox, săgeata Filed. Verifică cine folosește eticheta înainte de schimbare.
+
+00:15:59.000 --> 00:16:06.000
+Ghid · Atenție la coșul roșu. Poate afecta toți expeditorii cu eticheta.
+
+00:16:06.000 --> 00:16:12.000
+Ghid · Deschide meniul de arhivare deasupra mesajelor. Iată cele cinci vizualizări în ordine.
+
+00:16:12.000 --> 00:16:19.000
+Ghid · All Excluding Filed e vizualizarea zilnică fără poșta arhivată.
+
+00:16:19.000 --> 00:16:25.000
+Ghid · În Filed găsești ce ai pus deoparte.
+
+00:16:25.000 --> 00:16:32.000
+Ghid · Iată. Filed e selectat și buletinul despre semințe apare jos.
+
+00:16:32.000 --> 00:16:38.000
+Ghid · Priority Filed e gol. Buletinul apare în Filed, dar aici nu.
+
+00:16:38.000 --> 00:16:45.000
+Ghid · All Including Filed reunește mesajele obișnuite și pe cele arhivate.
+
+00:16:45.000 --> 00:16:53.000
+Ghid · All Including Priority Filed adaugă mesajele prioritare. În căsuța asta nu sunt.
+
+00:16:53.000 --> 00:16:59.000
+Ghid · Pentru o singură etichetă uită-te mai jos. Iată Newsletters.
+
+00:16:59.000 --> 00:17:05.000
+Mina · Pot scrie întregii orchestre deodată?
+
+00:17:05.000 --> 00:17:12.000
+Ghid · Figurile mov de lângă diez deschid Mailing lists.
+
+00:17:12.000 --> 00:17:19.000
+Ghid · Dă listei un nume pe care să-l recunoști când scrii.
+
+00:17:19.000 --> 00:17:25.000
+Ghid · Aici e Bandstand rehearsal. Apasă Add lângă nume.
+
+00:17:25.000 --> 00:17:32.000
+Ghid · Alege pe cineva din Suggestions și adaugă-l cu săgeata dreapta.
+
+00:17:32.000 --> 00:17:39.000
+Ghid · Acum sunt două persoane în dreapta. Săgeata stânga scoate membrul ales.
+
+00:17:39.000 --> 00:17:46.000
+Ghid · Apasă OK. În Compose verifică adresele listei înainte de trimitere.
+
+00:17:46.000 --> 00:17:49.320
+June · Stai. Cine cântă la piccolo?
+
+00:17:49.320 --> 00:17:50.780
+Mina · Pe cine am uitat?
+
+00:17:50.780 --> 00:17:54.540
+June · Pe prietenul meu de pe pervaz? A dat probă.
+
+00:17:54.540 --> 00:18:00.160
+Mina · El e pe altă listă. Mai ales semințe decojite de floarea-soarelui.
+
+00:18:06.000 --> 00:18:13.000
+Ghid · Lista e pentru trimiteri. Organizează răspunsurile cu eticheta expeditorului.
+
+00:18:13.000 --> 00:18:20.000
+Ghid · Dă grupului de repetiții o etichetă separată cu Filed. Lasă Newsletters așa.
+
+00:18:20.000 --> 00:18:27.000
+Ghid · Plicul e al acestui expeditor. Verifică eticheta și numărul de expeditori înainte să schimbi prioritatea.
+
+00:18:27.000 --> 00:18:34.000
+Ghid · Vezi rezultatul în Priority Filed. Nu am schimbat prioritatea grupului.
+
+00:18:34.000 --> 00:18:41.000
+Ghid · Aruncă un singur mesaj cu coșul roșu de pe rândul lui.
+
+00:18:41.000 --> 00:18:48.000
+Ghid · Verifică Trash în stânga. Mai avem nevoie de scrisorile lui Tom.
+
+00:18:48.000 --> 00:18:54.000
+Ghid · Sus în căsuță sunt două câmpuri From.
+
+00:18:54.000 --> 00:19:01.000
+Ghid · Primul e o dată. Setează începutul și sfârșitul perioadei.
+
+00:19:01.000 --> 00:19:08.000
+Ghid · All time lărgește intervalul. Urmărește datele când alegem expeditorul.
+
+00:19:08.000 --> 00:19:15.000
+Ghid · Al doilea From e expeditorul. Deschide Anyone și alege adresa lui Tom.
+
+00:19:15.000 --> 00:19:22.000
+Ghid · Trei scrisori de la Tom. Search Results e subliniat în stânga și All time e bifat.
+
+00:19:22.000 --> 00:19:29.000
+Ghid · Bifează Attachment. Rămâne doar Bandstand rehearsal, cea cu programul.
+
+00:19:29.000 --> 00:19:36.000
+Ghid · Debifează. Revin toate trei. Scrie rehearsal lângă Search.
+
+00:19:36.000 --> 00:19:43.000
+Ghid · Apasă Search. O scrisoare în Search Results. Apasă Inbox pentru original.
+
+00:19:43.000 --> 00:19:49.000
+Ghid · Iată Bandstand rehearsal în lista inițială. Ține minte subiectul.
+
+00:19:49.000 --> 00:19:55.100
+Ghid · Mai știi programul pierdut? Apasă cheia aurie sub scurtăturile web.
+
+00:19:55.100 --> 00:20:02.000
+Ghid · Bifează Received sub fiecare adresă posibilă. O căutare acoperă toate acele căsuțe.
+
+00:20:02.000 --> 00:20:09.000
+Ghid · Lasă bifat doar Received al Minei. Scrie bandstand în Must have.
+
+00:20:09.000 --> 00:20:15.000
+Ghid · Apasă Search jos. Vezi numărul înainte să schimbi regula.
+
+00:20:15.000 --> 00:20:22.000
+Ghid · Trei rezultate. Acesta e numărul inițial pentru căsuță.
+
+00:20:22.000 --> 00:20:29.000
+Ghid · Citește cele trei subiecte. bandstand, Bandstand postcard și Bandstand rehearsal.
+
+00:20:29.000 --> 00:20:36.000
+Ghid · Lasă bandstand pe loc. La mijloc în May have scrie picnic.
+
+00:20:36.000 --> 00:20:43.000
+Ghid · May have dă preferință. Întâi cele cu picnic, dar rămân toate trei cu bandstand.
+
+00:20:43.000 --> 00:20:50.000
+Ghid · Pentru o schimbare vizibilă înlocuiește picnic cu waltz și apasă Search.
+
+00:20:50.000 --> 00:20:56.000
+Ghid · Repetiția trece pe primul loc. Golește acum câmpul central.
+
+00:20:56.000 --> 00:21:03.000
+Ghid · Scrie waltz în Must not have. Repetiția dispare și rămân celelalte două.
+
+00:21:03.000 --> 00:21:09.000
+Ghid · Pentru a reîncepe alege Reset Filter. Verifică dacă toate trei câmpurile sunt goale.
+
+00:21:09.000 --> 00:21:15.000
+Mina · Orchestra poate avea programul. Notițele cu creionul sunt doar pentru mine.
+
+00:21:15.000 --> 00:21:22.000
+Ghid · Alege cine poate vedea elementul. Mina își caută copia în Private Library.
+
+00:21:22.000 --> 00:21:30.000
+Ghid · La fișiere mari verifică cine poate deschide copia partajată. Testează separat accesul destinatarului.
+
+00:21:30.000 --> 00:21:37.000
+Ghid · Înainte să ștergi din flux, deschide copia permanentă și verifică dacă e completă.
+
+00:21:37.000 --> 00:21:44.000
+Ghid · Verifică separat originalul la furnizor. Local nu vezi ce rămâne acolo.
+
+00:21:44.000 --> 00:21:51.000
+Ghid · Mina păstrează originalul. Nu am partajat sau șters nimic.
+
+00:21:51.000 --> 00:21:58.000
+Ghid · Înapoi la Bandstand rehearsal. Tom întreabă de primul vals și proba de sunet.
+
+00:21:58.000 --> 00:22:05.000
+Ghid · Caută documentul sub scrisoare. În Search Results deschide Attachments.
+
+00:22:05.000 --> 00:22:13.000
+Ghid · Recunoașterea optică a caracterelor, OCR, transformă cuvintele din imagine în text.
+
+00:22:13.000 --> 00:22:21.000
+Ghid · Poți căuta „waltz”, lipi textul într-un editor sau traduce.
+
+00:22:21.000 --> 00:22:29.000
+Ghid · Doar textul ocupă de obicei mult mai puțin loc decât scanarea.
+
+00:22:29.000 --> 00:22:36.000
+Ghid · Alege PDF-ul cu subiectul Bandstand rehearsal. Sub File name apare „(no file name)”.
+
+00:22:36.000 --> 00:22:43.000
+Ghid · Apasă View. Aether nu poate deschide PDF-ul local și cere verificarea finalizării descărcării.
+
+00:22:43.000 --> 00:22:50.000
+Ghid · În Attachments starea de jos spune că atașamentul nu e disponibil local.
+
+00:22:50.000 --> 00:22:57.000
+Ghid · Create OCR e gri. Fără scanare, ora primului vals rămâne un mister.
+
+00:22:57.000 --> 00:22:59.320
+June · Port cizmele norocoase.
+
+00:22:59.320 --> 00:23:02.330
+Mina · Eu știu când te vom auzi venind.
+
+00:23:02.330 --> 00:23:06.000
+Mina · Cu zece minute înainte să ajungă cizmele.
+
+00:23:08.000 --> 00:23:15.000
+Ghid · Șterge regulile de text. Luăm două scrisori dintr-un grup anterior de opt.
+
+00:23:15.000 --> 00:23:21.000
+Ghid · Prima e deja selectată.
+
+00:23:21.000 --> 00:23:28.000
+Ghid · Verifică subiectul. Sunday picnic e despre termos și pătură.
+
+00:23:28.000 --> 00:23:35.000
+Ghid · Adaugă Bandstand rehearsal la selecție. Ambele rânduri să fie albastre.
+
+00:23:35.000 --> 00:23:42.000
+Ghid · Jos scrie două din opt selectate. Verifică înainte de combinare.
+
+00:23:42.000 --> 00:23:48.000
+Ghid · Apasă Combine now și urmărește starea de jos.
+
+00:23:48.000 --> 00:23:54.000
+Ghid · La sută la sută apare PDF ready.
+
+00:23:54.000 --> 00:24:01.000
+Ghid · Folosește Save combined PDF, alege un dosar și deschide documentul salvat.
+
+00:24:01.000 --> 00:24:09.000
+Ghid · Pagina unu, Sunday picnic. Tom are termosul. Mina aduce pătura.
+
+00:24:09.000 --> 00:24:17.000
+Ghid · Pagina doi, Bandstand rehearsal. Scrisoarea pune o întrebare. Programul e separat.
+
+00:24:17.000 --> 00:24:22.140
+June · „Promit să las loc în coș pentru sandvișuri de data asta.”
+
+00:24:22.140 --> 00:24:26.020
+June · Of, bunicule. Anul trecut am băut ceai din capac.
+
+00:24:26.020 --> 00:24:28.550
+Mina · Două cești ar fi frumos.
+
+00:24:28.550 --> 00:24:32.470
+June · Stai. N-am mai văzut invitația asta?
+
+00:24:32.470 --> 00:24:37.340
+Mina · Întoarce cartea poștală. Ba da, anul trecut.
+
+00:24:37.340 --> 00:24:41.180
+Mina · Acum împreună la trei. Gata?
+
+00:24:41.180 --> 00:24:43.030
+Mina · Și unu…
+
+00:24:43.030 --> 00:24:44.770
+[Pițigoiul cântă înainte de „doi”.]
+
+00:24:44.770 --> 00:24:46.630
+June · Mi-a luat-o înainte!
+
+00:24:46.630 --> 00:24:49.440
+Mina · Aproape până la doi.
+
+00:24:54.000 --> 00:25:00.000
+[Willowbank Park]
+

@@ -1,0 +1,494 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.720
+Erzähler · Um früher ein elektronisches Schwarzes Brett zu besuchen,
+
+00:00:03.720 --> 00:00:07.360
+Erzähler · rief man per Telefon einen anderen Rechner an.
+
+00:00:07.360 --> 00:00:12.800
+[Ein Modem wählt sich ein.]
+
+00:00:12.800 --> 00:00:14.240
+June · Ist es kaputt?
+
+00:00:14.240 --> 00:00:17.200
+Mina · Nein, Schatz. Es verbindet sich.
+
+00:00:17.200 --> 00:00:18.520
+June · Tut das weh?
+
+00:00:18.520 --> 00:00:22.760
+Mina · Nur wenn unten jemand den Hörer abnimmt.
+
+00:00:22.760 --> 00:00:24.800
+June · Können wir das noch mal hören?
+
+00:00:24.800 --> 00:00:25.920
+Mina · Warum?
+
+00:00:25.920 --> 00:00:28.000
+June · Ich glaube, die streiten sich.
+
+00:00:28.000 --> 00:00:30.600
+[Die Modems versuchen es noch einmal.]
+
+00:00:30.760 --> 00:00:34.640
+Erzähler · Daher kommt der Name. BBS.
+
+00:00:34.640 --> 00:00:37.000
+Erzähler · Bulletin Board System, ein schwarzes Brett.
+
+00:00:37.000 --> 00:00:42.120
+Erzähler · Heute ist das BBS von Aether ein Webserver auf deinem Rechner.
+
+00:00:42.120 --> 00:00:45.960
+Erzähler · Solange der Rechner läuft und dein Board online ist,
+
+00:00:45.960 --> 00:00:48.800
+Erzähler · können Freunde es im Browser besuchen.
+
+00:00:48.800 --> 00:00:52.320
+Mina · Schalten wir unseres nach dem Essen frei?
+
+00:00:52.320 --> 00:00:54.800
+June · Dürfen wir das Geräusch behalten?
+
+00:00:55.020 --> 00:01:00.240
+Tom · Sie ist meine Enkelin. Für mich gilt der Familientarif. Zwei Kekse und ein Stuhl.
+
+00:01:00.820 --> 00:01:06.840
+Erzähler · Das ist Tom. Er hilft seiner Enkelin June, ihr erstes Konzert ins Netz zu stellen.
+
+00:01:07.420 --> 00:01:13.640
+Erzähler · Klick unten auf die rote Reißzwecke. Das ist der BBS-Editor.
+
+00:01:14.220 --> 00:01:20.240
+Erzähler · Die Liste links, die Werkzeuge darunter und die Zellrahmen sind nur für dich.
+
+00:01:20.820 --> 00:01:26.340
+Erzähler · Besucher sehen davon nichts. Schauen wir uns den Unterschied bei der Diashow an.
+
+00:01:26.920 --> 00:01:32.840
+Erzähler · Klick auf ihren Namen. Rechts siehst du, wo Titel und Bilder hinkommen.
+
+00:01:33.420 --> 00:01:39.640
+Tom · Siehst du das Auge neben der Seite? Klick mal drauf. Da! Das hab ich gesucht.
+
+00:01:40.320 --> 00:01:45.740
+Erzähler · Klick noch mal darauf, um die Werkzeuge zurückzuholen.
+
+00:01:46.320 --> 00:01:52.240
+Erzähler · Darunter ist eine große grüne Taste mit Pfeil nach außen. Das ist View site.
+
+00:01:52.820 --> 00:01:58.640
+Erzähler · Das ist die Haustür. Die Seite mit dem goldenen Stern sieht man zuerst.
+
+00:01:59.220 --> 00:02:04.440
+Erzähler · Klick wieder auf die Reißzwecke. Zurück am Werktisch erstellen wir eine Seite.
+
+00:02:04.950 --> 00:02:09.900
+Erzähler · Öffne im BBS Site settings. Gib der Website einen Titel,
+
+00:02:10.050 --> 00:02:14.850
+Erzähler · wähle einen Anzeigenamen und schreib eine Kurzbeschreibung. Dann wähle Apply.
+
+00:02:15.420 --> 00:02:21.340
+Erzähler · Wir bauen die Konzertseite ganz neu. Such links oben in der Liste nach Site.
+
+00:02:21.920 --> 00:02:27.440
+Erzähler · Klick auf das Blatt mit dem Plus. Gib unter Page name Sunday concert ein.
+
+00:02:28.020 --> 00:02:34.240
+Erzähler · Zwei Zeilen, zwei Spalten. Klick auf Apply. Jetzt haben wir vier Felder.
+
+00:02:34.820 --> 00:02:41.340
+Erzähler · Der Streifen ist die Kopfzeile, getrennt von den vier Zellen. Hier soll Junes Name stehen.
+
+00:02:41.920 --> 00:02:48.140
+Erzähler · Klick in die Mitte. Das ist der Kopfzeileneditor. Das Beispiel hat Bild, Titel und Links.
+
+00:02:48.720 --> 00:02:54.440
+Erzähler · Öffne links oben im Feld die Liste. Mit New header bleibt das Beispiel erhalten.
+
+00:02:55.020 --> 00:03:01.040
+Erzähler · Nenn sie Willowbank. So finden wir sie in der Liste. Besucher sehen den Namen nicht.
+
+00:03:01.620 --> 00:03:07.740
+Erzähler · Wir reservieren dafür 15 % des Bildschirms. Apply erstellt den leeren Streifen.
+
+00:03:08.320 --> 00:03:14.940
+Erzähler · Klick hinein und tippe June’s Sunday Bandstand. Das ist der sichtbare Titel.
+
+00:03:15.520 --> 00:03:21.640
+Erzähler · Markiere den Text. Öffne oben die Schriftauswahl. Ich nehme Georgia, 24 Punkt, und klicke auf OK.
+
+00:03:22.220 --> 00:03:28.240
+Erzähler · Wähle unter dem Titel Apply. Auf der Seite steht nun Current Header, Willowbank.
+
+00:03:28.820 --> 00:03:34.940
+Erzähler · Den Titel sehen wir beim Öffnen der Website. Darunter sind noch alle vier Zellen.
+
+00:03:35.520 --> 00:03:41.540
+Erzähler · Klick in die Zelle links oben. Der blaue Rahmen zeigt genau, welche Zelle du bearbeitest.
+
+00:03:42.120 --> 00:03:48.240
+Erzähler · Wähle im Werkzeugkasten das Landschaftsbild. Wir nehmen einen See aus der Bildersammlung.
+
+00:03:48.820 --> 00:03:54.940
+Erzähler · Klick fürs Programm in die leere Zelle rechts. Ist der Rahmen mitgewandert?
+
+00:03:55.520 --> 00:04:01.540
+Erzähler · Eine leere Zelle startet mit dem Textwerkzeug T. Schreib den Ort und jede Uhrzeit in eine eigene Zeile.
+
+00:04:02.120 --> 00:04:08.240
+Erzähler · Tonprobe um Viertel vor zwei. June spielt um zwei. Um halb drei beginnt das Picknick.
+
+00:04:08.820 --> 00:04:15.040
+Erzähler · Klick zum Abschluss in die nächste Zelle. Das Bild bleibt links, das Programm rechts.
+
+00:04:15.620 --> 00:04:21.740
+Erzähler · Jetzt links unten. June hat eine Notiz für ihre Gäste. Letztes Jahr mussten wir uns den Deckel teilen.
+
+00:04:22.320 --> 00:04:28.640
+Erzähler · Gegenüber kommt ein anderes Foto hin. Klick erst in die leere Zelle rechts unten.
+
+00:04:29.220 --> 00:04:36.040
+Erzähler · Klick aufs Bildwerkzeug. Öffne oben die Bilderliste und wähle Forest sunlight.
+
+00:04:36.620 --> 00:04:42.740
+Erzähler · Sehen wir nach. Klick aufs Auge neben Sunday concert. Alle vier Zellen tun ihren Dienst.
+
+00:04:43.320 --> 00:04:50.040
+Erzähler · In dieser Version fehlt in der Vorschau die Überschrift. Prüfen wir auch die echte Website.
+
+00:04:50.620 --> 00:04:56.840
+Erzähler · Klick zum Bearbeiten aufs Auge, dann auf den Stern neben Sunday concert. Gold markiert die Startseite.
+
+00:04:57.420 --> 00:05:03.640
+Erzähler · Wähle View site. Da ist die Überschrift über den beiden Zeilen. Die Werkzeuge sind weg.
+
+00:05:04.220 --> 00:05:09.940
+Erzähler · Über die Reißzwecke kannst du jede Zelle ändern, ohne die Kopfzeile neu zu bauen.
+
+00:05:10.520 --> 00:05:16.740
+Erzähler · Den Seitenrahmen zeigt nur der Editor. Zum Teilen schau nach rechts oben.
+
+00:05:17.320 --> 00:05:23.440
+Erzähler · Ein durchgestrichenes Mikro heißt, das Board ist offline. Es ist der Schalter für die Website.
+
+00:05:24.020 --> 00:05:29.840
+Erzähler · Klick einmal darauf, um zu senden. Warte aufs rote Mikro. Jetzt sind wir online.
+
+00:05:30.420 --> 00:05:36.240
+Erzähler · Lass den Rechner und Aether laufen. Hier liegen die Seiten.
+
+00:05:36.820 --> 00:05:43.140
+Erzähler · Klick auf View site. Schau unten im Fenster auf das lange Adressfeld.
+
+00:05:43.720 --> 00:05:49.640
+Erzähler · Für diese Aufnahme haben wir unsere Adresse verdeckt. Deine kannst du dort kopieren.
+
+00:05:50.220 --> 00:05:55.840
+Erzähler · Ein kleiner Trick. Ein Linksklick leert das Feld für eine neue Adresse.
+
+00:05:56.420 --> 00:06:02.740
+Erzähler · Klick also mit der rechten Maustaste auf die sichtbare Adresse. Wähle im Menü Select All.
+
+00:06:03.320 --> 00:06:08.740
+Erzähler · Ist alles markiert, halte Strg gedrückt und drücke C. Das ist dein Link.
+
+00:06:09.320 --> 00:06:16.040
+Erzähler · Öffne Chrome oder einen anderen Browser. Füge den Link mit Strg+V in die Adressleiste ein und drücke Enter.
+
+00:06:16.620 --> 00:06:22.640
+Erzähler · Freunde können den Link am Handy öffnen, ohne Aether zu installieren.
+
+00:06:23.220 --> 00:06:29.340
+Erzähler · Jede kostenlose Website hat ihre eigene Adresse. Die scheinbar zufälligen Zeichen kennzeichnen den Serverrechner.
+
+00:06:29.920 --> 00:06:36.640
+Erzähler · Sie gehören zur Adresse. Teile sie mit. Ein neuer Titel ändert den Link nicht.
+
+00:06:37.220 --> 00:06:43.440
+Erzähler · Mit Premium kannst du einen freien, einprägsamen Namen wählen. Junes Gratisadresse funktioniert auch so.
+
+00:06:44.020 --> 00:06:50.340
+Erzähler · Zum Abschalten geh in den Editor, klick aufs rote Mikro und wähle Apply.
+
+00:06:50.920 --> 00:06:57.040
+Erzähler · Unter den Öffnungszeiten ist Platz für eine Nachricht. Zum Öffnen klick aufs durchgestrichene Mikro.
+
+00:06:57.620 --> 00:07:03.440
+Erzähler · Wähle links Slideshows. Klick im Raster direkt aufs Foto.
+
+00:07:04.020 --> 00:07:10.040
+Erzähler · Gib ihm einen Titel. Seconds per photo legt die Anzeigedauer jedes Bildes fest.
+
+00:07:10.620 --> 00:07:16.240
+Erzähler · Wähle Coastal sunset in der Liste. Darüber siehst du das Bild, den Titel und eine Zeile zur Küste.
+
+00:07:16.820 --> 00:07:23.640
+Erzähler · Für ein weiteres Bild wähle Add item, such ein Foto aus und gib ihm eine Bildunterschrift.
+
+00:07:24.220 --> 00:07:30.440
+Erzähler · Sortiere die Bilder mit Move up und Move down. Mit Apply speicherst du die Änderungen.
+
+00:07:31.020 --> 00:07:37.340
+Erzähler · Ich breche ab, um das Beispiel zu erhalten. Klick aufs Auge und dann auf Play im Bild.
+
+00:07:37.920 --> 00:07:43.740
+Erzähler · Die Schau öffnet sich im Vollbild. Mit dem Kreuz rechts oben kommst du zurück.
+
+00:07:44.320 --> 00:07:50.240
+Erzähler · June will das Publikum mitentscheiden lassen. Öffne Interactive stories.
+
+00:07:50.820 --> 00:07:56.540
+Erzähler · Klick im Raster auf den Text. Jeder Abschnitt hat einen Namen. Hier ist Start.
+
+00:07:57.120 --> 00:08:03.440
+Erzähler · Nehmen wir eine Idee von June. Klick auf Add item. Diesen Abschnitt nennen wir Bandstand.
+
+00:08:04.020 --> 00:08:10.640
+Erzähler · Im Text hört June eine Melodie vom Teich her. Eine Ente hat Opas Triangel.
+
+00:08:11.220 --> 00:08:17.040
+Erzähler · Tippe zwei öffnende eckige Klammern und den gewünschten Linktext ein.
+
+00:08:17.620 --> 00:08:23.540
+Erzähler · Follow the music, folge der Musik. Dann ein Bindestrich, ein Größerzeichen und der Zielname.
+
+00:08:24.120 --> 00:08:30.140
+Erzähler · Wir nehmen Song aus der Liste. Zwei schließende eckige Klammern dahinter. Das ist eine Wahl.
+
+00:08:30.720 --> 00:08:37.240
+Erzähler · Verlinke Bandstand auch in einem früheren Abschnitt. Wie käme man sonst dorthin?
+
+00:08:37.820 --> 00:08:43.940
+Erzähler · Apply speichert alles. Ich verwerfe den Entwurf und zeige die ursprüngliche Geschichte.
+
+00:08:44.520 --> 00:08:50.540
+Erzähler · Klick aufs Auge. Siehst du die zwei unterstrichenen Möglichkeiten? Suchen wir einen Hinweis. Jetzt sind wir draußen.
+
+00:08:51.120 --> 00:08:57.340
+Erzähler · Wähle FAQ. Klick rechts in die Fragengruppe. Das öffnet die ganze Liste.
+
+00:08:57.920 --> 00:09:03.540
+Erzähler · Wähle eine Frage für die Antwort. Für ein neues Paar klick auf Add item.
+
+00:09:04.120 --> 00:09:10.340
+Erzähler · Oben steht die Frage, wo wir uns für Junes Konzert treffen. Darunter steht, an der Weide.
+
+00:09:10.920 --> 00:09:17.140
+Erzähler · Wähle Apply. Klick aufs Auge, scrolle nach unten und öffne die neue Frage. Da ist die Antwort.
+
+00:09:17.720 --> 00:09:23.740
+Erzähler · News ist anders. Vielleicht willst du jede Woche festhalten, was passiert ist. Das ist ein Blog.
+
+00:09:24.320 --> 00:09:30.240
+Erzähler · Der Stift oben öffnet den Editor. Wähle New für einen privaten Entwurf.
+
+00:09:30.820 --> 00:09:36.740
+Erzähler · Prüfe Datum und Uhrzeit. Gib dem Beitrag einen kurzen Titel. Bei June heißt er The Piccolo Arrived Early.
+
+00:09:37.320 --> 00:09:43.940
+Erzähler · Schreib ins große Feld darunter. Mit den Tasten darüber fügst du Bilder, Video oder Ton hinzu.
+
+00:09:44.520 --> 00:09:50.140
+Erzähler · Gruppiere Beiträge mit Hashtags. Die Diskette speichert den Entwurf. Achte auf Draft saved.
+
+00:09:50.720 --> 00:09:56.640
+Erzähler · Publish ist ein eigener Schritt. Nutze ihn erst, wenn alle den Beitrag lesen dürfen.
+
+00:09:57.220 --> 00:10:03.140
+Erzähler · Jetzt zu den Zahlen. Such oben in der Liste nach Charts. Klick in die erste große Zelle.
+
+00:10:03.720 --> 00:10:09.740
+Erzähler · Auch wenn sie leer aussieht, öffnet ein Klick Chart view options.
+
+00:10:10.320 --> 00:10:16.340
+Erzähler · Wähle eine CSV-Datei mit Zahlenreihen. Wir nehmen das Beispiel Monthly visitors.
+
+00:10:16.920 --> 00:10:22.940
+Erzähler · Öffne Chart type. Ein Balkendiagramm erleichtert den Monatsvergleich.
+
+00:10:23.520 --> 00:10:29.040
+Erzähler · Show values zeigt die Zahlen neben den Balken. Show legend erklärt die Farben.
+
+00:10:29.620 --> 00:10:35.340
+Erzähler · Wähle Apply und klick aufs Auge. Dieselben Zahlen erscheinen als Balken und darunter als Tortenstücke.
+
+00:10:35.950 --> 00:10:39.610
+Erzähler · Tom hat schon eine kleine Webseite gebaut.
+
+00:10:39.810 --> 00:10:44.610
+Erzähler · Da ist die Postkarte. Und endlich die Uhrzeit für den Walzer.
+
+00:10:45.400 --> 00:10:48.560
+Erzähler · Mina hat sogar die Probe hochgeladen.
+
+00:10:49.560 --> 00:10:53.340
+Mina · Jetzt zusammen auf drei. Bereit?
+
+00:10:53.400 --> 00:10:55.130
+Mina · Und eins…
+
+00:10:55.150 --> 00:10:56.850
+[Eine Meise ruft.]
+
+00:10:57.010 --> 00:10:58.570
+June · Er war schneller!
+
+00:10:58.760 --> 00:11:01.110
+Mina · Fast bis zwei geschafft.
+
+00:11:01.900 --> 00:11:04.790
+Erzähler · Der Piccolospieler hat sein eigenes Vorspiel.
+
+00:11:05.490 --> 00:11:09.240
+[Eine Meise ruft und fliegt weg.]
+
+00:11:09.750 --> 00:11:11.860
+Erzähler · Und Opa hat eine Karte gezeichnet.
+
+00:11:12.440 --> 00:11:17.490
+Erzähler · June hat eine Checkliste ergänzt. Letztes Jahr hat niemand Becher mitgebracht.
+
+00:11:18.240 --> 00:11:23.540
+Erzähler · Toms Premium-Konto gilt für bis zu fünf Rechner, seinen mitgerechnet.
+
+00:11:24.190 --> 00:11:29.390
+Erzähler · Das lässt Platz für vier Freunde. Mina kann ohne Aufpreis mitmachen.
+
+00:11:30.290 --> 00:11:34.890
+Erzähler · Öffne Settings. Wähle Manage Registration und dann Manage computers.
+
+00:11:35.540 --> 00:11:39.740
+Erzähler · Jede Zeile steht für einen Rechner. Tom nutzt den ersten.
+
+00:11:40.190 --> 00:11:44.740
+Erzähler · Mina gibt ihm ihre Aether-ID oder die E-Mail-Adresse ihrer Anmeldung.
+
+00:11:45.190 --> 00:11:50.640
+Erzähler · Tom trägt sie hier ein, wählt Find computers und prüft den Rechnernamen.
+
+00:11:51.090 --> 00:11:56.440
+Erzähler · Markiere die Zeile eines verfügbaren Rechners und wähle Add selected.
+
+00:11:57.040 --> 00:12:01.690
+Erzähler · Mina behält ihren Rechner. Tom behält die Rechnung.
+
+00:12:02.580 --> 00:12:07.800
+Tom · Gut. Becher, Stühle und Triangel habe ich. Was fehlt noch?
+
+00:12:08.380 --> 00:12:12.600
+Tom · Ach ja. Meine Enkelin. June! Wir kommen zu spät!
+
+00:12:13.670 --> 00:12:17.040
+Erzähler · Sie haben es in den Park geschafft. Wollen wir sehen, wie das Konzert lief?
+
+00:12:17.620 --> 00:12:23.140
+Erzähler · Diesmal besuchen wir Junes Website. Schau ganz unten in die Mitte.
+
+00:12:23.720 --> 00:12:28.740
+Erzähler · Klick auf das Notizbuch. Es öffnet den Blog. Hier ist ihr jüngster Beitrag, A Day in the Park.
+
+00:12:29.320 --> 00:12:35.040
+Erzähler · Für ältere Geschichten gib ein paar Suchwörter ein oder grenze den Zeitraum ein.
+
+00:12:35.620 --> 00:12:41.340
+Erzähler · Siehst du das Wort park mit der Raute davor? Klick auf #park für Beiträge zum gleichen Thema.
+
+00:12:41.920 --> 00:12:47.240
+Erzähler · Bisher gibt es nur einen. Du siehst Titel, Datum und eine kleine Vorschau.
+
+00:12:47.820 --> 00:12:53.340
+Erzähler · Klick für den ganzen Text auf den Titel. Lies in Ruhe, wie June das Publikum bewertet.
+
+00:13:07.920 --> 00:13:12.240
+Erzähler · Sechs Enten. Und Opa ist sicher, sie kamen wegen der Triangel.
+
+00:13:12.820 --> 00:13:17.640
+Erzähler · Klick unter Junes Namen auf Blog, um zur Liste zurückzukehren.
+
+00:13:18.220 --> 00:13:23.740
+Erzähler · Du magst Junes Geschichten? Was liest sie wohl selbst gern?
+
+00:13:24.320 --> 00:13:30.140
+Erzähler · Klick unten links neben dem Notizbuch auf die Bücherreihe. Das ist Library.
+
+00:13:30.720 --> 00:13:36.840
+Erzähler · Du siehst die Sammlung, die der Betreiber dieses Boards teilt. Probier dieselbe Taste auf einem anderen Board.
+
+00:13:37.420 --> 00:13:42.840
+Erzähler · Vielleicht triffst du jemanden, der alte Radiosendungen sammelt oder so gern gärtnert wie du.
+
+00:13:43.420 --> 00:13:48.340
+Erzähler · Suchen wir ein Buch. Wähle Print. Jetzt sehen wir Books und News.
+
+00:13:48.920 --> 00:13:54.540
+Erzähler · Öffne Books. Jede Karte gibt einen Vorgeschmack. Probier A Flower Book.
+
+00:13:55.120 --> 00:14:01.240
+Erzähler · Hier ist die Beschreibung. Für ein anderes Buch geh zurück. Mit Library oben fängst du neu an.
+
+00:14:01.820 --> 00:14:06.840
+Erzähler · Wo findest du empfohlene Websites? Such rechts nach dem Band.
+
+00:14:07.420 --> 00:14:13.340
+Erzähler · Das öffnet Reviews. Der Betreiber hat die Links nach Tätigkeiten sortiert. Hier sind Build und Create.
+
+00:14:13.920 --> 00:14:19.640
+Erzähler · Scrolle zu Read. Dort führt ein Link zu kostenlosen Büchern, mit einer kurzen Notiz darunter.
+
+00:14:20.220 --> 00:14:24.740
+Erzähler · Klick zum Besuch auf den Namen. So kannst du eine ganze Bibliothek entdecken.
+
+00:14:25.320 --> 00:14:31.040
+Erzähler · Und die Sprechblase neben dem Band? Das ist Chat. So hat Mina Tom kennengelernt.
+
+00:14:31.620 --> 00:14:37.440
+Erzähler · Im Browser kannst du mitlesen. Zum Mitreden öffne das Board in Aether und melde dich an.
+
+00:14:38.020 --> 00:14:43.540
+Erzähler · Spielen wir ihr erstes Gespräch auf Beispielboards nach. So bekommt niemand eine Nachricht.
+
+00:14:44.120 --> 00:14:50.040
+Erzähler · June besuchte mit Opa Minas Board. Sie hatte eine Frage an eine Musikerin.
+
+00:14:50.620 --> 00:14:55.940
+Erzähler · Wie bringt man eine Meise dazu, bis drei zu warten? Opa hat es schon zweimal erklärt.
+
+00:14:56.520 --> 00:15:02.540
+Erzähler · Über der Frage steht bei Posted on, wo sie gestellt wurde. June schrieb sie auf Minas Board.
+
+00:15:03.120 --> 00:15:09.140
+Erzähler · Jetzt sind wir Mina. Wir haben die Frage gelesen und möchten Opa etwas auf seinem Board fragen.
+
+00:15:09.720 --> 00:15:15.440
+Erzähler · Öffne unter Junes Nachricht Choose a board to continue on. Diese Boards gehören zum Gespräch.
+
+00:15:16.020 --> 00:15:21.340
+Erzähler · Wähle Toms Board und klick auf Reply. Das führt uns in Toms Chat.
+
+00:15:21.920 --> 00:15:27.540
+Erzähler · Schreib die Antwort in Message. Lies vor dem Senden die Taste. Dort steht Post on Tom.
+
+00:15:28.120 --> 00:15:34.040
+Erzähler · Mina fragt, ob der Vogel Noten lesen kann. Jetzt liest Tom und kann seinerseits schreiben.
+
+00:15:34.620 --> 00:15:40.640
+Erzähler · Unter ihrer Nachricht wählt er Minas Board, klickt auf Reply und schickt die Antwort dorthin.
+
+00:15:41.220 --> 00:15:46.840
+Erzähler · Nur die Stellen mit Pausen. Ich bin übrigens Tom. Junes Opa.
+
+00:15:47.420 --> 00:15:53.340
+Erzähler · Siehst du den Link unter seiner Antwort? Er führt zurück zur Frage auf Toms Board.
+
+00:15:53.920 --> 00:15:59.740
+Erzähler · So wandert das Gespräch zwischen beiden Räumen. Wer liest, kann als Nächstes schreiben.
+
+00:16:00.320 --> 00:16:05.440
+Erzähler · June sagt, sie hat die beiden bekannt gemacht. Die Meise beansprucht noch immer den ganzen Ruhm.
+

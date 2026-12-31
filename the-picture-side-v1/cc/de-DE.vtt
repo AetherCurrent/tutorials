@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Anleitung · Wo ist das Programm fürs Sonntagskonzert? Es kam per Mail, aber an welche Adresse?
+
+00:00:06.600 --> 00:00:13.900
+Anleitung · In der Familie nutzen Sie Gmail, Yahoo, Hotmail und eine Adresse vom Internetanbieter.
+
+00:00:13.900 --> 00:00:19.700
+Anleitung · Klicken Sie unten auf der Startseite von Aether Current gleich nach dem Schmetterling auf den blauen Umschlag.
+
+00:00:19.700 --> 00:00:25.400
+Anleitung · Das ist Ihre Mailübersicht. Zunächst ein großer leerer Raum.
+
+00:00:25.400 --> 00:00:31.100
+Anleitung · Behalten Sie Ihre Adressen. Verbinden Sie einzeln die Konten, die Sie nutzen dürfen.
+
+00:00:31.100 --> 00:00:36.900
+Anleitung · So finden Sie das Programm mit einer Suche in mehreren Postfächern. Ich zeige es Ihnen.
+
+00:00:36.900 --> 00:00:42.800
+Anleitung · Die bunten Symbole öffnen Websites. Fürs erste Konto suchen Sie das leere Feld unter Compose.
+
+00:00:42.800 --> 00:00:48.600
+Anleitung · Klicken Sie rechts auf den kleinen Pfeil. Wählen Sie Add or reconnect email.
+
+00:00:48.600 --> 00:00:54.300
+Anleitung · Klicken Sie im Fenster auf Choose provider und suchen Sie Ihren Mailanbieter.
+
+00:00:54.300 --> 00:01:01.100
+Anleitung · Fehlt er, wählen Sie Other provider / ISP. Das sehen wir gleich mit Mina.
+
+00:01:01.100 --> 00:01:08.000
+Anleitung · Folgen Sie nur dem Beispiel für Ihr Konto. Beginnen wir mit unserem Freund Tom.
+
+00:01:08.000 --> 00:01:15.000
+Anleitung · Tom wählt seinen Anbieter Yahoo Mail. Fehlende Anbieter behandeln wir danach.
+
+00:01:15.000 --> 00:01:21.000
+Anleitung · Tom braucht zweierlei. Die vollständige Adresse sagt Yahoo, welches Postfach gemeint ist.
+
+00:01:21.000 --> 00:01:28.000
+Anleitung · Das App-Passwort erlaubt Aether den Zugriff. Auf der Website meldet Tom sich wie gewohnt an.
+
+00:01:28.000 --> 00:01:35.000
+Anleitung · Geben Sie unter Email address die ganze Adresse ein, auch den Teil nach dem Klammeraffen.
+
+00:01:35.000 --> 00:01:42.000
+Anleitung · Reply name sehen Ihre Empfänger als Namen. Tom nimmt Tom Mercer.
+
+00:01:42.000 --> 00:01:49.000
+Anleitung · Der Name ist nur eine Beschriftung. Eine Änderung wechselt nicht das Postfach.
+
+00:01:49.000 --> 00:01:57.000
+Anleitung · Das App-Passwort gewährt Zugriff aufs Postfach. Wählen Sie Create app password.
+
+00:01:57.000 --> 00:02:05.000
+Anleitung · Melden Sie sich wie üblich bei Yahoo an. Bestätigen Sie Ihre Identität unbeobachtet.
+
+00:02:05.000 --> 00:02:12.000
+Anleitung · Bei geänderten Menüs suchen Sie in der Yahoo-Hilfe nach „App-Passwörter“. Prüfen Sie das Konto.
+
+00:02:12.000 --> 00:02:20.000
+Anleitung · Unter Account Security finden Sie External connections. Wählen Sie dort Create app password.
+
+00:02:20.000 --> 00:02:27.000
+Anleitung · Nennen Sie die App zur Erinnerung „Aether“. Wählen Sie Generate password. Halten Sie das Ergebnis geheim.
+
+00:02:27.000 --> 00:02:35.000
+Anleitung · Fügen Sie das Yahoo-Passwort hier unter App password for Aether Current ein.
+
+00:02:35.000 --> 00:02:42.000
+Anleitung · Am eigenen PC entscheiden Sie, ob Windows es speichern soll. Wählen Sie dann Connect.
+
+00:02:42.000 --> 00:02:49.000
+Anleitung · Connect ist grau, weil private Felder leer sind. Wir haben Toms Konto hier nicht verbunden.
+
+00:02:49.000 --> 00:02:54.000
+Mina · Brauche ich für Mailo eine andere Adresse?
+
+00:02:54.000 --> 00:02:59.000
+Anleitung · Behalte deine, Mina. Zurück zur Liste.
+
+00:02:59.000 --> 00:03:05.000
+Anleitung · Fehlt der Dienst, wählen Sie Other provider / ISP.
+
+00:03:05.000 --> 00:03:13.000
+Anleitung · Hier ist Minas Formular. Sie braucht auch die Einstellungen für Posteingang und -ausgang.
+
+00:03:13.000 --> 00:03:20.000
+Anleitung · Geben Sie Ihre vollständige Adresse und den gewünschten Absendernamen an.
+
+00:03:20.000 --> 00:03:28.000
+Anleitung · Bei Email or app password bestimmt der Anbieter, welches Passwort die App braucht.
+
+00:03:28.000 --> 00:03:35.000
+Anleitung · Mailo führt App-Passwörter unter Optionen, Sicherheit. Dafür ist eine Bestätigung in zwei Schritten nötig.
+
+00:03:35.000 --> 00:03:42.000
+Anleitung · Aktuelle Serverdaten finden Sie in Mailos Webmail unter Optionen, Synchronisierung.
+
+00:03:42.000 --> 00:03:49.000
+Anleitung · Vergleichen Sie Servernamen, Ports und Sicherheitseinstellungen mit den aktuellen Anweisungen Ihres Anbieters.
+
+00:03:49.000 --> 00:03:57.000
+Anleitung · IMAP empfängt Post. Mina nutzt mail.mailo.com, Port 993, mit SSL/TLS.
+
+00:03:57.000 --> 00:04:05.000
+Anleitung · SMTP versendet Post. Mina nutzt wieder mail.mailo.com, diesmal Port 465 mit SSL/TLS.
+
+00:04:05.000 --> 00:04:12.000
+Mina · Aha, die Namen sind gleich. Auf die zwei kleinen Zahlen muss ich achten.
+
+00:04:12.000 --> 00:04:20.000
+Anleitung · Prüfen Sie beide Zeilen und wählen Sie Connect. Aether testet beide Verbindungen vor dem Speichern.
+
+00:04:20.000 --> 00:04:28.000
+Anleitung · Sie kommen nicht weiter? Welche Taste ist grau und auf wessen Seite sind Sie?
+
+00:04:28.000 --> 00:04:36.000
+Anleitung · Tom hat seinen Namen eingetragen. Was fehlt noch?
+
+00:04:36.000 --> 00:04:44.000
+Anleitung · Seine Mailadresse und das App-Passwort fehlen.
+
+00:04:44.000 --> 00:04:52.000
+Anleitung · Angenommen, die Website des Anbieters lässt Sie kein App-Passwort erstellen.
+
+00:04:52.000 --> 00:05:00.000
+Anleitung · Können Sie dort Mails lesen? Falls nicht, klären Sie das zuerst mit dem Anbieter.
+
+00:05:00.000 --> 00:05:08.000
+Anleitung · Falls ja, suchen Sie in der Hilfe nach „Mail-Apps von Drittanbietern“. Gemeint sind Programme wie dieses.
+
+00:05:08.000 --> 00:05:16.000
+Anleitung · Manche Anbieter verlangen die Freigabe auf ihrer Website. Andere vergeben ein eigenes Passwort.
+
+00:05:16.000 --> 00:05:24.000
+Anleitung · Fehlt die Option, prüfen Sie, ob Ihre Identität in zwei Schritten bestätigt werden muss.
+
+00:05:24.000 --> 00:05:32.000
+Anleitung · Neues Konto? Fragen Sie nach einer Wartefrist. Jeder Anbieter hat eigene Regeln.
+
+00:05:32.000 --> 00:05:40.000
+Anleitung · Yahoo empfiehlt einen Browser, mit dem Sie sich schon mehrere Tage anmelden.
+
+00:05:40.000 --> 00:05:48.000
+Anleitung · Im Betrieb oder in der Schule muss eventuell die Kontoverwaltung Mail-Apps zulassen.
+
+00:05:48.000 --> 00:05:56.000
+Anleitung · Ich würde fragen, ob ich mit meiner Adresse eine andere App nutzen kann und welche Anmeldeverfahren es gibt.
+
+00:05:56.000 --> 00:06:04.000
+Anleitung · Nennen Sie die fehlende Option. Behalten Sie Passwörter und Prüfcodes für sich.
+
+00:06:04.000 --> 00:06:12.000
+Anleitung · Bitten Sie nach dem Verbinden einen Freund um eine Mail. Antworten Sie und fragen Sie nach dem Empfang.
+
+00:06:12.000 --> 00:06:20.000
+Anleitung · Kommt nur sein Brief an, prüfen Sie den Postausgang. Lassen Sie den Eingang unverändert.
+
+00:06:20.000 --> 00:06:28.000
+Anleitung · Geht nur der Versand, vergleichen Sie die Eingangsdaten mit den Angaben des Anbieters.
+
+00:06:28.000 --> 00:06:35.600
+Anleitung · Weitere Konten fügen Sie unter Compose hinzu. Wählen Sie zum Wechseln eine Adresse.
+
+00:06:35.600 --> 00:06:42.000
+Anleitung · Hier ist Minas Posteingang. Suchen Sie Toms Mail mit dem Betreff The Bandstand.
+
+00:06:42.000 --> 00:06:47.120
+Anleitung · Mina ist aus New York zu ihrem Freund Tom auf Vancouver Island gekommen.
+
+00:06:47.120 --> 00:06:52.360
+Anleitung · Das ist June, Toms neunjährige Enkelin. Ihre Mutter hat sie in den Saal gebracht.
+
+00:06:52.360 --> 00:06:56.680
+Anleitung · Sie probt mit Mina fürs Sonntagskonzert. June spielt Klavier.
+
+00:06:56.680 --> 00:07:02.600
+Anleitung · Tom hat zu Hause eine Postkarte im Klavierhocker gefunden und Mina davon geschrieben.
+
+00:07:02.600 --> 00:07:06.380
+June · Hör mal. Opa hat dir geschrieben.
+
+00:07:06.380 --> 00:07:10.720
+June · „Soll ich sie für dein Album einscannen?“ Ach, Opa.
+
+00:07:10.720 --> 00:07:14.730
+June · Die Karte war mein Lesezeichen in meinem allerersten Klavierbuch.
+
+00:07:14.730 --> 00:07:17.330
+Mina · Wann hast du das Buch zuletzt aufgeschlagen?
+
+00:07:17.330 --> 00:07:20.620
+June · Ich kam mit den Füßen nicht an die Pedale.
+
+00:07:20.620 --> 00:07:25.000
+Mina · Da ist die kleine rote Fahne! Schickst du mir das Bild?
+
+00:07:25.000 --> 00:07:31.000
+Anleitung · Öffnen Sie eine Mail zum Lesen. Hier schreibt Tom über die Probe.
+
+00:07:31.000 --> 00:07:38.000
+Anleitung · Der erste blaue Pfeil oben rechts antwortet dem Absender.
+
+00:07:38.000 --> 00:07:45.000
+Anleitung · Prüfen Sie vor dem Versand die Adresse unter To. Bei einer neuen Mail kommt sie hierhin.
+
+00:07:45.000 --> 00:07:51.000
+Anleitung · Tom sieht Minas Antwort bei Yahoo. Ja, nur die Bildseite.
+
+00:07:51.000 --> 00:07:57.000
+Mina · Lass die Ränder dran, ja? Ich mag die weich gewordenen Ecken.
+
+00:07:57.000 --> 00:08:01.160
+June · Sonntag spiele ich Klavier. Üben wir das Einzählen noch mal?
+
+00:08:01.160 --> 00:08:03.520
+Mina · Wie weit kam ich letztes Mal?
+
+00:08:03.520 --> 00:08:07.640
+June · Ich habe schon eingesetzt, als du vor dem Zählen Luft geholt hast.
+
+00:08:13.000 --> 00:08:19.000
+Anleitung · Wählen Sie in Mail oben links Compose.
+
+00:08:19.000 --> 00:08:26.000
+Anleitung · New message zeigt Adressen, Betreff und Textfeld zusammen.
+
+00:08:26.000 --> 00:08:33.000
+Anleitung · Prüfen Sie zuerst From. Minas Betreff beginnt mit Bandstand rehearsal.
+
+00:08:33.000 --> 00:08:40.000
+Anleitung · Schreiben Sie ein paar Worte. Ein Entwurf lohnt sich auch ohne Empfänger.
+
+00:08:40.000 --> 00:08:46.000
+Anleitung · Schließen Sie die unfertige Nachricht mit dem Kreuz oben rechts.
+
+00:08:46.000 --> 00:08:52.000
+Anleitung · Öffnen Sie Drafts. Eine Mail wartet.
+
+00:08:52.000 --> 00:08:59.000
+Anleitung · Wählen Sie das Einzählen am Betreff aus. Suchen Sie Ihre erste Zeile.
+
+00:08:59.000 --> 00:09:06.000
+Anleitung · Der Text ist wieder in Compose. Zum Senden fehlt noch Toms Adresse.
+
+00:09:06.000 --> 00:09:13.000
+Anleitung · Das Mikrofon am Ende von To öffnet Audio email.
+
+00:09:13.000 --> 00:09:20.000
+Anleitung · Sie sehen das Livebild der Kamera. Wir haben es zum Schutz der Privatsphäre verdeckt.
+
+00:09:20.000 --> 00:09:27.000
+Anleitung · Attach erlaubt zehn Sekunden. Hier ist Stream audio mit einer Minute gewählt.
+
+00:09:27.000 --> 00:09:34.000
+Anleitung · Beim Streaming muss Ihr BBS beim Empfang online sein. Zum kurzen Einzählen wählen Sie Attach.
+
+00:09:34.000 --> 00:09:42.000
+Anleitung · Wenn Sie bereit sind, drücken Sie Record. Warten Sie vor dem Zählen einen Schlag.
+
+00:09:42.000 --> 00:09:49.000
+Mina · Eins… zwei… drei. Wie schön! Ich bin bis drei gekommen.
+
+00:09:49.000 --> 00:09:57.000
+Anleitung · Hören Sie die Aufnahme ab und prüfen Sie To. Minas Entwurf fehlt noch Toms Adresse.
+
+00:09:57.000 --> 00:10:05.000
+Anleitung · Es ist noch ein Entwurf. Kein Audioanhang zum Abspielen in Aether oder Yahoo.
+
+00:10:05.000 --> 00:10:11.000
+Mina · Moment. Wir haben Publikum auf dem Fensterbrett.
+
+00:10:11.000 --> 00:10:18.000
+Anleitung · Klicken Sie neben dem Mikrofon auf die Kamera für Video email.
+
+00:10:18.000 --> 00:10:24.000
+Anleitung · Die Vorschau steht über Record. Darunter finden Sie die zwei Versandarten.
+
+00:10:24.000 --> 00:10:31.000
+Anleitung · Attach erlaubt zehn Sekunden für einen kurzen Clip als Anhang.
+
+00:10:31.000 --> 00:10:38.000
+Anleitung · Hier ist Stream video gewählt. Mina hat bis zu sechzig Sekunden.
+
+00:10:38.000 --> 00:10:46.000
+Anleitung · Lesen Sie den Hinweis. Ihr BBS muss beim Empfang der Mail online sein.
+
+00:10:46.000 --> 00:10:52.000
+Anleitung · Die Szene ist gestellt. Achten Sie auf den Zweig vor Minas Fenster.
+
+00:10:52.000 --> 00:10:58.010
+[Eine Meise ruft und fliegt los.]
+
+00:10:58.010 --> 00:11:00.080
+June · Hat er sich gerade verbeugt?
+
+00:11:00.080 --> 00:11:04.000
+Mina · Ja. Die Zugabe gibt er in der Hecke.
+
+00:11:07.000 --> 00:11:14.000
+Anleitung · Stoppen Sie Ihre Aufnahme und sehen Sie sie an. Wählen Sie vor dem Bestätigen das Kartenbild.
+
+00:11:14.000 --> 00:11:21.000
+Anleitung · Hier ein anderes Beispiel bis hin zu Minas Posteingang.
+
+00:11:21.000 --> 00:11:28.000
+Anleitung · Das ist ein normaler MP4-Anhang. Suchen Sie die Videokachel unter der Mail.
+
+00:11:28.000 --> 00:11:35.000
+Anleitung · Tom steht in To. Mina hat sich für eine Kopie in Bcc eingetragen.
+
+00:11:35.000 --> 00:11:41.000
+Anleitung · Der grüne Papierflieger sendet die Mail. Prüfen Sie das Empfängerpostfach.
+
+00:11:41.000 --> 00:11:48.000
+Anleitung · Hier ist Minas Kopie. Suchen Sie das kleine Vorschaubild unter der Mail.
+
+00:11:48.000 --> 00:11:55.000
+Anleitung · Klicken Sie darauf. Aether öffnet das MP4 und zeigt den Flug der Meise.
+
+00:11:55.000 --> 00:12:03.000
+Anleitung · Mina bekam eine Datei. Suchen Sie im Webmail beim selben Betreff nach Player, Download oder Link.
+
+00:12:03.000 --> 00:12:10.000
+Anleitung · In Aether läuft der Anhang. Yahoo und Streaming müssen wir noch getrennt testen.
+
+00:12:10.000 --> 00:12:17.000
+Anleitung · Nun zur Bildseite. Mina schickt den Scan an Tom und behält eine Kopie.
+
+00:12:17.000 --> 00:12:23.000
+Anleitung · Mit der Büroklammer neben To hängen Sie eine normale Datei an.
+
+00:12:23.000 --> 00:12:30.000
+Anleitung · Prüfen Sie Vorschaubild und Dateinamen unter dem Brief, bevor Sie Send anklicken.
+
+00:12:30.000 --> 00:12:37.000
+Anleitung · In Outbox wartet die Karte auf den Versand.
+
+00:12:37.000 --> 00:12:44.000
+Anleitung · Danach sehen Sie in Sent nach. Prüfen Sie Ordner und Betreff.
+
+00:12:44.000 --> 00:12:50.000
+Anleitung · Auf der Empfängerseite öffnet Mina ihre Kopie in Aether.
+
+00:12:50.000 --> 00:12:57.000
+Anleitung · Das Foto steht im Brief und als Miniatur in der Anhangsleiste.
+
+00:12:57.000 --> 00:13:01.440
+Anleitung · Rechtsklick auf die Miniatur für Vorschau, Speichern oder Drucken.
+
+00:13:01.440 --> 00:13:03.160
+[Die Karte füllt den Bildschirm.]
+
+00:13:03.160 --> 00:13:04.000
+[Eine Ente quakt.]
+
+00:13:04.000 --> 00:13:10.000
+Mina · Die kommt ins Album gleich neben die Sonntagsprogramme.
+
+00:13:10.000 --> 00:13:17.000
+Anleitung · Die Bücher unten öffnen die Bibliothek. Ein gespeichertes Echo kann auch ein Bild verschicken.
+
+00:13:17.000 --> 00:13:24.000
+Anleitung · Beginnen Sie mit Bild und Titel. Wir nennen die Karte Willowbank Park.
+
+00:13:24.000 --> 00:13:26.000
+Anleitung · Hier sind die Kategorien.
+
+00:13:26.000 --> 00:13:28.000
+[Öffnen Sie Print, dann Documents.]
+
+00:13:28.000 --> 00:13:31.000
+[Oben ist die Spirale „Create Echo“.]
+
+00:13:31.000 --> 00:13:38.000
+Anleitung · Klicken Sie im Entwurf neben der Büroklammer auf die Spirale für gespeicherte Karten.
+
+00:13:38.000 --> 00:13:45.000
+Anleitung · In Attach Echo from Library wählen Sie links den Ordner und rechts die Karte.
+
+00:13:45.000 --> 00:13:52.000
+Anleitung · Attach ist ohne Kartenwahl grau. Prüfen Sie Ordner und Karte vor dem Versand.
+
+00:13:52.000 --> 00:13:59.000
+Anleitung · Für Eingänge in der Bibliothek wählen Sie unter Incoming Feeds die Option Email.
+
+00:13:59.000 --> 00:14:06.000
+Anleitung · Wählen Sie das Empfängerkonto und suchen Sie das Eingangsdatum.
+
+00:14:06.000 --> 00:14:13.000
+Anleitung · Beachten Sie die Null bei Mina. Ihr JPEG ist in Mail, aber hier gibt es keine Karte nach Datum abzulegen.
+
+00:14:13.000 --> 00:14:20.000
+Anleitung · Hier sind beide Ziele. Zum Behalten einer Karte suchen Sie Move to permanent Library.
+
+00:14:20.000 --> 00:14:27.000
+Anleitung · Mina will ihre Kopie in Private Library. Public Library ist zum Teilen.
+
+00:14:27.000 --> 00:14:34.000
+Anleitung · Öffnen Sie nach dem Verschieben den Zielordner und prüfen Sie das Bild. Das Original bleibt in Mail.
+
+00:14:34.000 --> 00:14:38.680
+Mina · Apropos Programme… wo ist das für diesen Sonntag?
+
+00:14:38.680 --> 00:14:42.020
+June · „Hier ist das Sonntagsprogramm.“ Wo denn, Opa?
+
+00:14:42.020 --> 00:14:43.330
+Mina · Weißt du was?
+
+00:14:43.330 --> 00:14:46.120
+Mina · Schick mir einen Lageplan fürs letzte.
+
+00:14:54.000 --> 00:14:59.000
+[Kapitel 2 · Posteingang ordnen]
+
+00:14:59.000 --> 00:15:05.000
+Anleitung · Zurück über den Umschlag. Jetzt wissen wir, dass der Brief irgendwo hier ist.
+
+00:15:05.000 --> 00:15:12.000
+Anleitung · Dieselbe Post. Picknick, Probe und Postkarte sind drei verschiedene Mails.
+
+00:15:12.000 --> 00:15:18.000
+Mina · Finden wir heraus, wann der erste Walzer beginnt.
+
+00:15:18.000 --> 00:15:25.000
+Anleitung · Geben wir Newslettern einen eigenen Platz. Hier ein Abo vom Saatguthandel.
+
+00:15:25.000 --> 00:15:31.000
+Anleitung · Suchen Sie rechts in der Absenderzeile die blaue Raute.
+
+00:15:31.000 --> 00:15:38.000
+Anleitung · Edit hashtags öffnet sich. Ein Absenderetikett hält Post gleicher Herkunft zusammen.
+
+00:15:38.000 --> 00:15:45.000
+Anleitung · Geben Sie oben links Newsletters ein. Klicken Sie daneben auf Add.
+
+00:15:45.000 --> 00:15:52.000
+Anleitung · Rechts ist das neue Etikett. Der Abwärtspfeil bedeutet Filed, abgelegt.
+
+00:15:52.000 --> 00:15:59.000
+Anleitung · Der Umschlag setzt Inbox, der Pfeil Filed. Prüfen Sie vor Änderungen, wer das Etikett teilt.
+
+00:15:59.000 --> 00:16:06.000
+Anleitung · Vorsicht mit dem roten Papierkorb. Das kann alle Absender des Etiketts betreffen.
+
+00:16:06.000 --> 00:16:12.000
+Anleitung · Öffnen Sie über den Mails das Ablagemenü. Hier die fünf Ansichten der Reihe nach.
+
+00:16:12.000 --> 00:16:19.000
+Anleitung · All Excluding Filed ist die Alltagsansicht ohne abgelegte Post.
+
+00:16:19.000 --> 00:16:25.000
+Anleitung · Unter Filed finden Sie beiseitegelegte Mails.
+
+00:16:25.000 --> 00:16:32.000
+Anleitung · Da ist sie. Filed ist gewählt und unten steht der Saatgut-Newsletter.
+
+00:16:32.000 --> 00:16:38.000
+Anleitung · Priority Filed ist leer. Der Newsletter steht in Filed, aber nicht hier.
+
+00:16:38.000 --> 00:16:45.000
+Anleitung · All Including Filed zeigt den normalen Eingang und die abgelegte Post zusammen.
+
+00:16:45.000 --> 00:16:53.000
+Anleitung · All Including Priority Filed ergänzt den Eingang um wichtige Post. Hier gibt es keine.
+
+00:16:53.000 --> 00:16:59.000
+Anleitung · Für ein einzelnes Etikett gehen Sie etwas tiefer. Da ist Newsletters.
+
+00:16:59.000 --> 00:17:05.000
+Mina · Kann ich der ganzen Kapelle auf einmal schreiben?
+
+00:17:05.000 --> 00:17:12.000
+Anleitung · Die violetten Figuren bei der Raute öffnen Mailing lists.
+
+00:17:12.000 --> 00:17:19.000
+Anleitung · Geben Sie der Liste einen Namen, den Sie beim Schreiben erkennen.
+
+00:17:19.000 --> 00:17:25.000
+Anleitung · Hier Bandstand rehearsal. Klicken Sie daneben auf Add.
+
+00:17:25.000 --> 00:17:32.000
+Anleitung · Wählen Sie jemanden aus Suggestions. Der Rechtspfeil fügt die Person hinzu.
+
+00:17:32.000 --> 00:17:39.000
+Anleitung · Rechts stehen jetzt zwei. Der Linkspfeil entfernt das gewählte Mitglied.
+
+00:17:39.000 --> 00:17:46.000
+Anleitung · Klicken Sie auf OK. Prüfen Sie in Compose vor dem Senden die Adressen der Liste.
+
+00:17:46.000 --> 00:17:49.320
+June · Moment mal. Wer spielt denn Piccolo?
+
+00:17:49.320 --> 00:17:50.780
+Mina · Wen habe ich vergessen?
+
+00:17:50.780 --> 00:17:54.540
+June · Meinen kleinen Freund vom Fensterbrett? Er hat vorgespielt.
+
+00:17:54.540 --> 00:18:00.160
+Mina · Ach, der steht auf einer anderen Liste. Hauptsächlich Sonnenblumenkerne.
+
+00:18:06.000 --> 00:18:13.000
+Anleitung · Eine Verteilerliste dient dem Versand. Ordnen Sie die Antworten mit einem Absenderetikett.
+
+00:18:13.000 --> 00:18:20.000
+Anleitung · Geben Sie der Probengruppe ein eigenes Etikett mit Filed. Lassen Sie Newsletters unverändert.
+
+00:18:20.000 --> 00:18:27.000
+Anleitung · Der Umschlag gehört diesem Absender. Prüfen Sie vor Prioritätsänderungen Etikett und Absenderzahl.
+
+00:18:27.000 --> 00:18:34.000
+Anleitung · Prüfen Sie Priority Filed. Die Priorität der Probengruppe blieb unverändert.
+
+00:18:34.000 --> 00:18:41.000
+Anleitung · Eine einzelne Mail löschen Sie mit dem roten Papierkorb in ihrer Zeile.
+
+00:18:41.000 --> 00:18:48.000
+Anleitung · Schauen Sie links in Trash. Toms Briefe brauchen wir noch.
+
+00:18:48.000 --> 00:18:54.000
+Anleitung · Oben im Posteingang gibt es zweimal From.
+
+00:18:54.000 --> 00:19:01.000
+Anleitung · Das erste meint ein Datum. Legen Sie Beginn und Ende des Zeitraums fest.
+
+00:19:01.000 --> 00:19:08.000
+Anleitung · All time erweitert den Zeitraum. Achten Sie bei der Absenderwahl auf die Daten.
+
+00:19:08.000 --> 00:19:15.000
+Anleitung · Das zweite From meint den Absender. Öffnen Sie Anyone und wählen Sie Toms Adresse.
+
+00:19:15.000 --> 00:19:22.000
+Anleitung · Drei Briefe von Tom. Links ist Search Results unterstrichen und All time angehakt.
+
+00:19:22.000 --> 00:19:29.000
+Anleitung · Markieren Sie Attachment. Nur Bandstand rehearsal mit dem Programm bleibt.
+
+00:19:29.000 --> 00:19:36.000
+Anleitung · Entfernen Sie das Häkchen. Alle drei sind zurück. Geben Sie neben Search rehearsal ein.
+
+00:19:36.000 --> 00:19:43.000
+Anleitung · Klicken Sie auf Search. Ein Brief in Search Results. Prüfen Sie das Original in Inbox.
+
+00:19:43.000 --> 00:19:49.000
+Anleitung · Hier steht Bandstand rehearsal in der ursprünglichen Liste. Merken Sie sich den Betreff.
+
+00:19:49.000 --> 00:19:55.100
+Anleitung · Das vermisste Programm? Klicken Sie unter den Weblinks auf den goldenen Schlüssel.
+
+00:19:55.100 --> 00:20:02.000
+Anleitung · Haken Sie bei jeder möglichen Adresse Received an. Eine Suche erfasst alle diese Postfächer.
+
+00:20:02.000 --> 00:20:09.000
+Anleitung · Lassen Sie nur Minas Received markiert. Geben Sie bandstand in Must have ein.
+
+00:20:09.000 --> 00:20:15.000
+Anleitung · Klicken Sie unten auf Search. Prüfen Sie vor der Regeländerung die Zahl.
+
+00:20:15.000 --> 00:20:22.000
+Anleitung · Drei Treffer. Das ist unser Ausgangswert für dieses Postfach.
+
+00:20:22.000 --> 00:20:29.000
+Anleitung · Lesen Sie die drei Betreffzeilen. bandstand, Bandstand postcard und Bandstand rehearsal.
+
+00:20:29.000 --> 00:20:36.000
+Anleitung · Lassen Sie bandstand stehen. Geben Sie in der Mitte unter May have picnic ein.
+
+00:20:36.000 --> 00:20:43.000
+Anleitung · May have heißt bevorzugt. Treffer mit picnic stehen vorn, alle drei mit bandstand bleiben.
+
+00:20:43.000 --> 00:20:50.000
+Anleitung · Für einen sichtbaren Unterschied ersetzen Sie picnic durch waltz und klicken auf Search.
+
+00:20:50.000 --> 00:20:56.000
+Anleitung · Die Probe steht zuerst. Leeren Sie nun das mittlere Feld.
+
+00:20:56.000 --> 00:21:03.000
+Anleitung · Geben Sie waltz in Must not have ein. Die Probe entfällt, die anderen zwei bleiben.
+
+00:21:03.000 --> 00:21:09.000
+Anleitung · Mit Reset Filter beginnen Sie neu. Prüfen Sie, ob alle drei Felder leer sind.
+
+00:21:09.000 --> 00:21:15.000
+Mina · Die Kapelle kann das Programm haben. Meine Bleistiftnotizen sind nur für mich.
+
+00:21:15.000 --> 00:21:22.000
+Anleitung · Bestimmen Sie, wer das sehen darf. Mina sucht ihre Kopie in Private Library.
+
+00:21:22.000 --> 00:21:30.000
+Anleitung · Prüfen Sie bei großen Dateien, wer die Freigabe öffnen kann. Testen Sie den Empfängerzugriff gesondert.
+
+00:21:30.000 --> 00:21:37.000
+Anleitung · Prüfen Sie die dauerhafte Kopie auf Vollständigkeit, bevor Sie den Feed-Eintrag entfernen.
+
+00:21:37.000 --> 00:21:44.000
+Anleitung · Prüfen Sie das Original beim Anbieter gesondert. Die lokale Ansicht zeigt nicht, was dort bleibt.
+
+00:21:44.000 --> 00:21:51.000
+Anleitung · Mina behält die Originalkarte. Wir haben nichts geteilt oder gelöscht.
+
+00:21:51.000 --> 00:21:58.000
+Anleitung · Zurück zu Bandstand rehearsal. Tom fragt nach dem ersten Walzer und der Tonprobe.
+
+00:21:58.000 --> 00:22:05.000
+Anleitung · Suchen Sie das Dokument unter dem Brief. Öffnen Sie unter Search Results die Attachments.
+
+00:22:05.000 --> 00:22:13.000
+Anleitung · Optische Zeichenerkennung, kurz OCR, macht aus Wörtern im Scan Text.
+
+00:22:13.000 --> 00:22:21.000
+Anleitung · Sie können „waltz“ suchen, den Text in einen Editor kopieren oder übersetzen.
+
+00:22:21.000 --> 00:22:29.000
+Anleitung · Reiner Text braucht meist viel weniger Platz als der Scan.
+
+00:22:29.000 --> 00:22:36.000
+Anleitung · Wählen Sie das PDF mit dem Betreff Bandstand rehearsal. Unter File name steht „(no file name)“.
+
+00:22:36.000 --> 00:22:43.000
+Anleitung · Klicken Sie auf View. Aether kann das lokale PDF nicht öffnen und bittet, den Download zu prüfen.
+
+00:22:43.000 --> 00:22:50.000
+Anleitung · In Attachments steht unten, dass der Anhang lokal nicht verfügbar ist.
+
+00:22:50.000 --> 00:22:57.000
+Anleitung · Create OCR ist grau. Ohne den Scan bleibt die Uhrzeit des ersten Walzers ein Rätsel.
+
+00:22:57.000 --> 00:22:59.320
+June · Ich trage meine Glücksstiefel.
+
+00:22:59.320 --> 00:23:02.330
+Mina · Ich weiß schon, wann wir dich kommen hören.
+
+00:23:02.330 --> 00:23:06.000
+Mina · Zehn Minuten bevor die Stiefel da sind.
+
+00:23:08.000 --> 00:23:15.000
+Anleitung · Löschen Sie die Suchregeln. Wir nehmen zwei Briefe aus einer früheren Gruppe von acht.
+
+00:23:15.000 --> 00:23:21.000
+Anleitung · Der erste ist schon gewählt.
+
+00:23:21.000 --> 00:23:28.000
+Anleitung · Prüfen Sie den Betreff. Sunday picnic handelt von Thermoskanne und Decke.
+
+00:23:28.000 --> 00:23:35.000
+Anleitung · Wählen Sie zusätzlich Bandstand rehearsal. Beide Zeilen müssen blau bleiben.
+
+00:23:35.000 --> 00:23:42.000
+Anleitung · Unten steht, dass zwei von acht gewählt sind. Prüfen Sie das vor dem Zusammenfügen.
+
+00:23:42.000 --> 00:23:48.000
+Anleitung · Klicken Sie auf Combine now und beobachten Sie den Status unten.
+
+00:23:48.000 --> 00:23:54.000
+Anleitung · Bei hundert Prozent wechselt er zu PDF ready.
+
+00:23:54.000 --> 00:24:01.000
+Anleitung · Wählen Sie Save combined PDF, einen Ordner und öffnen Sie das gespeicherte Dokument.
+
+00:24:01.000 --> 00:24:09.000
+Anleitung · Seite eins, Sunday picnic. Tom hat die Kanne. Mina bringt die Decke mit.
+
+00:24:09.000 --> 00:24:17.000
+Anleitung · Seite zwei, Bandstand rehearsal. Der Brief enthält eine Frage. Das Programm ist separat.
+
+00:24:17.000 --> 00:24:22.140
+June · „Diesmal lasse ich im Korb Platz für die Brote. Versprochen.“
+
+00:24:22.140 --> 00:24:26.020
+June · Ach, Opa. Letztes Jahr tranken wir Tee aus dem Deckel.
+
+00:24:26.020 --> 00:24:28.550
+Mina · Zwei Tassen wären schön.
+
+00:24:28.550 --> 00:24:32.470
+June · Moment. Kenne ich die Einladung nicht schon?
+
+00:24:32.470 --> 00:24:37.340
+Mina · Dreh die Karte um. Ja, vom letzten Jahr.
+
+00:24:37.340 --> 00:24:41.180
+Mina · Jetzt zusammen auf drei. Bereit?
+
+00:24:41.180 --> 00:24:43.030
+Mina · Und eins…
+
+00:24:43.030 --> 00:24:44.770
+[Die Meise zwitschert vor „zwei“.]
+
+00:24:44.770 --> 00:24:46.630
+June · Er war schneller!
+
+00:24:46.630 --> 00:24:49.440
+Mina · Fast bis zwei.
+
+00:24:54.000 --> 00:25:00.000
+[Willowbank Park]
+

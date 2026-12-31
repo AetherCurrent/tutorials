@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Panduan · Di mana atur cara konsert Ahad? Ada yang menghantarnya melalui e-mel, tapi ke alamat mana?
+
+00:00:06.600 --> 00:00:13.900
+Panduan · Keluarga anda ada Gmail, Yahoo, Hotmail, juga alamat dari pembekal internet.
+
+00:00:13.900 --> 00:00:19.700
+Panduan · Di bawah laman utama Aether Current, klik sampul surat biru tepat selepas kupu-kupu.
+
+00:00:19.700 --> 00:00:25.400
+Panduan · Ini papan pemuka surat anda. Ketika mula dibuka, ruang ini kosong.
+
+00:00:25.400 --> 00:00:31.100
+Panduan · Kekalkan alamat sedia ada. Sambung satu per satu akaun yang boleh anda gunakan.
+
+00:00:31.100 --> 00:00:36.900
+Panduan · Lalu cari atur cara tadi di beberapa kotak masuk serentak. Saya tunjukkan.
+
+00:00:36.900 --> 00:00:42.800
+Panduan · Pintasan berwarna membuka laman web. Untuk akaun pertama, cari kotak kosong di bawah Karang.
+
+00:00:42.800 --> 00:00:48.600
+Panduan · Klik anak panah kecil di hujung kanan. Pilih tambah atau sambung semula e-mel.
+
+00:00:48.600 --> 00:00:54.300
+Panduan · Di tetingkap baru, klik Pilih pembekal. Cari perkhidmatan yang menangani surat anda.
+
+00:00:54.300 --> 00:01:01.100
+Panduan · Jika tak ada, pilih Pembekal lain / ISP. Sebentar lagi kita cuba bersama Mina.
+
+00:01:01.100 --> 00:01:08.000
+Panduan · Ikuti sahaja contoh yang sesuai dengan akaun anda. Mulakan dengan rakan kita Tom.
+
+00:01:08.000 --> 00:01:15.000
+Panduan · Tom menggunakan Yahoo, jadi ia memilih Yahoo Mail. Perkhidmatan lain kita bincangkan selepas ini.
+
+00:01:15.000 --> 00:01:21.000
+Panduan · Tom perlu dua perkara. Alamat lengkap memberitahu Yahoo kotak surat mana yang dimaksud.
+
+00:01:21.000 --> 00:01:28.000
+Panduan · Kata laluan aplikasi membenarkan Aether menggunakannya. Tom tetap masuk ke laman Yahoo seperti biasa.
+
+00:01:28.000 --> 00:01:35.000
+Panduan · Di ruang alamat e-mel, taip alamat lengkap termasuk bahagian selepas tanda @.
+
+00:01:35.000 --> 00:01:42.000
+Panduan · Penerima akan melihat nama balasan. Tom menggunakan Tom Mercer.
+
+00:01:42.000 --> 00:01:49.000
+Panduan · Nama itu hanya label. Mengubahnya tak mengubah kotak surat yang dibuka.
+
+00:01:49.000 --> 00:01:57.000
+Panduan · Supaya Aether boleh menggunakan kotak ini, pilih Cipta kata laluan aplikasi.
+
+00:01:57.000 --> 00:02:05.000
+Panduan · Masuk sendiri ke laman Yahoo seperti biasa. Lakukan pengesahan identiti secara sulit.
+
+00:02:05.000 --> 00:02:12.000
+Panduan · Jika menu berpindah, cari “kata laluan aplikasi” di Bantuan Yahoo. Pastikan akaunnya betul.
+
+00:02:12.000 --> 00:02:20.000
+Panduan · Di Keselamatan akaun, cari Sambungan luaran lalu pilih Cipta kata laluan aplikasi.
+
+00:02:20.000 --> 00:02:27.000
+Panduan · Beri nama Aether supaya mudah dikenali. Pilih cipta kata laluan dan rahsiakan hasilnya.
+
+00:02:27.000 --> 00:02:35.000
+Panduan · Kembali ke sini, tampal kata laluan yang dijana oleh Yahoo di ruang kata laluan aplikasi Aether Current.
+
+00:02:35.000 --> 00:02:42.000
+Panduan · Di PC sendiri, tentukan sama ada Windows boleh menyimpannya. Lalu pilih Sambung.
+
+00:02:42.000 --> 00:02:49.000
+Panduan · Butang dikelabukan kerana maklumat peribadi belum diisi. Kami tak menyambungkan akaun Tom di skrin.
+
+00:02:49.000 --> 00:02:54.000
+Mina · Perlu alamat lain untuk Mailo?
+
+00:02:54.000 --> 00:02:59.000
+Panduan · Gunakan sahaja alamatmu, Mina. Kita kembali ke senarai.
+
+00:02:59.000 --> 00:03:05.000
+Panduan · Jika tak tersenarai, pilih Pembekal lain / ISP.
+
+00:03:05.000 --> 00:03:13.000
+Panduan · Ini borang lengkap Mina. Ia juga perlu tetapan masuk dan keluar dari pembekal.
+
+00:03:13.000 --> 00:03:20.000
+Panduan · Isi alamat lengkap dan nama yang ingin dilihat pembaca ketika anda membalas.
+
+00:03:20.000 --> 00:03:28.000
+Panduan · Pembekal menentukan perlu kata laluan e-mel atau aplikasi.
+
+00:03:28.000 --> 00:03:35.000
+Panduan · Di Mailo, buka Pilihan lalu Keselamatan. Kata laluan aplikasi memerlukan pengesahan dua langkah.
+
+00:03:35.000 --> 00:03:42.000
+Panduan · Untuk tetapan pelayan terkini Mailo, buka Pilihan di mel web dan cari Penyegerakan.
+
+00:03:42.000 --> 00:03:49.000
+Panduan · Padankan tiap nama pelayan, port, dan tetapan keselamatan dengan petunjuk terkini pembekal.
+
+00:03:49.000 --> 00:03:57.000
+Panduan · IMAP menerima surat. Mina menggunakan mail.mailo.com, port 993, SSL/TLS.
+
+00:03:57.000 --> 00:04:05.000
+Panduan · SMTP menghantar surat. Masih mail.mailo.com, kali ini port 465, SSL/TLS.
+
+00:04:05.000 --> 00:04:12.000
+Mina · Oh, namanya sama. Dua angka kecil itu yang mesti kuperhatikan.
+
+00:04:12.000 --> 00:04:20.000
+Panduan · Semak kedua-dua baris lalu pilih Sambung. Aether menyemak kedua-dua sambungan sebelum menyimpan akaun.
+
+00:04:20.000 --> 00:04:28.000
+Panduan · Jika tersekat, butang mana yang dikelabukan dan laman siapa yang anda lihat?
+
+00:04:28.000 --> 00:04:36.000
+Panduan · Lihat borang Tom. Namanya telah diisi. Apa yang kurang?
+
+00:04:36.000 --> 00:04:44.000
+Panduan · Alamat e-mel dan kata laluan aplikasi masih kosong.
+
+00:04:44.000 --> 00:04:52.000
+Panduan · Bagaimana jika laman pembekal tak membenarkan pembuatan kata laluan aplikasi?
+
+00:04:52.000 --> 00:05:00.000
+Panduan · Boleh membaca e-mel di laman mereka? Jika tidak, selesaikan dahulu dengan mereka.
+
+00:05:00.000 --> 00:05:08.000
+Panduan · Jika boleh, cari “aplikasi e-mel pihak ketiga” di pusat bantuan. Maksudnya aplikasi seperti ini.
+
+00:05:08.000 --> 00:05:16.000
+Panduan · Ada pembekal yang meminta kelulusan di lamannya, ada yang memberi kata laluan khusus.
+
+00:05:16.000 --> 00:05:24.000
+Panduan · Jika pilihannya tak ada, semak sama ada perlu pengesahan dua langkah untuk mengesahkan identiti sekali lagi.
+
+00:05:24.000 --> 00:05:32.000
+Panduan · Akaun baru? Tanya sama ada perlu melalui tempoh menunggu. Peraturan setiap pembekal berbeza.
+
+00:05:32.000 --> 00:05:40.000
+Panduan · Yahoo menyarankan pelayar yang biasa dipakai masuk selama beberapa hari.
+
+00:05:40.000 --> 00:05:48.000
+Panduan · Di pejabat atau sekolah, pentadbir akaun mungkin perlu membenarkan aplikasi e-mel.
+
+00:05:48.000 --> 00:05:56.000
+Panduan · Saya akan bertanya begini. Bolehkah alamat saya dipakai di aplikasi lain? Kaedah log masuk mana yang disokong?
+
+00:05:56.000 --> 00:06:04.000
+Panduan · Jelaskan pilihan mana yang hilang. Jangan berikan kata laluan atau kod pengesahan.
+
+00:06:04.000 --> 00:06:12.000
+Panduan · Selepas disambungkan, minta rakan menghantar surat. Balas dan pastikan ia menerimanya.
+
+00:06:12.000 --> 00:06:20.000
+Panduan · Jika suratnya tiba tapi balasan tak sampai, semak tetapan keluar. Jangan ubah yang masuk.
+
+00:06:20.000 --> 00:06:28.000
+Panduan · Boleh menghantar tapi tak menerima? Padankan tetapan masuk dengan petunjuk pembekal.
+
+00:06:28.000 --> 00:06:35.600
+Panduan · Tambah akaun melalui menu yang sama di bawah Karang. Pilih alamat untuk bertukar kotak masuk.
+
+00:06:35.600 --> 00:06:42.000
+Panduan · Ini kotak masuk Mina. Cari surat Tom dengan subjek The Bandstand.
+
+00:06:42.000 --> 00:06:47.120
+Panduan · Mina datang dari New York ke Pulau Vancouver mengunjungi rakannya Tom.
+
+00:06:47.120 --> 00:06:52.360
+Panduan · Ini June, cucu Tom yang berumur sembilan tahun. Ibunya menghantar June ke dewan.
+
+00:06:52.360 --> 00:06:56.680
+Panduan · Ia berlatih bersama Mina untuk konsert Ahad. June bermain piano.
+
+00:06:56.680 --> 00:07:02.600
+Panduan · Di rumah, Tom menjumpai poskad di bangku piano dan menghantar berita ke Mina.
+
+00:07:02.600 --> 00:07:06.380
+June · Dengar ini. Datuk menghantar e-mel untukmu.
+
+00:07:06.380 --> 00:07:10.720
+June · “Mahu Datuk imbas untuk albummu?” Aduh, Datuk.
+
+00:07:10.720 --> 00:07:14.730
+June · Poskad itu penanda buku di buku piano pertama saya.
+
+00:07:14.730 --> 00:07:17.330
+Mina · Bila kali terakhir kamu buka buku itu?
+
+00:07:17.330 --> 00:07:20.620
+June · Ketika kakiku belum sampai ke pedal.
+
+00:07:20.620 --> 00:07:25.000
+Mina · Itulah bendera merah kecil itu! Boleh hantar gambarnya?
+
+00:07:25.000 --> 00:07:31.000
+Panduan · Buka surat untuk membaca. Ini surat Tom yang lain tentang latihan.
+
+00:07:31.000 --> 00:07:38.000
+Panduan · Anak panah biru pertama di kanan atas untuk membalas penghantar.
+
+00:07:38.000 --> 00:07:45.000
+Panduan · Sebelum menghantar, semak alamat di Kepada. Ini letaknya pada surat baru.
+
+00:07:45.000 --> 00:07:51.000
+Panduan · Yahoo Tom memaparkan balasan Mina. Ia setuju, cukup bahagian bergambar.
+
+00:07:51.000 --> 00:07:57.000
+Mina · Jangan potong tepinya, ya? Aku suka sudut yang sudah haus dan lembut.
+
+00:07:57.000 --> 00:08:01.160
+June · Aku main piano hari Ahad. Boleh latihan kiraan lagi?
+
+00:08:01.160 --> 00:08:03.520
+Mina · Terakhir aku sampai kiraan berapa?
+
+00:08:03.520 --> 00:08:07.640
+June · Saya mula main ketika kamu menarik nafas sebelum mengira.
+
+00:08:13.000 --> 00:08:19.000
+Panduan · Kembali di Surat, pilih Karang di kiri atas.
+
+00:08:19.000 --> 00:08:26.000
+Panduan · Tetingkap surat baru menyatukan alamat, subjek, dan tempat menulis.
+
+00:08:26.000 --> 00:08:33.000
+Panduan · Semak Dari dulu. Mina menaip subjek Bandstand rehearsal.
+
+00:08:33.000 --> 00:08:40.000
+Panduan · Karang beberapa kata. Draf berguna walaupun sebelum memilih penerima.
+
+00:08:40.000 --> 00:08:46.000
+Panduan · Tutup tulisan yang belum siap dengan tanda silang kanan atas.
+
+00:08:46.000 --> 00:08:52.000
+Panduan · Buka Draf. Ada satu surat menunggu.
+
+00:08:52.000 --> 00:08:59.000
+Panduan · Pilih kiraan awal berdasarkan subjek. Cari baris pertama yang anda tulis.
+
+00:08:59.000 --> 00:09:06.000
+Panduan · Surat kembali ke tetingkap Karang. Masih perlu alamat Tom sebelum dihantar.
+
+00:09:06.000 --> 00:09:13.000
+Panduan · Mikrofon di hujung Kepada membuka e-mel suara.
+
+00:09:13.000 --> 00:09:20.000
+Panduan · Ada pratonton kamera langsung. Gambarnya kami tutup demi privasi.
+
+00:09:20.000 --> 00:09:27.000
+Panduan · Lampiran boleh sepuluh saat. Pilihan sekarang, penstriman audio, memberi masa seminit.
+
+00:09:27.000 --> 00:09:34.000
+Panduan · Untuk penstriman, BBS anda mesti dalam talian ketika surat tiba. Untuk kiraan pendek, pilih Lampirkan.
+
+00:09:34.000 --> 00:09:42.000
+Panduan · Tekan Rakam apabila bersedia. Berhenti satu detik sebelum mengira.
+
+00:09:42.000 --> 00:09:49.000
+Mina · Satu… dua… tiga. Bagus, aku sampai tiga!
+
+00:09:49.000 --> 00:09:57.000
+Panduan · Dengarkan semula dan semak penerima sebelum menghantar. Draf Mina masih perlu alamat Tom.
+
+00:09:57.000 --> 00:10:05.000
+Panduan · Ini masih draf. Belum ada lampiran suara yang boleh dimainkan di Aether atau Yahoo.
+
+00:10:05.000 --> 00:10:11.000
+Mina · Tunggu. Ada penonton di ambang tingkap.
+
+00:10:11.000 --> 00:10:18.000
+Panduan · Kamera di sebelah mikrofon membuka surat video.
+
+00:10:18.000 --> 00:10:24.000
+Panduan · Pratonton ada di atas Rakam. Di bawah butang ada dua pilihan penghantaran.
+
+00:10:24.000 --> 00:10:31.000
+Panduan · Lampiran boleh sepuluh saat. Gunakan untuk klip pendek bersama surat.
+
+00:10:31.000 --> 00:10:38.000
+Panduan · Penstriman video dipilih. Mina ada masa hingga enam puluh saat.
+
+00:10:38.000 --> 00:10:46.000
+Panduan · Baca pemberitahuan di bawah. BBS mesti dalam talian ketika orang itu menerima surat.
+
+00:10:46.000 --> 00:10:52.000
+Panduan · Paparan kamera ini dilakonkan. Lihat dahan tepat di luar tingkap Mina.
+
+00:10:52.000 --> 00:10:58.010
+[Burung chickadee berkicau lalu terbang.]
+
+00:10:58.010 --> 00:11:00.080
+June · Tadi dia tunduk memberi hormat?
+
+00:11:00.080 --> 00:11:04.000
+Mina · Ya. Dia tampil lagi di pagar pokok.
+
+00:11:07.000 --> 00:11:14.000
+Panduan · Ketika merakam sendiri, hentikan dan mainkan semula. Pilih gambar kad sebelum mengesahkan.
+
+00:11:14.000 --> 00:11:21.000
+Panduan · Ini contoh lain yang boleh kita ikuti sampai kotak masuk Mina.
+
+00:11:21.000 --> 00:11:28.000
+Panduan · Ini lampiran MP4 biasa. Cari kotak video di bawah surat.
+
+00:11:28.000 --> 00:11:35.000
+Panduan · Tom di ruang Kepada. Mina mengisi Bcc dengan alamatnya sendiri supaya dapat salinan.
+
+00:11:35.000 --> 00:11:41.000
+Panduan · Pesawat kertas hijau menghantar surat. Sekarang semak kotak penerima.
+
+00:11:41.000 --> 00:11:48.000
+Panduan · Ini salinan Mina. Cari imej kecil video di bawah surat.
+
+00:11:48.000 --> 00:11:55.000
+Panduan · Klik gambar kecil itu. Aether membuka MP4 dan memainkan adegan burung terbang.
+
+00:11:55.000 --> 00:12:03.000
+Panduan · Mina menerima fail. Di mel web, semak subjek yang sama untuk pemain, muat turun, atau pautan.
+
+00:12:03.000 --> 00:12:10.000
+Panduan · Lampiran telah dimainkan di Aether. Main balik Yahoo dan penghantaran penstriman perlu diuji berasingan.
+
+00:12:10.000 --> 00:12:17.000
+Panduan · Sekarang bahagian bergambar. Mina menghantar imbasan kepada Tom dan menyimpan salinan.
+
+00:12:17.000 --> 00:12:23.000
+Panduan · Gunakan klip kertas di sebelah Kepada untuk melampirkan fail biasa.
+
+00:12:23.000 --> 00:12:30.000
+Panduan · Semak imej kecil dan nama fail di bawah surat sebelum mengklik Hantar.
+
+00:12:30.000 --> 00:12:37.000
+Panduan · Poskad menunggu penghantaran di Kotak keluar.
+
+00:12:37.000 --> 00:12:44.000
+Panduan · Selepas dihantar, lihat Dihantar. Semak folder serta subjeknya.
+
+00:12:44.000 --> 00:12:50.000
+Panduan · Sekarang pihak penerima. Mina membuka salinannya di Aether.
+
+00:12:50.000 --> 00:12:57.000
+Panduan · Gambar kelihatan dalam surat dan imej kecilnya di bar lampiran.
+
+00:12:57.000 --> 00:13:01.440
+Panduan · Klik kanan imej kecil untuk pratonton, simpan lampiran, atau cetak.
+
+00:13:01.440 --> 00:13:03.160
+[Poskad memenuhi skrin.]
+
+00:13:03.160 --> 00:13:04.000
+[Itik berbunyi.]
+
+00:13:04.000 --> 00:13:10.000
+Mina · Akan kuletakkan di album, tepat di sebelah atur cara hari Ahad.
+
+00:13:10.000 --> 00:13:17.000
+Panduan · Buku di bawah membuka Perpustakaan. Echo tersimpan juga boleh dipakai menghantar gambar.
+
+00:13:17.000 --> 00:13:24.000
+Panduan · Mulakan dengan gambar dan tajuk. Kita namakan kad ini Willowbank Park.
+
+00:13:24.000 --> 00:13:26.000
+Panduan · Ini senarai kategori.
+
+00:13:26.000 --> 00:13:28.000
+[Buka Print, lalu Documents.]
+
+00:13:28.000 --> 00:13:31.000
+[Ke atas. Ikon lingkaran ialah Create Echo.]
+
+00:13:31.000 --> 00:13:38.000
+Panduan · Di draf, klik lingkaran di sebelah klip kertas untuk mencari kad tersimpan.
+
+00:13:38.000 --> 00:13:45.000
+Panduan · Di Lampirkan Echo dari Perpustakaan, pilih folder di kiri dan kad di kanan.
+
+00:13:45.000 --> 00:13:52.000
+Panduan · Butang dikelabukan kerana belum ada kad dipilih. Semak folder dan kad sebelum menghantar.
+
+00:13:52.000 --> 00:13:59.000
+Panduan · Untuk bahan masuk di Perpustakaan, buka Suapan masuk dan pilih E-mel.
+
+00:13:59.000 --> 00:14:06.000
+Panduan · Pilih akaun penerima surat. Lalu cari tarikh kedatangannya.
+
+00:14:06.000 --> 00:14:13.000
+Panduan · Angka sifar di sebelah alamat Mina penting. JPEG ada di Surat, tapi tak ada kad di sini untuk diarkibkan mengikut tarikh.
+
+00:14:13.000 --> 00:14:20.000
+Panduan · Ada dua tujuan Perpustakaan. Untuk menyimpan kad yang diterima, cari Pindah ke Perpustakaan kekal.
+
+00:14:20.000 --> 00:14:27.000
+Panduan · Mina ingin salinannya di Perpustakaan peribadi. Perpustakaan awam untuk berkongsi.
+
+00:14:27.000 --> 00:14:34.000
+Panduan · Selepas pindah, buka kembali folder destinasi dan semak gambar. Aslinya masih di Surat.
+
+00:14:34.000 --> 00:14:38.680
+Mina · Bercakap tentang atur cara… yang Ahad ini mana?
+
+00:14:38.680 --> 00:14:42.020
+June · “Ini atur cara Ahad.” Di mana, Atuk?
+
+00:14:42.020 --> 00:14:43.330
+Mina · Begini sahaja.
+
+00:14:43.330 --> 00:14:46.120
+Mina · Hantar peta untuk mencari yang lalu, Atuk.
+
+00:14:54.000 --> 00:14:59.000
+[Bab 2 · Manfaatkan kotak masuk]
+
+00:14:59.000 --> 00:15:05.000
+Panduan · Masuk lagi melalui sampul surat. Kali ini kita tahu suratnya ada di dalam.
+
+00:15:05.000 --> 00:15:12.000
+Panduan · Ini surat-menyurat yang sama. Perkelahan, latihan, dan poskad adalah tiga surat berbeza.
+
+00:15:12.000 --> 00:15:18.000
+Mina · Mari kita semak bila waltz pertama bermula.
+
+00:15:18.000 --> 00:15:25.000
+Panduan · Asingkan surat berita. Ini langganan dari syarikat benih.
+
+00:15:25.000 --> 00:15:31.000
+Panduan · Cari tanda pagar biru di hujung kanan baris penghantar.
+
+00:15:31.000 --> 00:15:38.000
+Panduan · Penyunting tanda pagar terbuka. Tanda pagar penghantar mengumpulkan surat dari tempat yang sama.
+
+00:15:38.000 --> 00:15:45.000
+Panduan · Taip Newsletters di kiri atas. Klik Tambah di sebelah nama.
+
+00:15:45.000 --> 00:15:52.000
+Panduan · Tanda pagar baru ada di kanan. Anak panah bawah bermakna Diarkibkan.
+
+00:15:52.000 --> 00:15:59.000
+Panduan · Sampul surat untuk Kotak masuk, anak panah untuk Diarkibkan. Semak penghantar yang berkongsi tanda pagar sebelum mengubahnya.
+
+00:15:59.000 --> 00:16:06.000
+Panduan · Hati-hati dengan tong merah. Tetapan itu boleh mempengaruhi semua penghantar yang menggunakan tanda pagar itu.
+
+00:16:06.000 --> 00:16:12.000
+Panduan · Buka menu arkib di atas surat. Kita lihat kelima-lima paparan satu demi satu.
+
+00:16:12.000 --> 00:16:19.000
+Panduan · Sehari-hari gunakan Semua kecuali arkib. Surat yang diarkibkan tak muncul.
+
+00:16:19.000 --> 00:16:25.000
+Panduan · Cari surat yang diasingkan di Diarkibkan.
+
+00:16:25.000 --> 00:16:32.000
+Panduan · Ini dia. Diarkibkan dipilih dan surat berita benih muncul di bawah.
+
+00:16:32.000 --> 00:16:38.000
+Panduan · Arkib keutamaan kosong. Surat berita ada di arkib biasa, bukan di sini.
+
+00:16:38.000 --> 00:16:45.000
+Panduan · Semua termasuk arkib menggabungkan kotak masuk biasa dan surat yang diarkibkan.
+
+00:16:45.000 --> 00:16:53.000
+Panduan · Semua termasuk arkib keutamaan menambah surat keutamaan ke kotak masuk. Di sini tak ada contohnya.
+
+00:16:53.000 --> 00:16:59.000
+Panduan · Untuk satu tanda pagar, lihat lebih bawah. Ada Newsletters.
+
+00:16:59.000 --> 00:17:05.000
+Mina · Boleh hantar ke seluruh kumpulan muzik serentak?
+
+00:17:05.000 --> 00:17:12.000
+Panduan · Ikon orang ungu di sebelah tanda pagar membuka senarai alamat.
+
+00:17:12.000 --> 00:17:19.000
+Panduan · Beri nama yang mudah dikenali ketika menulis.
+
+00:17:19.000 --> 00:17:25.000
+Panduan · Di sini Bandstand rehearsal. Klik Tambah di sebelah nama.
+
+00:17:25.000 --> 00:17:32.000
+Panduan · Pilih seseorang dari Cadangan. Gunakan anak panah kanan untuk memasukkannya.
+
+00:17:32.000 --> 00:17:39.000
+Panduan · Sekarang ada dua orang di kanan. Anak panah kiri mengeluarkan ahli terpilih.
+
+00:17:39.000 --> 00:17:46.000
+Panduan · Klik OK. Ketika menggunakan senarai di Karang, semak alamat sebelum menghantar.
+
+00:17:46.000 --> 00:17:49.320
+June · Tunggu dulu. Siapa yang main pikolo?
+
+00:17:49.320 --> 00:17:50.780
+Mina · Siapa yang tertinggal?
+
+00:17:50.780 --> 00:17:54.540
+June · Rakan kecilku di tingkap? Dia telah menyertai uji bakat.
+
+00:17:54.540 --> 00:18:00.160
+Mina · Oh, dia di senarai lain. Isinya terutama kuaci bunga matahari.
+
+00:18:06.000 --> 00:18:13.000
+Panduan · Senarai alamat untuk surat keluar. Untuk mengatur balasan masuk, gunakan tanda pagar penghantar.
+
+00:18:13.000 --> 00:18:20.000
+Panduan · Beri kumpulan latihan tanda pagar berasingan dan atur ke Diarkibkan. Biarkan Newsletters.
+
+00:18:20.000 --> 00:18:27.000
+Panduan · Sampul surat itu milik penghantar ini. Semak tanda pagar dan jumlah penghantar sebelum mengubah keutamaan.
+
+00:18:27.000 --> 00:18:34.000
+Panduan · Semak hasil di Arkib keutamaan. Keutamaan kumpulan latihan belum kita ubah.
+
+00:18:34.000 --> 00:18:41.000
+Panduan · Untuk membuang satu surat, gunakan tong merah pada baris surat itu.
+
+00:18:41.000 --> 00:18:48.000
+Panduan · Semak Sampah di kiri. Simpan surat Tom untuk langkah berikutnya.
+
+00:18:48.000 --> 00:18:54.000
+Panduan · Di atas kotak masuk ada dua kawalan bertuliskan From.
+
+00:18:54.000 --> 00:19:01.000
+Panduan · Yang pertama tarikh. Tetapkan mula dan akhir tempoh yang diinginkan.
+
+00:19:01.000 --> 00:19:08.000
+Panduan · Sepanjang masa memperluas julat. Perhatikan tarikh semasa memilih penghantar.
+
+00:19:08.000 --> 00:19:15.000
+Panduan · From kedua bermakna penghantar. Buka Sesiapa sahaja dan pilih alamat Tom.
+
+00:19:15.000 --> 00:19:22.000
+Panduan · Tiga surat dari Tom. Hasil carian bergaris di kiri dan Sepanjang masa ditandakan.
+
+00:19:22.000 --> 00:19:29.000
+Panduan · Tandakan Lampiran. Tinggal Bandstand rehearsal, yang mengandungi atur cara.
+
+00:19:29.000 --> 00:19:36.000
+Panduan · Buang tanda Lampiran. Tiga surat kembali. Taip rehearsal di sebelah Cari.
+
+00:19:36.000 --> 00:19:43.000
+Panduan · Klik Cari. Ada satu surat yang sesuai. Klik Kotak masuk untuk melihat aslinya.
+
+00:19:43.000 --> 00:19:49.000
+Panduan · Inilah Bandstand rehearsal di senarai awal. Perhatikan subjek itu.
+
+00:19:49.000 --> 00:19:55.100
+Panduan · Ingat atur cara yang hilang? Klik kunci emas di bawah pintasan laman web.
+
+00:19:55.100 --> 00:20:02.000
+Panduan · Tandakan Diterima pada setiap alamat yang mungkin menerimanya. Cari di semua kotak itu serentak.
+
+00:20:02.000 --> 00:20:09.000
+Panduan · Kali ini hanya tandakan Diterima milik Mina. Taip bandstand di Mesti ada.
+
+00:20:09.000 --> 00:20:15.000
+Panduan · Klik Cari di bawah. Lihat jumlahnya sebelum menukar peraturan.
+
+00:20:15.000 --> 00:20:22.000
+Panduan · Tiga hasil. Itu jumlah awal untuk kotak ini.
+
+00:20:22.000 --> 00:20:29.000
+Panduan · Ketiga-tiganya ialah bandstand, Bandstand postcard, dan Bandstand rehearsal.
+
+00:20:29.000 --> 00:20:36.000
+Panduan · Biarkan bandstand. Di kotak tengah, May have, taip picnic.
+
+00:20:36.000 --> 00:20:43.000
+Panduan · May have bermakna diutamakan. Hasil picnic di atas, tapi ketiga-tiga surat bandstand tetap ada.
+
+00:20:43.000 --> 00:20:50.000
+Panduan · Supaya kelihatan perbezaannya, tukar picnic dengan waltz dan klik Cari.
+
+00:20:50.000 --> 00:20:56.000
+Panduan · Surat latihan paling atas. Sekarang kosongkan kotak tengah.
+
+00:20:56.000 --> 00:21:03.000
+Panduan · Masukkan waltz di Tidak boleh ada. Latihan hilang dan tinggal dua hasil lain.
+
+00:21:03.000 --> 00:21:09.000
+Panduan · Untuk bermula semula, pilih Tetapkan semula penapis. Pastikan ketiga-tiga kotak frasa kosong.
+
+00:21:09.000 --> 00:21:15.000
+Mina · Kumpulan muzik boleh ambil atur cara. Catatan pensilku hanya untukku.
+
+00:21:15.000 --> 00:21:22.000
+Panduan · Pilih siapa yang boleh melihatnya. Mina mencari salinannya di Perpustakaan peribadi.
+
+00:21:22.000 --> 00:21:30.000
+Panduan · Untuk item besar, semak siapa yang boleh membuka salinan bersama. Uji akses penerima secara berasingan.
+
+00:21:30.000 --> 00:21:37.000
+Panduan · Sebelum membuang item suapan, buka kembali salinan kekal dan semak kelengbilanya.
+
+00:21:37.000 --> 00:21:44.000
+Panduan · Semak juga aslinya di pembekal e-mel. Paparan setempat sahaja tak menunjukkan apa yang masih ada di sana.
+
+00:21:44.000 --> 00:21:51.000
+Panduan · Mina menyimpan poskad asli. Kami tidak berkongsi atau memadam apa-apa.
+
+00:21:51.000 --> 00:21:58.000
+Panduan · Kembali ke Bandstand rehearsal. Tom menanyakan waltz pertama dan ujian bunyi.
+
+00:21:58.000 --> 00:22:05.000
+Panduan · Cari dokumen di bawah surat. Di Hasil carian, buka Lampiran.
+
+00:22:05.000 --> 00:22:13.000
+Panduan · Pengecaman aksara optik atau OCR mengubah kata dalam gambar imbasan menjadi teks.
+
+00:22:13.000 --> 00:22:21.000
+Panduan · Anda boleh mencari “waltz”, menampal teks di penyunting, atau menterjemahkannya.
+
+00:22:21.000 --> 00:22:29.000
+Panduan · Bila hanya menyimpan teks, fail biasanya jauh lebih kecil daripada imbasan.
+
+00:22:29.000 --> 00:22:36.000
+Panduan · Pilih PDF. Subjeknya Bandstand rehearsal. Nama fail tertulis “(no file name)”.
+
+00:22:36.000 --> 00:22:43.000
+Panduan · Klik Lihat. Aether tak boleh membuka PDF setempat dan meminta kita menyemak sama ada muat turun telah selesai.
+
+00:22:43.000 --> 00:22:50.000
+Panduan · Kembali di Lampiran, status bawah menyatakan lampiran tak tersedia secara setempat.
+
+00:22:50.000 --> 00:22:57.000
+Panduan · Buat OCR dikelabukan. Sampai imbasan terbuka, masa waltz pertama masih misteri.
+
+00:22:57.000 --> 00:22:59.320
+June · Aku akan pakai but bertuahku.
+
+00:22:59.320 --> 00:23:02.330
+Mina · Aku tahu bila langkahmu akan terdengar.
+
+00:23:02.330 --> 00:23:06.000
+Mina · Kira-kira sepuluh minit sebelum but itu sampai.
+
+00:23:08.000 --> 00:23:15.000
+Panduan · Padam peraturan frasa. Berikutnya kita gunakan dua daripada lapan surat sebelumnya.
+
+00:23:15.000 --> 00:23:21.000
+Panduan · Surat pertama telah dipilih.
+
+00:23:21.000 --> 00:23:28.000
+Panduan · Semak subjek pertama. Sunday picnic tentang kelalang dan selimut.
+
+00:23:28.000 --> 00:23:35.000
+Panduan · Pilih juga Bandstand rehearsal. Pastikan dua baris tetap biru.
+
+00:23:35.000 --> 00:23:42.000
+Panduan · Di bawah tertulis dua daripada lapan dipilih. Semak sebelum menggabungkan.
+
+00:23:42.000 --> 00:23:48.000
+Panduan · Klik Gabung sekarang dan perhatikan status di bawah.
+
+00:23:48.000 --> 00:23:54.000
+Panduan · Apabila mencapai 100%, status berubah menjadi PDF siap.
+
+00:23:54.000 --> 00:24:01.000
+Panduan · Pilih Simpan PDF gabungan, pilih folder lalu buka dokumen tersimpan.
+
+00:24:01.000 --> 00:24:09.000
+Panduan · Muka surat pertama Sunday picnic. Tom membawa kelalang. Mina membawa selimut.
+
+00:24:09.000 --> 00:24:17.000
+Panduan · Muka surat kedua Bandstand rehearsal. Suratnya berisi soalan. Atur caranya berasingan.
+
+00:24:17.000 --> 00:24:22.140
+June · “Datuk janji kali ini menyediakan tempat di bakul untuk sandwic.”
+
+00:24:22.140 --> 00:24:26.020
+June · Aduh, Atuk. Tahun lalu kita minum teh pakai penutup kelalang.
+
+00:24:26.020 --> 00:24:28.550
+Mina · Dua cawan pasti bagus.
+
+00:24:28.550 --> 00:24:32.470
+June · Tunggu. Rasanya aku pernah lihat jemputan ini?
+
+00:24:32.470 --> 00:24:37.340
+Mina · Terbalikkan poskad itu. Benar, tahun lalu.
+
+00:24:37.340 --> 00:24:41.180
+Mina · Sekarang bersama pada kiraan tiga. Bersedia?
+
+00:24:41.180 --> 00:24:43.030
+Mina · Dan satu…
+
+00:24:43.030 --> 00:24:44.770
+[Chickadee berkicau sebelum “dua”.]
+
+00:24:44.770 --> 00:24:46.630
+June · Dia mendahului saya!
+
+00:24:46.630 --> 00:24:49.440
+Mina · Hampir sampai dua.
+
+00:24:54.000 --> 00:25:00.000
+[Willowbank Park]
+

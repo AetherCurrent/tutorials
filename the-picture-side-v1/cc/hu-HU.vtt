@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Útmutató · Hol a vasárnapi koncert műsora? Elküldték e-mailben, de melyik címre?
+
+00:00:06.600 --> 00:00:13.900
+Útmutató · A családban van Gmail, Yahoo, Hotmail és egy cím az internetszolgáltatótól.
+
+00:00:13.900 --> 00:00:19.700
+Útmutató · Az Aether Current kezdőlapján alul, rögtön a pillangó után kattints a kék borítékra.
+
+00:00:19.700 --> 00:00:25.400
+Útmutató · Ez a levelezőpanel. Kezdetben egy nagy üres szoba.
+
+00:00:25.400 --> 00:00:31.100
+Útmutató · Tartsd meg a címeidet. Egyenként csatlakoztasd a fiókokat, amelyeket használhatsz.
+
+00:00:31.100 --> 00:00:36.900
+Útmutató · Ezután egy kereséssel több fiókban is megtalálhatod a műsort. Mutatom, hogyan.
+
+00:00:36.900 --> 00:00:42.800
+Útmutató · A színes ikonok webhelyeket nyitnak meg. Az első fiókhoz keresd az üres mezőt a Compose alatt.
+
+00:00:42.800 --> 00:00:48.600
+Útmutató · Kattints jobbra a nyílra. Válaszd az Add or reconnect email lehetőséget.
+
+00:00:48.600 --> 00:00:54.300
+Útmutató · Az ablakban kattints a Choose provider gombra. Keresd meg a szolgáltatód.
+
+00:00:54.300 --> 00:01:01.100
+Útmutató · Ha hiányzik, válaszd az Other provider / ISP sort. Mindjárt megmutatjuk Minával.
+
+00:01:01.100 --> 00:01:08.000
+Útmutató · Csak a saját fiókodhoz illő példát kövesd. Kezdjük Tom barátunkkal.
+
+00:01:08.000 --> 00:01:15.000
+Útmutató · Tom a saját Yahoo Mail szolgáltatását választja. A hiányzókat ezután nézzük meg.
+
+00:01:15.000 --> 00:01:21.000
+Útmutató · Tomnak két dolog kell. A teljes cím megmutatja a Yahoonak, melyik fiókról van szó.
+
+00:01:21.000 --> 00:01:28.000
+Útmutató · Az alkalmazásjelszó engedélyt ad az Aethernek. A webhelyen Tom a szokott módon lép be.
+
+00:01:28.000 --> 00:01:35.000
+Útmutató · Az Email address mezőbe írd be a teljes címet, a kukac utáni részt is.
+
+00:01:35.000 --> 00:01:42.000
+Útmutató · A Reply name a mások által látott név. Tom a Tom Mercer nevet használja.
+
+00:01:42.000 --> 00:01:49.000
+Útmutató · Ez csak címke. A név módosítása nem vált postafiókot.
+
+00:01:49.000 --> 00:01:57.000
+Útmutató · Az alkalmazásjelszó hozzáférést ad a fiókhoz. Válaszd a Create app password lehetőséget.
+
+00:01:57.000 --> 00:02:05.000
+Útmutató · Lépj be a Yahoo oldalára a szokott módon. Személyazonosságod négyszemközt igazold.
+
+00:02:05.000 --> 00:02:12.000
+Útmutató · Ha változtak a menük, keress az alkalmazásjelszavakra a súgóban. Ellenőrizd a fiókot.
+
+00:02:12.000 --> 00:02:20.000
+Útmutató · Az Account Security alatt keresd az External connections részt. Válaszd a Create app password opciót.
+
+00:02:20.000 --> 00:02:27.000
+Útmutató · Nevezd el Aethernek, hogy felismerd. Kattints a Generate password gombra. Tartsd titokban.
+
+00:02:27.000 --> 00:02:35.000
+Útmutató · Illeszd a Yahoo jelszavát az App password for Aether Current mezőbe.
+
+00:02:35.000 --> 00:02:42.000
+Útmutató · Saját gépeden döntsd el, megjegyezze-e a Windows. Válaszd a Connect gombot.
+
+00:02:42.000 --> 00:02:49.000
+Útmutató · A Connect szürke, mert a privát mezők üresek. Tom fiókját nem kötöttük be a képernyőn.
+
+00:02:49.000 --> 00:02:54.000
+Mina · Másik cím kell a Mailóhoz?
+
+00:02:54.000 --> 00:02:59.000
+Útmutató · Megtarthatod a sajátodat, Mina. Vissza a listához.
+
+00:02:59.000 --> 00:03:05.000
+Útmutató · Ha hiányzik a szolgáltatás, válaszd az Other provider / ISP sort.
+
+00:03:05.000 --> 00:03:13.000
+Útmutató · Ez Mina űrlapja. A szolgáltató bejövő és kimenő beállításai is kellenek.
+
+00:03:13.000 --> 00:03:20.000
+Útmutató · Add meg a teljes címet és a válaszban megjelenő nevet.
+
+00:03:20.000 --> 00:03:28.000
+Útmutató · Az Email or app password mezőhöz a szolgáltató szabja meg, melyik jelszó kell.
+
+00:03:28.000 --> 00:03:35.000
+Útmutató · A Mailónál az alkalmazásjelszó a biztonsági beállításokban van. Létrehozásához kétlépcsős azonosítás kell.
+
+00:03:35.000 --> 00:03:42.000
+Útmutató · A Mailo aktuális kiszolgálóit a webes levelezés szinkronizálási beállításaiban keresd.
+
+00:03:42.000 --> 00:03:49.000
+Útmutató · Vesd össze a neveket, portokat és biztonsági beállításokat a szolgáltató friss útmutatójával.
+
+00:03:49.000 --> 00:03:57.000
+Útmutató · Az IMAP fogad. Mina beállítása mail.mailo.com, 993-as port, SSL/TLS.
+
+00:03:57.000 --> 00:04:05.000
+Útmutató · Az SMTP küld. Ismét mail.mailo.com, most 465-ös port és SSL/TLS.
+
+00:04:05.000 --> 00:04:12.000
+Mina · Á, a nevek egyformák. Erre a két kis számra kell figyelnem.
+
+00:04:12.000 --> 00:04:20.000
+Útmutató · Ellenőrizd a két sort, majd kattints a Connect gombra. Az Aether mentés előtt mindkét kapcsolatot próbálja.
+
+00:04:20.000 --> 00:04:28.000
+Útmutató · Elakadtál? Melyik gomb szürke, és kinek az oldalán vagy?
+
+00:04:28.000 --> 00:04:36.000
+Útmutató · Nézd Tom űrlapját. A nevét beírta. Mi hiányzik?
+
+00:04:36.000 --> 00:04:44.000
+Útmutató · A cím és az alkalmazásjelszó még üres.
+
+00:04:44.000 --> 00:04:52.000
+Útmutató · És ha a szolgáltató oldala nem enged alkalmazásjelszót létrehozni?
+
+00:04:52.000 --> 00:05:00.000
+Útmutató · Tudsz ott levelet olvasni? Ha nem, először ezt tisztázd velük.
+
+00:05:00.000 --> 00:05:08.000
+Útmutató · Ha igen, keresd a külső levelezőprogramokat a súgóban. Ez is ilyen.
+
+00:05:08.000 --> 00:05:16.000
+Útmutató · Egyes szolgáltatóknál a webhelyen kell jóváhagyni az alkalmazást. Mások külön jelszót adnak.
+
+00:05:16.000 --> 00:05:24.000
+Útmutató · Ha nincs ilyen lehetőség, nézd meg, kell-e kétlépcsős azonosítás, vagyis újabb ellenőrzés.
+
+00:05:24.000 --> 00:05:32.000
+Útmutató · Új a fiók? Kérdezz rá a várakozási időre. Szolgáltatónként eltérnek a szabályok.
+
+00:05:32.000 --> 00:05:40.000
+Útmutató · A Yahoo olyan böngészőt ajánl, amellyel már napok óta belépsz.
+
+00:05:40.000 --> 00:05:48.000
+Útmutató · Munkahelyen vagy iskolában rendszergazdai engedély kellhet a levelezéshez.
+
+00:05:48.000 --> 00:05:56.000
+Útmutató · Megkérdezném, használhatom-e a címemet más alkalmazásban és hogyan léphetek be.
+
+00:05:56.000 --> 00:06:04.000
+Útmutató · Mondd el, melyik lehetőség hiányzik. Jelszót és ellenőrző kódot ne adj ki.
+
+00:06:04.000 --> 00:06:12.000
+Útmutató · Csatlakozás után kérj levelet egy baráttól. Válaszolj és ellenőrizd, megkapta-e.
+
+00:06:12.000 --> 00:06:20.000
+Útmutató · Ha csak az ő levele érkezik meg, a kimenő beállításokat nézd meg. A bejövőket ne módosítsd.
+
+00:06:20.000 --> 00:06:28.000
+Útmutató · Ha csak küldeni tudsz, vesd össze a bejövő beállításokat az útmutatóval.
+
+00:06:28.000 --> 00:06:35.600
+Útmutató · Újabb fiókot ugyanott, a Compose alatt adhatsz hozzá. Címválasztással válthatsz fiókot.
+
+00:06:35.600 --> 00:06:42.000
+Útmutató · Itt Mina postája. Keresd Tom levelét The Bandstand tárggyal.
+
+00:06:42.000 --> 00:06:47.120
+Útmutató · Mina New Yorkból jött Vancouver szigetére Tom barátjához.
+
+00:06:47.120 --> 00:06:52.360
+Útmutató · Ő June, Tom kilencéves unokája. Az anyukája hozta a terembe.
+
+00:06:52.360 --> 00:06:56.680
+Útmutató · Minával próbál a vasárnapi koncertre. June zongorázik.
+
+00:06:56.680 --> 00:07:02.600
+Útmutató · Tom otthon képeslapot talált a zongoraszékben és írt róla Minának.
+
+00:07:02.600 --> 00:07:06.380
+June · Figyelj csak! Nagypapa írt neked.
+
+00:07:06.380 --> 00:07:10.720
+June · „Beolvassam az albumodhoz?” Ó, nagypapa.
+
+00:07:10.720 --> 00:07:14.730
+June · Ez a lap volt a könyvjelzőm az első zongorakönyvemben.
+
+00:07:14.730 --> 00:07:17.330
+Mina · Mikor nyitottad ki utoljára?
+
+00:07:17.330 --> 00:07:20.620
+June · Még nem értem el a pedálokat.
+
+00:07:20.620 --> 00:07:25.000
+Mina · Ott a kis piros zászló! Elküldenéd a képet?
+
+00:07:25.000 --> 00:07:31.000
+Útmutató · Nyisd meg a levelet olvasáshoz. Itt egy másik Tomtól a próbáról.
+
+00:07:31.000 --> 00:07:38.000
+Útmutató · Jobbra fent az első kék nyíllal válaszolhatsz a feladónak.
+
+00:07:38.000 --> 00:07:45.000
+Útmutató · Küldés előtt ellenőrizd a címet a To mezőben. Új levélben ide kerül.
+
+00:07:45.000 --> 00:07:51.000
+Útmutató · Tom a Yahoón látja Mina válaszát. Igen, csak a képes oldalt.
+
+00:07:51.000 --> 00:07:57.000
+Mina · Hagyd rajta a széleket, jó? Szeretem a kopott sarkokat.
+
+00:07:57.000 --> 00:08:01.160
+June · Vasárnap zongorázom. Gyakoroljuk megint a beszámolást?
+
+00:08:01.160 --> 00:08:03.520
+Mina · Meddig jutottam legutóbb?
+
+00:08:03.520 --> 00:08:07.640
+June · Már akkor beléptem, amikor levegőt vettél a kezdéshez.
+
+00:08:13.000 --> 00:08:19.000
+Útmutató · A levelezésben balra fent válaszd a Compose gombot.
+
+00:08:19.000 --> 00:08:26.000
+Útmutató · A New message ablakban együtt van a cím, a tárgy és a szövegmező.
+
+00:08:26.000 --> 00:08:33.000
+Útmutató · Előbb ellenőrizd a From mezőt. Mina így kezdi a tárgyat: Bandstand rehearsal.
+
+00:08:33.000 --> 00:08:40.000
+Útmutató · Írj pár szót. A piszkozat címzett nélkül is hasznos.
+
+00:08:40.000 --> 00:08:46.000
+Útmutató · Zárd be a félkész levelet a jobb felső kereszttel.
+
+00:08:46.000 --> 00:08:52.000
+Útmutató · Nyisd meg a Drafts mappát. Egy levél vár.
+
+00:08:52.000 --> 00:08:59.000
+Útmutató · Tárgy alapján válaszd a beszámolást. Keresd az első sorodat.
+
+00:08:59.000 --> 00:09:06.000
+Útmutató · A szöveg visszatért a Compose ablakba. A küldéshez még kell Tom címe.
+
+00:09:06.000 --> 00:09:13.000
+Útmutató · A To végén a mikrofon nyitja az Audio email ablakot.
+
+00:09:13.000 --> 00:09:20.000
+Útmutató · Élő kameraképet látsz. A magánszféra védelmében letakartuk.
+
+00:09:20.000 --> 00:09:27.000
+Útmutató · Az Attach tíz másodpercet enged. A kijelölt Stream audio egy percet.
+
+00:09:27.000 --> 00:09:34.000
+Útmutató · Közvetítéskor a BBS-nek érkezéskor online kell lennie. Rövid beszámoláshoz válaszd az Attach gombot.
+
+00:09:34.000 --> 00:09:42.000
+Útmutató · Ha kész vagy, nyomd meg a Record gombot. Várj egy ütemet a számolás előtt.
+
+00:09:42.000 --> 00:09:49.000
+Mina · Egy… kettő… három. Remek! Eljutottam háromig.
+
+00:09:49.000 --> 00:09:57.000
+Útmutató · Küldés előtt hallgasd vissza és nézd meg a To mezőt. Mina piszkozatából még hiányzik Tom címe.
+
+00:09:57.000 --> 00:10:05.000
+Útmutató · Ez még piszkozat. Nincs lejátszható hangmelléklet az Aetherben vagy a Yahoón.
+
+00:10:05.000 --> 00:10:11.000
+Mina · Várj! Közönségünk van az ablakpárkányon.
+
+00:10:11.000 --> 00:10:18.000
+Útmutató · A mikrofon melletti kamerával nyisd meg a Video email ablakot.
+
+00:10:18.000 --> 00:10:24.000
+Útmutató · Az előnézet a Record felett van. Alatta a két küldési mód.
+
+00:10:24.000 --> 00:10:31.000
+Útmutató · Az Attach tíz másodperces videót enged csatolni.
+
+00:10:31.000 --> 00:10:38.000
+Útmutató · A Stream video van kijelölve. Minának legfeljebb hatvan másodperce van.
+
+00:10:38.000 --> 00:10:46.000
+Útmutató · Olvasd el a figyelmeztetést. A BBS-nek online kell lennie, amikor a másik fél megkapja a levelet.
+
+00:10:46.000 --> 00:10:52.000
+Útmutató · A jelenet megrendezett. Figyeld az ágat Mina ablaka előtt.
+
+00:10:52.000 --> 00:10:58.010
+[Egy cinege szól és felrepül.]
+
+00:10:58.010 --> 00:11:00.080
+June · Most meghajolt?
+
+00:11:00.080 --> 00:11:04.000
+Mina · Igen. A sövényben ad ráadást.
+
+00:11:07.000 --> 00:11:14.000
+Útmutató · Állítsd le és nézd vissza a felvételt. Elfogadás előtt válassz képet a lapra.
+
+00:11:14.000 --> 00:11:21.000
+Útmutató · Kövessünk egy másik példát Mina postafiókjáig.
+
+00:11:21.000 --> 00:11:28.000
+Útmutató · Szokásos MP4-melléklet. Keresd a videót a levél alatt.
+
+00:11:28.000 --> 00:11:35.000
+Útmutató · Tom a To mezőben van. Mina magát a Bcc mezőbe tette titkos másolatért.
+
+00:11:35.000 --> 00:11:41.000
+Útmutató · A zöld papírrepülő elküldi a levelet. Ellenőrizd a címzett fiókját.
+
+00:11:41.000 --> 00:11:48.000
+Útmutató · Ez Mina másolata. Keresd a videó bélyegképét a levél alatt.
+
+00:11:48.000 --> 00:11:55.000
+Útmutató · Kattints rá. Az Aether megnyitja az MP4-et és lejátssza a cinege röptét.
+
+00:11:55.000 --> 00:12:03.000
+Útmutató · Mina fájlt kapott. Weben azonos tárgynál keress lejátszót, letöltést vagy hivatkozást.
+
+00:12:03.000 --> 00:12:10.000
+Útmutató · Az Aether lejátszotta a mellékletet. A Yahoót és a közvetítést még külön tesztelni kell.
+
+00:12:10.000 --> 00:12:17.000
+Útmutató · Most a képes oldal. Mina elküldi a beolvasott képet Tomnak és megtart egy másolatot.
+
+00:12:17.000 --> 00:12:23.000
+Útmutató · A To melletti gemkapoccsal csatolj egyszerű fájlt.
+
+00:12:23.000 --> 00:12:30.000
+Útmutató · Küldés előtt a levél alatt ellenőrizd a bélyegképet és a fájlnevet, majd Send.
+
+00:12:30.000 --> 00:12:37.000
+Útmutató · A lap az Outbox mappában vár küldésre.
+
+00:12:37.000 --> 00:12:44.000
+Útmutató · Utána nézd meg a Sent mappát. Ellenőrizd a mappát és a tárgyat.
+
+00:12:44.000 --> 00:12:50.000
+Útmutató · A fogadó oldalon Mina megnyitja a másolatát az Aetherben.
+
+00:12:50.000 --> 00:12:57.000
+Útmutató · A fotó a levélben, a bélyegkép a mellékletek között látszik.
+
+00:12:57.000 --> 00:13:01.440
+Útmutató · Jobb kattintás a bélyegképen előnézethez, mentéshez vagy nyomtatáshoz.
+
+00:13:01.440 --> 00:13:03.160
+[A lap betölti a képernyőt.]
+
+00:13:03.160 --> 00:13:04.000
+[Egy kacsa hápog.]
+
+00:13:04.000 --> 00:13:10.000
+Mina · Az albumomba kerül a vasárnapi műsorok mellé.
+
+00:13:10.000 --> 00:13:17.000
+Útmutató · Az alsó könyvek nyitják a könyvtárat. Mentett Echóval is küldhetsz képet.
+
+00:13:17.000 --> 00:13:24.000
+Útmutató · Kezdd a képpel és a címmel. Nevezzük a lapot Willowbank Parknak.
+
+00:13:24.000 --> 00:13:26.000
+Útmutató · Itt vannak a kategóriák.
+
+00:13:26.000 --> 00:13:28.000
+[Nyisd meg a Print, majd a Documents részt.]
+
+00:13:28.000 --> 00:13:31.000
+[Menj a tetejére. A spirál a „Create Echo” gomb.]
+
+00:13:31.000 --> 00:13:38.000
+Útmutató · A piszkozatban a gemkapocs melletti spirállal keress mentett lapot.
+
+00:13:38.000 --> 00:13:45.000
+Útmutató · Az Attach Echo from Library ablakban balról válassz mappát, jobbról lapot.
+
+00:13:45.000 --> 00:13:52.000
+Útmutató · Az Attach szürke, mert nincs kiválasztott lap. Küldés előtt mindkettőt ellenőrizd.
+
+00:13:52.000 --> 00:13:59.000
+Útmutató · A könyvtárban a kapott anyagokat az Incoming Feeds, Email alatt keresd.
+
+00:13:59.000 --> 00:14:06.000
+Útmutató · Válaszd a fogadó fiókot és keresd az érkezés dátumát.
+
+00:14:06.000 --> 00:14:13.000
+Útmutató · Figyeld a nullát Mina címe mellett. A JPEG a levelek között van, de itt nincs dátum szerint rendezhető lap.
+
+00:14:13.000 --> 00:14:20.000
+Útmutató · Itt a két cél. Megőrzéshez keresd a Move to permanent Library lehetőséget.
+
+00:14:20.000 --> 00:14:27.000
+Útmutató · Mina a Private Library részben akar másolatot. A Public Library megosztásra való.
+
+00:14:27.000 --> 00:14:34.000
+Útmutató · Áthelyezés után nyisd meg a célmappát és ellenőrizd a képet. Az eredeti a levelek között marad.
+
+00:14:34.000 --> 00:14:38.680
+Mina · Ha már a műsoroknál tartunk… hol a most vasárnapi?
+
+00:14:38.680 --> 00:14:42.020
+June · „Itt a vasárnapi műsor.” Hol, nagypapa?
+
+00:14:42.020 --> 00:14:43.330
+Mina · Tudod mit?
+
+00:14:43.330 --> 00:14:46.120
+Mina · Küldj térképet az előzőhöz.
+
+00:14:54.000 --> 00:14:59.000
+[2. fejezet · Rend a beérkező levelek között]
+
+00:14:59.000 --> 00:15:05.000
+Útmutató · Vissza a borítékon át. Most már tudjuk, hogy ott a levél valahol.
+
+00:15:05.000 --> 00:15:12.000
+Útmutató · Ugyanaz a posta. A piknik, a próba és a képeslap három külön levél.
+
+00:15:12.000 --> 00:15:18.000
+Mina · Nézzük meg, mikor kezdődik az első keringő.
+
+00:15:18.000 --> 00:15:25.000
+Útmutató · Adjunk külön helyet a hírleveleknek. Itt egy vetőmagcég előfizetése.
+
+00:15:25.000 --> 00:15:31.000
+Útmutató · Keresd a kék kettős keresztet a feladó sorának jobb szélén.
+
+00:15:31.000 --> 00:15:38.000
+Útmutató · Megnyílik az Edit hashtags. Egy címke összefogja az azonos feladó leveleit.
+
+00:15:38.000 --> 00:15:45.000
+Útmutató · Balra fent írd be, hogy Newsletters. Kattints a név melletti Add gombra.
+
+00:15:45.000 --> 00:15:52.000
+Útmutató · Az új címke jobbra van. A lefelé nyíl jelentése Filed, archiválva.
+
+00:15:52.000 --> 00:15:59.000
+Útmutató · A boríték Inbox, a nyíl Filed. Módosítás előtt ellenőrizd, kik osztoznak a címkén.
+
+00:15:59.000 --> 00:16:06.000
+Útmutató · Óvatosan a piros kukával. A címke minden feladójára hatással lehet.
+
+00:16:06.000 --> 00:16:12.000
+Útmutató · Nyisd meg az archiválási menüt a levelek felett. Nézzük sorban az öt nézetet.
+
+00:16:12.000 --> 00:16:19.000
+Útmutató · Az All Excluding Filed a napi nézet archivált levelek nélkül.
+
+00:16:19.000 --> 00:16:25.000
+Útmutató · A Filed nézetben találod a félretett leveleket.
+
+00:16:25.000 --> 00:16:32.000
+Útmutató · Itt van. A Filed van kijelölve és alatta a vetőmagos hírlevél.
+
+00:16:32.000 --> 00:16:38.000
+Útmutató · A Priority Filed üres. A hírlevél a Filed nézetben látszik, itt nem.
+
+00:16:38.000 --> 00:16:45.000
+Útmutató · Az All Including Filed együtt mutatja a rendes és az archivált leveleket.
+
+00:16:45.000 --> 00:16:53.000
+Útmutató · Az All Including Priority Filed hozzáadja a fontos leveleket. Ebben a fiókban ilyen nincs.
+
+00:16:53.000 --> 00:16:59.000
+Útmutató · Egyetlen címkéhez nézz lejjebb. Ott a Newsletters.
+
+00:16:59.000 --> 00:17:05.000
+Mina · Írhatok egyszerre az egész zenekarnak?
+
+00:17:05.000 --> 00:17:12.000
+Útmutató · A kettős kereszt melletti lila alakok nyitják a Mailing lists ablakot.
+
+00:17:12.000 --> 00:17:19.000
+Útmutató · Adj a listának olyan nevet, amit íráskor felismersz.
+
+00:17:19.000 --> 00:17:25.000
+Útmutató · Itt Bandstand rehearsal. Kattints a név melletti Add gombra.
+
+00:17:25.000 --> 00:17:32.000
+Útmutató · Válassz valakit a Suggestions alatt és add hozzá a jobb nyíllal.
+
+00:17:32.000 --> 00:17:39.000
+Útmutató · Jobbra már ketten vannak. A bal nyíl leveszi a kijelölt tagot.
+
+00:17:39.000 --> 00:17:46.000
+Útmutató · Kattints az OK gombra. A Compose ablakban küldés előtt ellenőrizd a lista címeit.
+
+00:17:46.000 --> 00:17:49.320
+June · Várj! Ki fog pikolón játszani?
+
+00:17:49.320 --> 00:17:50.780
+Mina · Kit felejtettem ki?
+
+00:17:50.780 --> 00:17:54.540
+June · A kis barátomat a párkányról? Volt meghallgatáson.
+
+00:17:54.540 --> 00:18:00.160
+Mina · Ő másik listán van. Főleg hántolt napraforgómag.
+
+00:18:06.000 --> 00:18:13.000
+Útmutató · A lista küldésre való. A válaszokat feladócímkével rendezd.
+
+00:18:13.000 --> 00:18:20.000
+Útmutató · Adj külön címkét a próbacsapatnak Filed beállítással. A Newsletters maradjon.
+
+00:18:20.000 --> 00:18:27.000
+Útmutató · A boríték ehhez a feladóhoz tartozik. Fontosságváltás előtt nézd meg a címkét és a feladók számát.
+
+00:18:27.000 --> 00:18:34.000
+Útmutató · Nézd meg a Priority Filed nézetet. A csoport fontosságát nem változtattuk.
+
+00:18:34.000 --> 00:18:41.000
+Útmutató · Egyetlen levél törléséhez használd a sorában lévő piros kukát.
+
+00:18:41.000 --> 00:18:48.000
+Útmutató · Nézd meg balra a Trash mappát. Tom levelei még kellenek.
+
+00:18:48.000 --> 00:18:54.000
+Útmutató · A beérkező levelek felett két From mező van.
+
+00:18:54.000 --> 00:19:01.000
+Útmutató · Az első dátum. Állítsd be az időszak kezdetét és végét.
+
+00:19:01.000 --> 00:19:08.000
+Útmutató · Az All time tágítja az időszakot. Feladóválasztáskor figyeld a dátumokat.
+
+00:19:08.000 --> 00:19:15.000
+Útmutató · A második From a feladó. Nyisd meg az Anyone listát és válaszd Tom címét.
+
+00:19:15.000 --> 00:19:22.000
+Útmutató · Három levél Tomtól. Balra a Search Results aláhúzva, az All time bejelölve.
+
+00:19:22.000 --> 00:19:29.000
+Útmutató · Jelöld be az Attachment mezőt. Csak a Bandstand rehearsal marad a műsorral.
+
+00:19:29.000 --> 00:19:36.000
+Útmutató · Vedd ki a pipát. Mindhárom visszatér. Írd be a Search mellé, hogy rehearsal.
+
+00:19:36.000 --> 00:19:43.000
+Útmutató · Kattints a Search gombra. Egy levél a Search Results alatt. Az eredetiért kattints az Inboxra.
+
+00:19:43.000 --> 00:19:49.000
+Útmutató · Itt a Bandstand rehearsal az eredeti listán. Jegyezd meg a tárgyat.
+
+00:19:49.000 --> 00:19:55.100
+Útmutató · Emlékszel az elveszett műsorra? Kattints a webes ikonok alatti aranykulcsra.
+
+00:19:55.100 --> 00:20:02.000
+Útmutató · Minden lehetséges cím alatt jelöld be a Received mezőt. Egy keresés mindet átnézi.
+
+00:20:02.000 --> 00:20:09.000
+Útmutató · Csak Mina Received mezője maradjon bejelölve. A Must have mezőbe írd be, hogy bandstand.
+
+00:20:09.000 --> 00:20:15.000
+Útmutató · Kattints alul a Search gombra. Szabályváltás előtt nézd meg a számot.
+
+00:20:15.000 --> 00:20:22.000
+Útmutató · Három találat. Ez a fiók kiinduló értéke.
+
+00:20:22.000 --> 00:20:29.000
+Útmutató · Olvasd el a három tárgyat. bandstand, Bandstand postcard és Bandstand rehearsal.
+
+00:20:29.000 --> 00:20:36.000
+Útmutató · Maradjon a bandstand. A középső May have mezőbe írd be, hogy picnic.
+
+00:20:36.000 --> 00:20:43.000
+Útmutató · A May have előnyt ad. A picnic találatai elöl vannak, de mindhárom bandstand levél megmarad.
+
+00:20:43.000 --> 00:20:50.000
+Útmutató · A változásért a picnic helyére írd be, hogy waltz, majd kattints a Search gombra.
+
+00:20:50.000 --> 00:20:56.000
+Útmutató · A próba az első. Most töröld a középső mezőt.
+
+00:20:56.000 --> 00:21:03.000
+Útmutató · A Must not have mezőbe írd be, hogy waltz. A próba kiesik, a másik kettő marad.
+
+00:21:03.000 --> 00:21:09.000
+Útmutató · Újrakezdéshez válaszd a Reset Filter gombot. Ellenőrizd, hogy mindhárom mező üres.
+
+00:21:09.000 --> 00:21:15.000
+Mina · A zenekar megkaphatja a műsort. A ceruzás jegyzeteim csak rám tartoznak.
+
+00:21:15.000 --> 00:21:22.000
+Útmutató · Válaszd ki, ki láthatja. Mina a Private Library részben keresi a másolatát.
+
+00:21:22.000 --> 00:21:30.000
+Útmutató · Nagy fájlnál nézd meg, ki nyithatja meg a megosztott példányt. Külön próbáld a címzett hozzáférését.
+
+00:21:30.000 --> 00:21:37.000
+Útmutató · A hírfolyamból való eltávolítás előtt nyisd meg az állandó másolatot és ellenőrizd, teljes-e.
+
+00:21:37.000 --> 00:21:44.000
+Útmutató · Külön ellenőrizd az eredetit a szolgáltatónál. Helyben nem látszik, mi maradt ott.
+
+00:21:44.000 --> 00:21:51.000
+Útmutató · Mina megtartja az eredetit. Semmit sem osztottunk meg vagy töröltünk.
+
+00:21:51.000 --> 00:21:58.000
+Útmutató · Vissza a Bandstand rehearsal levélhez. Tom az első keringőről és a hangpróbáról kérdez.
+
+00:21:58.000 --> 00:22:05.000
+Útmutató · Keresd a dokumentumot a levél alatt. A Search Results alatt nyisd meg az Attachments részt.
+
+00:22:05.000 --> 00:22:13.000
+Útmutató · Az optikai karakterfelismerés, az OCR, szöveggé alakítja a beolvasott kép szavait.
+
+00:22:13.000 --> 00:22:21.000
+Útmutató · Kereshetsz a „waltz” szóra, szerkesztőbe másolhatod vagy lefordíthatod a szöveget.
+
+00:22:21.000 --> 00:22:29.000
+Útmutató · A szöveg önmagában általában jóval kisebb a beolvasott képnél.
+
+00:22:29.000 --> 00:22:36.000
+Útmutató · Válaszd a PDF-et a Bandstand rehearsal levélben. A File name alatt „(no file name)” látható.
+
+00:22:36.000 --> 00:22:43.000
+Útmutató · Kattints a View gombra. Az Aether nem nyitja meg a helyi PDF-et. Kéri a letöltés ellenőrzését.
+
+00:22:43.000 --> 00:22:50.000
+Útmutató · Az Attachments alján az állapot szerint a melléklet helyben nem érhető el.
+
+00:22:50.000 --> 00:22:57.000
+Útmutató · A Create OCR szürke. A kép nélkül rejtély marad az első keringő ideje.
+
+00:22:57.000 --> 00:22:59.320
+June · A szerencsecsizmámban vagyok.
+
+00:22:59.320 --> 00:23:02.330
+Mina · Én tudom, mikor halljuk meg, hogy jössz.
+
+00:23:02.330 --> 00:23:06.000
+Mina · Tíz perccel a csizma érkezése előtt.
+
+00:23:08.000 --> 00:23:15.000
+Útmutató · Töröld a kifejezések szabályait. Egy korábbi nyolcasból két levelet használunk.
+
+00:23:15.000 --> 00:23:21.000
+Útmutató · Az első már ki van jelölve.
+
+00:23:21.000 --> 00:23:28.000
+Útmutató · Ellenőrizd a tárgyat. A Sunday picnic a termoszról és a takaróról szól.
+
+00:23:28.000 --> 00:23:35.000
+Útmutató · Jelöld ki a Bandstand rehearsalt is. Mindkét sor maradjon kék.
+
+00:23:35.000 --> 00:23:42.000
+Útmutató · Alul nyolcból kettő van kijelölve. Egyesítés előtt ellenőrizd.
+
+00:23:42.000 --> 00:23:48.000
+Útmutató · Kattints a Combine now gombra és figyeld alul az állapotot.
+
+00:23:48.000 --> 00:23:54.000
+Útmutató · Száz százaléknál PDF ready lesz.
+
+00:23:54.000 --> 00:24:01.000
+Útmutató · Válaszd a Save combined PDF gombot, majd egy mappát, és nyisd meg a mentett dokumentumot.
+
+00:24:01.000 --> 00:24:09.000
+Útmutató · Első oldal, Sunday picnic. Tomnál a termosz. Mina hozza a takarót.
+
+00:24:09.000 --> 00:24:17.000
+Útmutató · Második oldal, Bandstand rehearsal. A levélben kérdés van. A műsor külön van.
+
+00:24:17.000 --> 00:24:22.140
+June · „Ígérem, most hagyok helyet a kosárban a szendvicseknek.”
+
+00:24:22.140 --> 00:24:26.020
+June · Ó, nagypapa. Tavaly a kupakból ittuk a teát.
+
+00:24:26.020 --> 00:24:28.550
+Mina · Két csésze jól jönne.
+
+00:24:28.550 --> 00:24:32.470
+June · Várj! Nem láttam már ezt a meghívót?
+
+00:24:32.470 --> 00:24:37.340
+Mina · Fordítsd meg a lapot. De, tavaly.
+
+00:24:37.340 --> 00:24:41.180
+Mina · Most együtt háromra. Kész?
+
+00:24:41.180 --> 00:24:43.030
+Mina · És egy…
+
+00:24:43.030 --> 00:24:44.770
+[A cinege a „kettő” előtt csiripel.]
+
+00:24:44.770 --> 00:24:46.630
+June · Megelőzött!
+
+00:24:46.630 --> 00:24:49.440
+Mina · Majdnem kettőig.
+
+00:24:54.000 --> 00:25:00.000
+[Willowbank Park]
+

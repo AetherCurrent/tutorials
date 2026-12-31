@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Průvodce · Kde je program nedělního koncertu? Přišel e-mailem, ale na kterou adresu?
+
+00:00:06.600 --> 00:00:13.900
+Průvodce · V rodině máte Gmail, Yahoo, Hotmail i adresu od poskytovatele internetu.
+
+00:00:13.900 --> 00:00:19.700
+Průvodce · Dole na úvodní stránce Aether Current hned za motýlem klikněte na modrou obálku.
+
+00:00:19.700 --> 00:00:25.400
+Průvodce · Tady je panel pošty. Zpočátku velká prázdná místnost.
+
+00:00:25.400 --> 00:00:31.100
+Průvodce · Adresy si nechte. Postupně připojte účty, které smíte používat.
+
+00:00:31.100 --> 00:00:36.900
+Průvodce · Pak program najdete jediným hledáním v několika schránkách. Ukážu vám jak.
+
+00:00:36.900 --> 00:00:42.800
+Průvodce · Barevné zkratky otevírají weby. Pro první účet najděte prázdné pole pod Compose.
+
+00:00:42.800 --> 00:00:48.600
+Průvodce · Klikněte na šipku vpravo. Vyberte Add or reconnect email.
+
+00:00:48.600 --> 00:00:54.300
+Průvodce · V okně klikněte na Choose provider a najděte svou poštovní službu.
+
+00:00:54.300 --> 00:01:01.100
+Průvodce · Pokud chybí, zvolte Other provider / ISP. Za chvíli to ukážeme s Minou.
+
+00:01:01.100 --> 00:01:08.000
+Průvodce · Stačí sledovat příklad pro váš účet. Začneme naším přítelem Tomem.
+
+00:01:08.000 --> 00:01:15.000
+Průvodce · Tom volí svou službu Yahoo Mail. Chybějící služby probereme potom.
+
+00:01:15.000 --> 00:01:21.000
+Průvodce · Tom potřebuje dvě věci. Celá adresa určuje pro Yahoo správnou schránku.
+
+00:01:21.000 --> 00:01:28.000
+Průvodce · Heslo aplikace povolí přístup programu Aether. Na web se Tom přihlašuje jako dřív.
+
+00:01:28.000 --> 00:01:35.000
+Průvodce · Do Email address napište celou adresu včetně části za zavináčem.
+
+00:01:35.000 --> 00:01:42.000
+Průvodce · Reply name je jméno, které uvidí příjemci. Tom píše Tom Mercer.
+
+00:01:42.000 --> 00:01:49.000
+Průvodce · Je to jen označení. Změna jména nezmění schránku.
+
+00:01:49.000 --> 00:01:57.000
+Průvodce · Heslo aplikace dává přístup ke schránce. Zvolte Create app password.
+
+00:01:57.000 --> 00:02:05.000
+Průvodce · Přihlaste se na Yahoo jako obvykle. Totožnost ověřte v soukromí.
+
+00:02:05.000 --> 00:02:12.000
+Průvodce · Pokud se nabídky změnily, hledejte v nápovědě „hesla aplikací“. Zkontrolujte účet.
+
+00:02:12.000 --> 00:02:20.000
+Průvodce · V Account Security najděte External connections a zvolte Create app password.
+
+00:02:20.000 --> 00:02:27.000
+Průvodce · Nazvěte aplikaci „Aether“, abyste ji poznali. Zvolte Generate password. Heslo nesdělujte.
+
+00:02:27.000 --> 00:02:35.000
+Průvodce · Vložte heslo z Yahoo sem do App password for Aether Current.
+
+00:02:35.000 --> 00:02:42.000
+Průvodce · Na vlastním počítači rozhodněte, zda si ho Windows zapamatuje. Zvolte Connect.
+
+00:02:42.000 --> 00:02:49.000
+Průvodce · Connect je šedé, protože soukromá pole jsou prázdná. Tomův účet jsme na obrazovce nepřipojili.
+
+00:02:49.000 --> 00:02:54.000
+Mina · Budu pro Mailo potřebovat jinou adresu?
+
+00:02:54.000 --> 00:02:59.000
+Průvodce · Nech si svou, Mino. Zpět na seznam.
+
+00:02:59.000 --> 00:03:05.000
+Průvodce · Pro službu mimo seznam zvolte Other provider / ISP.
+
+00:03:05.000 --> 00:03:13.000
+Průvodce · Celý formulář Miny. Potřebuje i nastavení příchozí a odchozí pošty od poskytovatele.
+
+00:03:13.000 --> 00:03:20.000
+Průvodce · Zadejte celou adresu a jméno, které uvidí čtenáři při odpovědi.
+
+00:03:20.000 --> 00:03:28.000
+Průvodce · U Email or app password určuje poskytovatel, které heslo aplikace potřebuje.
+
+00:03:28.000 --> 00:03:35.000
+Průvodce · Mailo má hesla aplikací v možnostech zabezpečení. Vytvoření vyžaduje dvoufázové ověření.
+
+00:03:35.000 --> 00:03:42.000
+Průvodce · Aktuální servery Mailo najdete v možnostech webové pošty pod synchronizací.
+
+00:03:42.000 --> 00:03:49.000
+Průvodce · Porovnejte servery, porty i zabezpečení s aktuálními pokyny poskytovatele.
+
+00:03:49.000 --> 00:03:57.000
+Průvodce · IMAP přijímá poštu. Mina používá mail.mailo.com, port 993, s SSL/TLS.
+
+00:03:57.000 --> 00:04:05.000
+Průvodce · SMTP odesílá. Mina opět používá mail.mailo.com, teď port 465 a SSL/TLS.
+
+00:04:05.000 --> 00:04:12.000
+Mina · Aha, názvy jsou stejné. Musím si hlídat ta dvě čísla.
+
+00:04:12.000 --> 00:04:20.000
+Průvodce · Zkontrolujte oba řádky a zvolte Connect. Aether před uložením ověří obě spojení.
+
+00:04:20.000 --> 00:04:28.000
+Průvodce · Nevíte si rady? Které tlačítko je šedé a na čí jste stránce?
+
+00:04:28.000 --> 00:04:36.000
+Průvodce · Podívejte se na Tomův formulář. Vyplnil jméno. Co chybí?
+
+00:04:36.000 --> 00:04:44.000
+Průvodce · Adresa a heslo aplikace jsou stále prázdné.
+
+00:04:44.000 --> 00:04:52.000
+Průvodce · Co když web poskytovatele nedovolí vytvořit heslo aplikace?
+
+00:04:52.000 --> 00:05:00.000
+Průvodce · Můžete tam číst poštu? Pokud ne, vyřešte to nejdřív s ním.
+
+00:05:00.000 --> 00:05:08.000
+Průvodce · Pokud ano, hledejte v nápovědě „poštovní aplikace třetích stran“. To jsou programy jako tento.
+
+00:05:08.000 --> 00:05:16.000
+Průvodce · Někde musíte aplikaci povolit na webu. Jinde pro ni vydají zvláštní heslo.
+
+00:05:16.000 --> 00:05:24.000
+Průvodce · Chybí volba? Zjistěte, zda je nutné dvoufázové ověření, tedy další kontrola totožnosti.
+
+00:05:24.000 --> 00:05:32.000
+Průvodce · Nový účet? Zeptejte se na čekací lhůtu. Pravidla se liší.
+
+00:05:32.000 --> 00:05:40.000
+Průvodce · Yahoo doporučuje prohlížeč, kterým se přihlašujete už několik dní.
+
+00:05:40.000 --> 00:05:48.000
+Průvodce · V práci nebo škole musí poštovní aplikace někdy povolit správce.
+
+00:05:48.000 --> 00:05:56.000
+Průvodce · Zeptejte se, zda můžete s adresou použít jinou aplikaci a jak se přihlásit.
+
+00:05:56.000 --> 00:06:04.000
+Průvodce · Řekněte, která volba chybí. Hesla a ověřovací kódy si nechte pro sebe.
+
+00:06:04.000 --> 00:06:12.000
+Průvodce · Po připojení požádejte přítele o zprávu. Odpovězte a ověřte doručení.
+
+00:06:12.000 --> 00:06:20.000
+Průvodce · Dorazí-li jen jeho dopis, zkontrolujte odchozí poštu. Příchozí neměňte.
+
+00:06:20.000 --> 00:06:28.000
+Průvodce · Pokud lze jen odesílat, porovnejte příchozí nastavení s pokyny poskytovatele.
+
+00:06:28.000 --> 00:06:35.600
+Průvodce · Další účet přidejte pod Compose. Výběrem adresy přepnete schránku.
+
+00:06:35.600 --> 00:06:42.000
+Průvodce · Tady je schránka Miny. Hledejte Tomův dopis s předmětem The Bandstand.
+
+00:06:42.000 --> 00:06:47.120
+Průvodce · Mina přijela z New Yorku za kamarádem Tomem na ostrov Vancouver.
+
+00:06:47.120 --> 00:06:52.360
+Průvodce · Tohle je June, Tomova devítiletá vnučka. Maminka ji přivezla do sálu.
+
+00:06:52.360 --> 00:06:56.680
+Průvodce · S Minou zkouší na nedělní koncert. June hraje na klavír.
+
+00:06:56.680 --> 00:07:02.600
+Průvodce · Tom doma našel v klavírní stoličce pohlednici a napsal o ní Mině.
+
+00:07:02.600 --> 00:07:06.380
+June · Hele, poslouchej. Děda ti napsal.
+
+00:07:06.380 --> 00:07:10.720
+June · „Mám ti ji naskenovat do alba?“ Ach, dědo.
+
+00:07:10.720 --> 00:07:14.730
+June · Tu pohlednici jsem měla jako záložku v první škole klavíru.
+
+00:07:14.730 --> 00:07:17.330
+Mina · Kdy jsi ji naposledy otevřela?
+
+00:07:17.330 --> 00:07:20.620
+June · Nedosáhla jsem na pedály.
+
+00:07:20.620 --> 00:07:25.000
+Mina · Tamhle je ten červený praporek! Pošleš mi obrázek?
+
+00:07:25.000 --> 00:07:31.000
+Průvodce · Otevřete zprávu ke čtení. Tady je další Tomův dopis o zkoušce.
+
+00:07:31.000 --> 00:07:38.000
+Průvodce · První modrá šipka vpravo nahoře odpovídá odesílateli.
+
+00:07:38.000 --> 00:07:45.000
+Průvodce · Před odesláním ověřte adresu v To. Sem přijde v nové zprávě.
+
+00:07:45.000 --> 00:07:51.000
+Průvodce · Tom vidí na Yahoo odpověď Miny. Ano, jen stranu s obrázkem.
+
+00:07:51.000 --> 00:07:57.000
+Mina · Nech tam okraje, ano? Mám ráda ty ošoupané rohy.
+
+00:07:57.000 --> 00:08:01.160
+June · V neděli hraju na klavír. Zkusíme znovu počítat nástup?
+
+00:08:01.160 --> 00:08:03.520
+Mina · Kam jsem minule dopočítala?
+
+00:08:03.520 --> 00:08:07.640
+June · Začala jsem hrát, když ses teprve nadechla.
+
+00:08:13.000 --> 00:08:19.000
+Průvodce · V Poště vyberte vlevo nahoře Compose.
+
+00:08:19.000 --> 00:08:26.000
+Průvodce · New message spojuje adresy, předmět i plochu pro psaní.
+
+00:08:26.000 --> 00:08:33.000
+Průvodce · Nejdřív ověřte From. Mina začíná předmět slovy Bandstand rehearsal.
+
+00:08:33.000 --> 00:08:40.000
+Průvodce · Napište pár slov. Koncept se hodí i bez příjemce.
+
+00:08:40.000 --> 00:08:46.000
+Průvodce · Zavřete rozepsanou zprávu křížkem vpravo nahoře.
+
+00:08:46.000 --> 00:08:52.000
+Průvodce · Otevřete Drafts. Čeká jedna zpráva.
+
+00:08:52.000 --> 00:08:59.000
+Průvodce · Vyberte odpočítání podle předmětu. Najděte první řádek.
+
+00:08:59.000 --> 00:09:06.000
+Průvodce · Text je zpět v Compose. K odeslání chybí Tomova adresa.
+
+00:09:06.000 --> 00:09:13.000
+Průvodce · Mikrofon na konci To otevírá Audio email.
+
+00:09:13.000 --> 00:09:20.000
+Průvodce · Uvidíte živý náhled kamery. Kvůli soukromí jsme jej zakryli.
+
+00:09:20.000 --> 00:09:27.000
+Průvodce · Attach dovolí deset sekund. Tady je vybráno Stream audio na minutu.
+
+00:09:27.000 --> 00:09:34.000
+Průvodce · Při streamování musí být BBS při doručení online. Pro krátké počítání zvolte Attach.
+
+00:09:34.000 --> 00:09:42.000
+Průvodce · Až budete připraveni, stiskněte Record. Před počítáním počkejte jednu dobu.
+
+00:09:42.000 --> 00:09:49.000
+Mina · Raz… dva… tři. Krása! Dostala jsem se až ke třem.
+
+00:09:49.000 --> 00:09:57.000
+Průvodce · Před odesláním si záznam poslechněte a ověřte To. Mině stále chybí Tomova adresa.
+
+00:09:57.000 --> 00:10:05.000
+Průvodce · Pořád je to koncept. V Aether ani Yahoo není zvuková příloha k přehrání.
+
+00:10:05.000 --> 00:10:11.000
+Mina · Počkej. Máme na parapetu publikum.
+
+00:10:11.000 --> 00:10:18.000
+Průvodce · Vedle mikrofonu je kamera. Kliknutím otevřete Video email.
+
+00:10:18.000 --> 00:10:24.000
+Průvodce · Náhled je nad Record. Pod tlačítkem jsou dva způsoby odeslání.
+
+00:10:24.000 --> 00:10:31.000
+Průvodce · Attach dovolí přiložit ke zprávě desetisekundový klip.
+
+00:10:31.000 --> 00:10:38.000
+Průvodce · Tady je vybráno Stream video. Mina má až šedesát sekund.
+
+00:10:38.000 --> 00:10:46.000
+Průvodce · Přečtěte si upozornění. Při doručení musí být váš BBS online.
+
+00:10:46.000 --> 00:10:52.000
+Průvodce · Scéna je připravená. Sledujte větev před oknem Miny.
+
+00:10:52.000 --> 00:10:58.010
+[Sýkorka zavolá a vzlétne.]
+
+00:10:58.010 --> 00:11:00.080
+June · On se právě uklonil?
+
+00:11:00.080 --> 00:11:04.000
+Mina · Ano. Přídavek má v živém plotě.
+
+00:11:07.000 --> 00:11:14.000
+Průvodce · Zastavte nahrávání a přehrajte si klip. Před potvrzením vyberte obrázek na kartu.
+
+00:11:14.000 --> 00:11:21.000
+Průvodce · Další příklad budeme sledovat až do schránky Miny.
+
+00:11:21.000 --> 00:11:28.000
+Průvodce · Obyčejná příloha MP4. Pod zprávou hledejte dlaždici videa.
+
+00:11:28.000 --> 00:11:35.000
+Průvodce · Tom je v To. Mina se přidala do Bcc pro skrytou kopii.
+
+00:11:35.000 --> 00:11:41.000
+Průvodce · Zelená papírová vlaštovka zprávu odešle. Ověřte schránku příjemce.
+
+00:11:41.000 --> 00:11:48.000
+Průvodce · Tady je kopie Miny. Pod zprávou hledejte malý náhled videa.
+
+00:11:48.000 --> 00:11:55.000
+Průvodce · Klikněte na něj. Aether otevře MP4 a přehraje let sýkorky.
+
+00:11:55.000 --> 00:12:03.000
+Průvodce · Mina dostala soubor. Na webu u stejného předmětu hledejte přehrávač, stažení nebo odkaz.
+
+00:12:03.000 --> 00:12:10.000
+Průvodce · V Aether příloha hraje. Yahoo a streamování musíme ještě vyzkoušet zvlášť.
+
+00:12:10.000 --> 00:12:17.000
+Průvodce · Teď obrázková strana. Mina pošle sken Tomovi a nechá si kopii.
+
+00:12:17.000 --> 00:12:23.000
+Průvodce · Sponkou u To přiložte běžný soubor.
+
+00:12:23.000 --> 00:12:30.000
+Průvodce · Před kliknutím na Send ověřte náhled a název souboru pod dopisem.
+
+00:12:30.000 --> 00:12:37.000
+Průvodce · V Outbox čeká pohlednice na odeslání.
+
+00:12:37.000 --> 00:12:44.000
+Průvodce · Pak se podívejte do Sent. Ověřte složku i předmět.
+
+00:12:44.000 --> 00:12:50.000
+Průvodce · Na straně příjemce Mina otevírá kopii v Aether.
+
+00:12:50.000 --> 00:12:57.000
+Průvodce · Fotka je v dopise a miniatura na liště příloh.
+
+00:12:57.000 --> 00:13:01.440
+Průvodce · Pravým tlačítkem na miniatuře zobrazíte náhled, uložení nebo tisk.
+
+00:13:01.440 --> 00:13:03.160
+[Pohlednice zaplní obrazovku.]
+
+00:13:03.160 --> 00:13:04.000
+[Kachna zakváká.]
+
+00:13:04.000 --> 00:13:10.000
+Mina · Přijde do alba vedle nedělních programů.
+
+00:13:10.000 --> 00:13:17.000
+Průvodce · Knihy dole otevírají knihovnu. Obrázek lze poslat i uloženým Echo.
+
+00:13:17.000 --> 00:13:24.000
+Průvodce · Začněte obrázkem a názvem. Kartu nazveme Willowbank Park.
+
+00:13:24.000 --> 00:13:26.000
+Průvodce · Tady jsou kategorie.
+
+00:13:26.000 --> 00:13:28.000
+[Otevřete Print, pak Documents.]
+
+00:13:28.000 --> 00:13:31.000
+[Přejděte nahoru. Spirála je „Create Echo“.]
+
+00:13:31.000 --> 00:13:38.000
+Průvodce · V konceptu klikněte na spirálu u sponky a najděte uloženou kartu.
+
+00:13:38.000 --> 00:13:45.000
+Průvodce · V Attach Echo from Library zvolte vlevo složku a vpravo kartu.
+
+00:13:45.000 --> 00:13:52.000
+Průvodce · Bez výběru karty je Attach šedé. Před odesláním ověřte složku i kartu.
+
+00:13:52.000 --> 00:13:59.000
+Průvodce · Pro příjem v knihovně přejděte na Incoming Feeds a zvolte Email.
+
+00:13:59.000 --> 00:14:06.000
+Průvodce · Použijte účet příjemce a najděte datum doručení.
+
+00:14:06.000 --> 00:14:13.000
+Průvodce · Všimněte si nuly u adresy Miny. JPEG je v Poště, ale tady není karta k zařazení podle data.
+
+00:14:13.000 --> 00:14:20.000
+Průvodce · Tady jsou oba cíle. Pro uchování karty hledejte Move to permanent Library.
+
+00:14:20.000 --> 00:14:27.000
+Průvodce · Mina chce kopii v Private Library. Public Library slouží ke sdílení.
+
+00:14:27.000 --> 00:14:34.000
+Průvodce · Po přesunu otevřete cílovou složku a ověřte obrázek. Originál zůstal v Poště.
+
+00:14:34.000 --> 00:14:38.680
+Mina · Když mluvíme o programech… kde je ten na neděli?
+
+00:14:38.680 --> 00:14:42.020
+June · „Tady je nedělní program.“ Kde, dědo?
+
+00:14:42.020 --> 00:14:43.330
+Mina · Víš co?
+
+00:14:43.330 --> 00:14:46.120
+Mina · Pošli mi mapu k tomu minulému.
+
+00:14:54.000 --> 00:14:59.000
+[Kapitola 2 · Pořádek ve schránce]
+
+00:14:59.000 --> 00:15:05.000
+Průvodce · Zpět přes obálku. Teď víme, že dopis někde je.
+
+00:15:05.000 --> 00:15:12.000
+Průvodce · Stejná pošta. Piknik, zkouška a pohlednice jsou tři samostatné zprávy.
+
+00:15:12.000 --> 00:15:18.000
+Mina · Zjistíme, kdy začíná první valčík.
+
+00:15:18.000 --> 00:15:25.000
+Průvodce · Vyhraďme místo zpravodajům. Tady je odběr od prodejce semen.
+
+00:15:25.000 --> 00:15:31.000
+Průvodce · Vpravo v řádku odesílatele hledejte modrou mřížku.
+
+00:15:31.000 --> 00:15:38.000
+Průvodce · Otevře se Edit hashtags. Štítek seskupí dopisy od stejného odesílatele.
+
+00:15:38.000 --> 00:15:45.000
+Průvodce · Vlevo nahoře napište Newsletters. Vedle názvu klikněte na Add.
+
+00:15:45.000 --> 00:15:52.000
+Průvodce · Nový štítek je vpravo. Šipka dolů znamená Filed, zařazeno.
+
+00:15:52.000 --> 00:15:59.000
+Průvodce · Obálka nastaví Inbox, šipka Filed. Před změnou ověřte, kdo štítek sdílí.
+
+00:15:59.000 --> 00:16:06.000
+Průvodce · Pozor na červený koš. Může ovlivnit všechny odesílatele se štítkem.
+
+00:16:06.000 --> 00:16:12.000
+Průvodce · Nad zprávami otevřete nabídku třídění. Projdeme postupně pět pohledů.
+
+00:16:12.000 --> 00:16:19.000
+Průvodce · All Excluding Filed je běžný pohled bez zařazené pošty.
+
+00:16:19.000 --> 00:16:25.000
+Průvodce · Ve Filed najdete odložené zprávy.
+
+00:16:25.000 --> 00:16:32.000
+Průvodce · Tady je. Je vybráno Filed a dole se objeví zpravodaj o semenech.
+
+00:16:32.000 --> 00:16:38.000
+Průvodce · Priority Filed je prázdné. Zpravodaj je ve Filed, ale tady ne.
+
+00:16:38.000 --> 00:16:45.000
+Průvodce · All Including Filed spojuje běžnou a zařazenou poštu.
+
+00:16:45.000 --> 00:16:53.000
+Průvodce · All Including Priority Filed přidá prioritní poštu. V této schránce žádná není.
+
+00:16:53.000 --> 00:16:59.000
+Průvodce · Pro jediný štítek jděte níž. Tady je Newsletters.
+
+00:16:59.000 --> 00:17:05.000
+Mina · Můžu napsat celé kapele najednou?
+
+00:17:05.000 --> 00:17:12.000
+Průvodce · Fialové postavy u mřížky otevírají Mailing lists.
+
+00:17:12.000 --> 00:17:19.000
+Průvodce · Dejte seznamu název, který při psaní poznáte.
+
+00:17:19.000 --> 00:17:25.000
+Průvodce · Tady Bandstand rehearsal. Vedle názvu klikněte na Add.
+
+00:17:25.000 --> 00:17:32.000
+Průvodce · Vyberte někoho v Suggestions a šipkou vpravo přidejte.
+
+00:17:32.000 --> 00:17:39.000
+Průvodce · Vpravo jsou teď dva lidé. Šipka vlevo vybraného člena odebere.
+
+00:17:39.000 --> 00:17:46.000
+Průvodce · Klikněte na OK. V Compose před odesláním ověřte adresy seznamu.
+
+00:17:46.000 --> 00:17:49.320
+June · Počkej. Kdo bude hrát na pikolu?
+
+00:17:49.320 --> 00:17:50.780
+Mina · Na koho jsem zapomněla?
+
+00:17:50.780 --> 00:17:54.540
+June · Na kamaráda z parapetu? Byl na konkurzu.
+
+00:17:54.540 --> 00:18:00.160
+Mina · Ten je na jiném seznamu. Hlavně loupaná slunečnice.
+
+00:18:06.000 --> 00:18:13.000
+Průvodce · Seznam slouží k odesílání. Odpovědi třiďte štítkem odesílatele.
+
+00:18:13.000 --> 00:18:20.000
+Průvodce · Skupině na zkoušku dejte vlastní štítek s Filed. Newsletters neměňte.
+
+00:18:20.000 --> 00:18:27.000
+Průvodce · Obálka patří tomuto odesílateli. Před změnou priority ověřte štítek a počet odesílatelů.
+
+00:18:27.000 --> 00:18:34.000
+Průvodce · Ověřte výsledek v Priority Filed. Prioritu skupiny jsme nezměnili.
+
+00:18:34.000 --> 00:18:41.000
+Průvodce · Jednu zprávu vyhodíte červeným košem v jejím řádku.
+
+00:18:41.000 --> 00:18:48.000
+Průvodce · Zkontrolujte Trash vlevo. Tomovy dopisy ještě potřebujeme.
+
+00:18:48.000 --> 00:18:54.000
+Průvodce · Nahoře v doručené poště jsou dvě pole From.
+
+00:18:54.000 --> 00:19:01.000
+Průvodce · První je datum. Nastavte začátek a konec období.
+
+00:19:01.000 --> 00:19:08.000
+Průvodce · All time rozšíří období. Při výběru odesílatele sledujte data.
+
+00:19:08.000 --> 00:19:15.000
+Průvodce · Druhé From je odesílatel. Otevřete Anyone a zvolte Tomovu adresu.
+
+00:19:15.000 --> 00:19:22.000
+Průvodce · Tři dopisy od Toma. Vlevo je podtrženo Search Results a zaškrtnuto All time.
+
+00:19:22.000 --> 00:19:29.000
+Průvodce · Zaškrtněte Attachment. Zůstane jen Bandstand rehearsal s programem.
+
+00:19:29.000 --> 00:19:36.000
+Průvodce · Zrušte zaškrtnutí. Všechny tři jsou zpět. Vedle Search napište rehearsal.
+
+00:19:36.000 --> 00:19:43.000
+Průvodce · Klikněte na Search. Jeden dopis v Search Results. Přes Inbox ověřte originál.
+
+00:19:43.000 --> 00:19:49.000
+Průvodce · Tady je Bandstand rehearsal v původním seznamu. Pamatujte si předmět.
+
+00:19:49.000 --> 00:19:55.100
+Průvodce · Vzpomínáte na program? Klikněte na zlatý klíč pod webovými odkazy.
+
+00:19:55.100 --> 00:20:02.000
+Průvodce · Pod každou možnou adresou zaškrtněte Received. Jedno hledání projde všechny schránky.
+
+00:20:02.000 --> 00:20:09.000
+Průvodce · Tady nechte jen Received u Miny. Do Must have napište bandstand.
+
+00:20:09.000 --> 00:20:15.000
+Průvodce · Dole klikněte na Search. Před změnou pravidla ověřte počet.
+
+00:20:15.000 --> 00:20:22.000
+Průvodce · Tři výsledky. To je výchozí počet pro tuto schránku.
+
+00:20:22.000 --> 00:20:29.000
+Průvodce · Přečtěte tři předměty. bandstand, Bandstand postcard a Bandstand rehearsal.
+
+00:20:29.000 --> 00:20:36.000
+Průvodce · Nechte bandstand na místě. Doprostřed do May have napište picnic.
+
+00:20:36.000 --> 00:20:43.000
+Průvodce · May have znamená přednost. Nejdřív zprávy s picnic, ale všechny tři s bandstand zůstávají.
+
+00:20:43.000 --> 00:20:50.000
+Průvodce · Pro viditelnou změnu nahraďte picnic slovem waltz a klikněte na Search.
+
+00:20:50.000 --> 00:20:56.000
+Průvodce · Zkouška je první. Teď vymažte prostřední pole.
+
+00:20:56.000 --> 00:21:03.000
+Průvodce · Do Must not have vložte waltz. Zkouška zmizí a zůstanou další dvě.
+
+00:21:03.000 --> 00:21:09.000
+Průvodce · Pro nový začátek zvolte Reset Filter. Ověřte, že jsou tři pole prázdná.
+
+00:21:09.000 --> 00:21:15.000
+Mina · Kapela může mít program. Poznámky tužkou jsou jen pro mě.
+
+00:21:15.000 --> 00:21:22.000
+Průvodce · Vyberte, kdo položku uvidí. Mina hledá kopii v Private Library.
+
+00:21:22.000 --> 00:21:30.000
+Průvodce · U velké položky ověřte, kdo může otevřít sdílenou kopii. Přístup příjemce zkuste zvlášť.
+
+00:21:30.000 --> 00:21:37.000
+Průvodce · Před odebráním z kanálu otevřete trvalou kopii a ověřte úplnost.
+
+00:21:37.000 --> 00:21:44.000
+Průvodce · Zvlášť ověřte originál u poskytovatele. Místní pohled neukáže, co tam zůstalo.
+
+00:21:44.000 --> 00:21:51.000
+Průvodce · Mina si originál nechává. Nic jsme nesdíleli ani nesmazali.
+
+00:21:51.000 --> 00:21:58.000
+Průvodce · Zpět k Bandstand rehearsal. Tom se ptá na první valčík a zvukovou zkoušku.
+
+00:21:58.000 --> 00:22:05.000
+Průvodce · Pod dopisem hledejte dokument. V Search Results otevřete Attachments.
+
+00:22:05.000 --> 00:22:13.000
+Průvodce · Optické rozpoznávání znaků, OCR, převede slova ve skenu na text.
+
+00:22:13.000 --> 00:22:21.000
+Průvodce · Můžete hledat „waltz“, vložit text do editoru nebo jej přeložit.
+
+00:22:21.000 --> 00:22:29.000
+Průvodce · Samotný text bývá výrazně menší než sken.
+
+00:22:29.000 --> 00:22:36.000
+Průvodce · Zvolte PDF s předmětem Bandstand rehearsal. Pod File name je „(no file name)“.
+
+00:22:36.000 --> 00:22:43.000
+Průvodce · Klikněte na View. Aether nemůže otevřít místní PDF a žádá o kontrolu dokončení stahování.
+
+00:22:43.000 --> 00:22:50.000
+Průvodce · V Attachments stav dole hlásí, že příloha není místně dostupná.
+
+00:22:50.000 --> 00:22:57.000
+Průvodce · Create OCR je šedé. Bez skenu zůstává čas prvního valčíku záhadou.
+
+00:22:57.000 --> 00:22:59.320
+June · Mám svoje šťastné boty.
+
+00:22:59.320 --> 00:23:02.330
+Mina · Já vím, kdy tě uslyšíme přicházet.
+
+00:23:02.330 --> 00:23:06.000
+Mina · Deset minut předtím, než boty dorazí.
+
+00:23:08.000 --> 00:23:15.000
+Průvodce · Vymažte pravidla frází. Vezmeme dva dopisy z dřívější osmičky.
+
+00:23:15.000 --> 00:23:21.000
+Průvodce · První už je vybraný.
+
+00:23:21.000 --> 00:23:28.000
+Průvodce · Ověřte předmět. Sunday picnic je o termosce a dece.
+
+00:23:28.000 --> 00:23:35.000
+Průvodce · Přidejte k výběru Bandstand rehearsal. Oba řádky mají být modré.
+
+00:23:35.000 --> 00:23:42.000
+Průvodce · Dole jsou vybrány dva z osmi. Před spojením to ověřte.
+
+00:23:42.000 --> 00:23:48.000
+Průvodce · Klikněte na Combine now a sledujte stav dole.
+
+00:23:48.000 --> 00:23:54.000
+Průvodce · Při sto procentech se změní na PDF ready.
+
+00:23:54.000 --> 00:24:01.000
+Průvodce · Použijte Save combined PDF, zvolte složku a otevřete uložený dokument.
+
+00:24:01.000 --> 00:24:09.000
+Průvodce · První strana, Sunday picnic. Tom má termosku. Mina přinese deku.
+
+00:24:09.000 --> 00:24:17.000
+Průvodce · Druhá strana, Bandstand rehearsal. Dopis obsahuje otázku. Program je zvlášť.
+
+00:24:17.000 --> 00:24:22.140
+June · „Slibuju, že tentokrát nechám v koši místo na sendviče.“
+
+00:24:22.140 --> 00:24:26.020
+June · Ach, dědo. Loni jsme pili čaj z víčka.
+
+00:24:26.020 --> 00:24:28.550
+Mina · Dva šálky by se hodily.
+
+00:24:28.550 --> 00:24:32.470
+June · Počkat. Neviděla jsem už tuhle pozvánku?
+
+00:24:32.470 --> 00:24:37.340
+Mina · Otoč pohlednici. Ano, loni.
+
+00:24:37.340 --> 00:24:41.180
+Mina · Teď spolu na tři. Připravena?
+
+00:24:41.180 --> 00:24:43.030
+Mina · A raz…
+
+00:24:43.030 --> 00:24:44.770
+[Sýkorka zapípá před „dva“.]
+
+00:24:44.770 --> 00:24:46.630
+June · Předběhl mě!
+
+00:24:46.630 --> 00:24:49.440
+Mina · Skoro až do dvou.
+
+00:24:54.000 --> 00:25:00.000
+[Willowbank Park]
+

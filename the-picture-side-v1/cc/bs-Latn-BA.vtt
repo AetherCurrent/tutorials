@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Vodič · Gdje je program nedjeljnog koncerta? Stigao je e-poštom, ali na koju adresu?
+
+00:00:06.600 --> 00:00:13.900
+Vodič · U porodici imate Gmail, Yahoo, Hotmail i adresu pružaoca interneta.
+
+00:00:13.900 --> 00:00:19.700
+Vodič · Na dnu početne stranice Aether Current odmah iza leptira kliknite plavu kovertu.
+
+00:00:19.700 --> 00:00:25.400
+Vodič · Ovo je ploča za poštu. U početku velika prazna soba.
+
+00:00:25.400 --> 00:00:31.100
+Vodič · Zadržite adrese. Povežite jedan po jedan račune koje smijete koristiti.
+
+00:00:31.100 --> 00:00:36.900
+Vodič · Tako jednom pretragom nađete program u više sandučića. Pokazat ću kako.
+
+00:00:36.900 --> 00:00:42.800
+Vodič · Obojene prečice otvaraju stranice. Za prvi račun nađite prazno polje ispod Compose.
+
+00:00:42.800 --> 00:00:48.600
+Vodič · Kliknite strelicu desno. Odaberite Add or reconnect email.
+
+00:00:48.600 --> 00:00:54.300
+Vodič · U prozoru kliknite Choose provider. Nađite svoju uslugu pošte.
+
+00:00:54.300 --> 00:01:01.100
+Vodič · Ako nedostaje, odaberite Other provider / ISP. Uskoro ćemo to pokazati s Minom.
+
+00:01:01.100 --> 00:01:08.000
+Vodič · Pratite samo primjer koji odgovara vašem računu. Počnimo s prijateljem Tomom.
+
+00:01:08.000 --> 00:01:15.000
+Vodič · Tom bira svoju uslugu Yahoo Mail. Zatim ćemo vidjeti šta ako vaše nema.
+
+00:01:15.000 --> 00:01:21.000
+Vodič · Tomu trebaju dvije stvari. Puna adresa govori Yahoou koji sandučić želi.
+
+00:01:21.000 --> 00:01:28.000
+Vodič · Lozinka aplikacije daje pristup Aetheru. Na stranici se Tom prijavljuje kao i obično.
+
+00:01:28.000 --> 00:01:35.000
+Vodič · U Email address upišite cijelu adresu, i dio nakon znaka at.
+
+00:01:35.000 --> 00:01:42.000
+Vodič · Reply name je ime koje vide drugi. Tom piše Tom Mercer.
+
+00:01:42.000 --> 00:01:49.000
+Vodič · Ime je samo oznaka. Promjena ne mijenja sandučić.
+
+00:01:49.000 --> 00:01:57.000
+Vodič · Lozinka aplikacije omogućava pristup pošti. Odaberite Create app password.
+
+00:01:57.000 --> 00:02:05.000
+Vodič · Prijavite se na Yahoo kao obično. Potvrdite identitet privatno.
+
+00:02:05.000 --> 00:02:12.000
+Vodič · Ako su se meniji promijenili, u pomoći potražite lozinke aplikacija. Provjerite račun.
+
+00:02:12.000 --> 00:02:20.000
+Vodič · Pod Account Security nađite External connections. Odaberite Create app password.
+
+00:02:20.000 --> 00:02:27.000
+Vodič · Nazovite aplikaciju Aether da je prepoznate. Odaberite Generate password. Ne otkrivajte lozinku.
+
+00:02:27.000 --> 00:02:35.000
+Vodič · Zalijepite lozinku s Yahooa u App password for Aether Current.
+
+00:02:35.000 --> 00:02:42.000
+Vodič · Na svom računaru odlučite hoće li Windows zapamtiti lozinku. Odaberite Connect.
+
+00:02:42.000 --> 00:02:49.000
+Vodič · Connect je siv jer su privatna polja prazna. Nismo povezali Tomov račun na ekranu.
+
+00:02:49.000 --> 00:02:54.000
+Mina · Treba li mi druga adresa za Mailo?
+
+00:02:54.000 --> 00:02:59.000
+Vodič · Zadrži svoju, Mina. Vratimo se na listu.
+
+00:02:59.000 --> 00:03:05.000
+Vodič · Za uslugu koje nema odaberite Other provider / ISP.
+
+00:03:05.000 --> 00:03:13.000
+Vodič · Evo Mininog obrasca. Trebaju joj i postavke dolazne i odlazne pošte pružaoca.
+
+00:03:13.000 --> 00:03:20.000
+Vodič · Unesite punu adresu i ime koje će čitaoci vidjeti kad odgovorite.
+
+00:03:20.000 --> 00:03:28.000
+Vodič · Kod Email or app password pružalac odlučuje koja je lozinka potrebna.
+
+00:03:28.000 --> 00:03:35.000
+Vodič · Mailo drži lozinke aplikacija u sigurnosnim postavkama. Za novu treba provjera u dva koraka.
+
+00:03:35.000 --> 00:03:42.000
+Vodič · Aktuelne Mailo servere tražite pod sinhronizacijom u postavkama web-pošte.
+
+00:03:42.000 --> 00:03:49.000
+Vodič · Uporedite nazive servera, portove i sigurnost s najnovijim uputama.
+
+00:03:49.000 --> 00:03:57.000
+Vodič · IMAP prima poštu. Mina koristi mail.mailo.com, port 993, uz SSL/TLS.
+
+00:03:57.000 --> 00:04:05.000
+Vodič · SMTP šalje poštu. Opet mail.mailo.com, sada port 465 i SSL/TLS.
+
+00:04:05.000 --> 00:04:12.000
+Mina · Aha, nazivi su isti. Moram paziti na ta dva mala broja.
+
+00:04:12.000 --> 00:04:20.000
+Vodič · Provjerite oba reda i odaberite Connect. Aether provjerava obje veze prije čuvanja.
+
+00:04:20.000 --> 00:04:28.000
+Vodič · Zapeli ste? Koje je dugme sivo i na čijoj ste stranici?
+
+00:04:28.000 --> 00:04:36.000
+Vodič · Pogledajte Tomov obrazac. Upisao je ime. Šta nedostaje?
+
+00:04:36.000 --> 00:04:44.000
+Vodič · Adresa i lozinka aplikacije još su prazne.
+
+00:04:44.000 --> 00:04:52.000
+Vodič · Šta ako stranica pružaoca ne dozvoljava pravljenje lozinke aplikacije?
+
+00:04:52.000 --> 00:05:00.000
+Vodič · Možete li tamo čitati poštu? Ako ne, prvo to riješite s njima.
+
+00:05:00.000 --> 00:05:08.000
+Vodič · Ako možete, u pomoći potražite aplikacije za poštu trećih strana. To su programi poput ovog.
+
+00:05:08.000 --> 00:05:16.000
+Vodič · Neki traže odobrenje aplikacije na stranici. Drugi izdaju posebnu lozinku.
+
+00:05:16.000 --> 00:05:24.000
+Vodič · Ako nema opcije, provjerite traži li se potvrda u dva koraka, dodatna provjera identiteta.
+
+00:05:24.000 --> 00:05:32.000
+Vodič · Novi račun? Pitajte treba li čekati. Svako ima svoja pravila.
+
+00:05:32.000 --> 00:05:40.000
+Vodič · Yahoo preporučuje preglednik kojim se prijavljujete već nekoliko dana.
+
+00:05:40.000 --> 00:05:48.000
+Vodič · Na poslu ili u školi administrator možda mora odobriti aplikacije za poštu.
+
+00:05:48.000 --> 00:05:56.000
+Vodič · Pitao bih mogu li koristiti adresu u drugoj aplikaciji i kako se prijaviti.
+
+00:05:56.000 --> 00:06:04.000
+Vodič · Recite koja opcija nedostaje. Lozinke i kodove za provjeru zadržite za sebe.
+
+00:06:04.000 --> 00:06:12.000
+Vodič · Nakon povezivanja zamolite prijatelja da piše. Odgovorite i provjerite je li primio odgovor.
+
+00:06:12.000 --> 00:06:20.000
+Vodič · Ako stigne samo njegovo pismo, provjerite odlaznu poštu. Dolaznu ne dirajte.
+
+00:06:20.000 --> 00:06:28.000
+Vodič · Ako možete samo slati, uporedite postavke dolazne pošte s uputama pružaoca.
+
+00:06:28.000 --> 00:06:35.600
+Vodič · Dodajte račun u istom meniju ispod Compose. Izborom adrese mijenjate sandučić.
+
+00:06:35.600 --> 00:06:42.000
+Vodič · Evo Minine pošte. Nađite Tomovu poruku s naslovom The Bandstand.
+
+00:06:42.000 --> 00:06:47.120
+Vodič · Mina je iz New Yorka došla prijatelju Tomu na ostrvo Vancouver.
+
+00:06:47.120 --> 00:06:52.360
+Vodič · Ovo je June, Tomova devetogodišnja unuka. Mama ju je dovela u salu.
+
+00:06:52.360 --> 00:06:56.680
+Vodič · S Minom vježba za nedjeljni koncert. June svira klavir.
+
+00:06:56.680 --> 00:07:02.600
+Vodič · Tom je kod kuće u klavirskoj klupi našao razglednicu i pisao Mini.
+
+00:07:02.600 --> 00:07:06.380
+June · Slušaj. Pisao ti je djed.
+
+00:07:06.380 --> 00:07:10.720
+June · „Da ti je skeniram za album?” Ah, djede.
+
+00:07:10.720 --> 00:07:14.730
+June · Razglednica mi je bila oznaka u prvom udžbeniku klavira.
+
+00:07:14.730 --> 00:07:17.330
+Mina · Kad si ga posljednji put otvorila?
+
+00:07:17.330 --> 00:07:20.620
+June · Nisam mogla dohvatiti pedale.
+
+00:07:20.620 --> 00:07:25.000
+Mina · Eno crvene zastavice! Možeš li mi poslati sliku?
+
+00:07:25.000 --> 00:07:31.000
+Vodič · Otvorite poruku da je pročitate. Evo još jednog Tomovog pisma o probi.
+
+00:07:31.000 --> 00:07:38.000
+Vodič · Prva plava strelica gore desno odgovara pošiljaocu.
+
+00:07:38.000 --> 00:07:45.000
+Vodič · Prije slanja provjerite adresu u To. Ovdje ide u novoj poruci.
+
+00:07:45.000 --> 00:07:51.000
+Vodič · Tom na Yahoou vidi Minin odgovor. Da, samo stranu sa slikom.
+
+00:07:51.000 --> 00:07:57.000
+Mina · Ostavi rubove, može? Volim izlizane uglove.
+
+00:07:57.000 --> 00:08:01.160
+June · U nedjelju sviram klavir. Hoćemo li opet vježbati brojanje?
+
+00:08:01.160 --> 00:08:03.520
+Mina · Dokle sam stigla prošli put?
+
+00:08:03.520 --> 00:08:07.640
+June · Počela sam svirati kad si udahnula prije brojanja.
+
+00:08:13.000 --> 00:08:19.000
+Vodič · U Pošti odaberite Compose gore lijevo.
+
+00:08:19.000 --> 00:08:26.000
+Vodič · New message okuplja adrese, naslov i prostor za pisanje.
+
+00:08:26.000 --> 00:08:33.000
+Vodič · Prvo provjerite From. Mina počinje naslov sa Bandstand rehearsal.
+
+00:08:33.000 --> 00:08:40.000
+Vodič · Napišite par riječi. Nacrt je koristan i bez primaoca.
+
+00:08:40.000 --> 00:08:46.000
+Vodič · Zatvorite nedovršenu poruku križićem gore desno.
+
+00:08:46.000 --> 00:08:52.000
+Vodič · Otvorite Drafts. Čeka jedna poruka.
+
+00:08:52.000 --> 00:08:59.000
+Vodič · Odaberite brojanje prema naslovu. Nađite prvi red.
+
+00:08:59.000 --> 00:09:06.000
+Vodič · Tekst se vratio u Compose. Za slanje nedostaje Tomova adresa.
+
+00:09:06.000 --> 00:09:13.000
+Vodič · Mikrofon na kraju To otvara Audio email.
+
+00:09:13.000 --> 00:09:20.000
+Vodič · Vidite sliku kamere uživo. Prekrili smo je zbog privatnosti.
+
+00:09:20.000 --> 00:09:27.000
+Vodič · Attach dopušta deset sekundi. Ovdje je odabran Stream audio za minutu.
+
+00:09:27.000 --> 00:09:34.000
+Vodič · Pri prijenosu BBS mora biti na mreži kad poruka stigne. Za kratko brojanje odaberite Attach.
+
+00:09:34.000 --> 00:09:42.000
+Vodič · Kad ste spremni, pritisnite Record. Sačekajte jedan otkucaj prije brojanja.
+
+00:09:42.000 --> 00:09:49.000
+Mina · Jedan… dva… tri. Divno! Stigla sam do tri.
+
+00:09:49.000 --> 00:09:57.000
+Vodič · Prije slanja poslušajte snimak i provjerite To. U Mininom nacrtu još nema Tomove adrese.
+
+00:09:57.000 --> 00:10:05.000
+Vodič · Još je nacrt. Nema zvučnog priloga za reprodukciju u Aetheru ili Yahoou.
+
+00:10:05.000 --> 00:10:11.000
+Mina · Čekaj. Imamo publiku na prozorskoj dasci.
+
+00:10:11.000 --> 00:10:18.000
+Vodič · Pored mikrofona kliknite kameru da otvorite Video email.
+
+00:10:18.000 --> 00:10:24.000
+Vodič · Pregled je iznad Record. Ispod dugmeta su dva načina slanja.
+
+00:10:24.000 --> 00:10:31.000
+Vodič · Attach dopušta prilog s deset sekundi videa.
+
+00:10:31.000 --> 00:10:38.000
+Vodič · Odabran je Stream video. Mina ima do šezdeset sekundi.
+
+00:10:38.000 --> 00:10:46.000
+Vodič · Pročitajte obavijest. Vaš BBS mora biti na mreži kad primalac dobije poruku.
+
+00:10:46.000 --> 00:10:52.000
+Vodič · Scena je namještena. Gledajte granu ispred Mininog prozora.
+
+00:10:52.000 --> 00:10:58.010
+[Sjenica se javi i poleti.]
+
+00:10:58.010 --> 00:11:00.080
+June · Je li se upravo naklonio?
+
+00:11:00.080 --> 00:11:04.000
+Mina · Da. Svira bis u živici.
+
+00:11:07.000 --> 00:11:14.000
+Vodič · Zaustavite snimanje i pogledajte snimak. Prije potvrde odaberite sliku za karticu.
+
+00:11:14.000 --> 00:11:21.000
+Vodič · Pratimo drugi primjer do Minine pošte.
+
+00:11:21.000 --> 00:11:28.000
+Vodič · Običan MP4 prilog. Potražite video ispod poruke.
+
+00:11:28.000 --> 00:11:35.000
+Vodič · Tom je u To. Mina se dodala u Bcc za skrivenu kopiju.
+
+00:11:35.000 --> 00:11:41.000
+Vodič · Zeleni papirni avion šalje poruku. Provjerite poštu primaoca.
+
+00:11:41.000 --> 00:11:48.000
+Vodič · Evo Minine kopije. Nađite sličicu videa ispod poruke.
+
+00:11:48.000 --> 00:11:55.000
+Vodič · Kliknite je. Aether otvara MP4 i pokazuje let sjenice.
+
+00:11:55.000 --> 00:12:03.000
+Vodič · Mina je dobila datoteku. Na webu pod istim naslovom tražite reproduktor, preuzimanje ili vezu.
+
+00:12:03.000 --> 00:12:10.000
+Vodič · Aether je prikazao prilog. Yahoo i prijenos još treba zasebno isprobati.
+
+00:12:10.000 --> 00:12:17.000
+Vodič · Sada strana sa slikom. Mina šalje sken Tomu i zadržava kopiju.
+
+00:12:17.000 --> 00:12:23.000
+Vodič · Spajalicom uz To priložite običnu datoteku.
+
+00:12:23.000 --> 00:12:30.000
+Vodič · Provjerite sličicu i naziv datoteke ispod pisma prije nego kliknete Send.
+
+00:12:30.000 --> 00:12:37.000
+Vodič · Razglednica u Outbox čeka slanje.
+
+00:12:37.000 --> 00:12:44.000
+Vodič · Potom pogledajte Sent. Provjerite mapu i naslov.
+
+00:12:44.000 --> 00:12:50.000
+Vodič · Na drugoj strani Mina otvara kopiju u Aetheru.
+
+00:12:50.000 --> 00:12:57.000
+Vodič · Vidite fotografiju u pismu i sličicu među prilozima.
+
+00:12:57.000 --> 00:13:01.440
+Vodič · Desni klik na sličicu za pregled, čuvanje ili štampanje.
+
+00:13:01.440 --> 00:13:03.160
+[Razglednica ispunjava ekran.]
+
+00:13:03.160 --> 00:13:04.000
+[Patka kvače.]
+
+00:13:04.000 --> 00:13:10.000
+Mina · Ide u moj album uz nedjeljne programe.
+
+00:13:10.000 --> 00:13:17.000
+Vodič · Knjige na dnu otvaraju biblioteku. Sliku možete poslati i sačuvanim Echom.
+
+00:13:17.000 --> 00:13:24.000
+Vodič · Počnite slikom i naslovom. Nazovimo karticu Willowbank Park.
+
+00:13:24.000 --> 00:13:26.000
+Vodič · Ovo su kategorije.
+
+00:13:26.000 --> 00:13:28.000
+[Otvorite Print, pa Documents.]
+
+00:13:28.000 --> 00:13:31.000
+[Idite na vrh. Spirala označava „Create Echo“.]
+
+00:13:31.000 --> 00:13:38.000
+Vodič · U nacrtu kliknite spiralu uz spajalicu da nađete sačuvanu karticu.
+
+00:13:38.000 --> 00:13:45.000
+Vodič · U Attach Echo from Library odaberite mapu lijevo i karticu desno.
+
+00:13:45.000 --> 00:13:52.000
+Vodič · Attach je siv jer nema odabrane kartice. Prije slanja provjerite mapu i karticu.
+
+00:13:52.000 --> 00:13:59.000
+Vodič · Za primljeni sadržaj u biblioteci otvorite Incoming Feeds i odaberite Email.
+
+00:13:59.000 --> 00:14:06.000
+Vodič · Koristite račun na koji je stigla poruka. Nađite datum prijema.
+
+00:14:06.000 --> 00:14:13.000
+Vodič · Uočite nulu uz Mininu adresu. JPEG je u Pošti, ali ovdje nema kartice za slaganje po datumu.
+
+00:14:13.000 --> 00:14:20.000
+Vodič · Evo oba odredišta. Za čuvanje kartice potražite Move to permanent Library.
+
+00:14:20.000 --> 00:14:27.000
+Vodič · Mina želi kopiju u Private Library. Public Library služi za dijeljenje.
+
+00:14:27.000 --> 00:14:34.000
+Vodič · Nakon premještanja otvorite ciljnu mapu i provjerite sliku. Original ostaje u Pošti.
+
+00:14:34.000 --> 00:14:38.680
+Mina · Kad smo kod programa… gdje je ovaj za nedjelju?
+
+00:14:38.680 --> 00:14:42.020
+June · „Evo programa za nedjelju.” Gdje, djede?
+
+00:14:42.020 --> 00:14:43.330
+Mina · Znaš šta?
+
+00:14:43.330 --> 00:14:46.120
+Mina · Pošalji mi kartu do prošlog.
+
+00:14:54.000 --> 00:14:59.000
+[Poglavlje 2 · Uredite sandučić]
+
+00:14:59.000 --> 00:15:05.000
+Vodič · Nazad kroz kovertu. Sad znamo da je pismo negdje tamo.
+
+00:15:05.000 --> 00:15:12.000
+Vodič · Ista pošta. Piknik, proba i razglednica su tri zasebne poruke.
+
+00:15:12.000 --> 00:15:18.000
+Mina · Otkrijmo kad počinje prvi valcer.
+
+00:15:18.000 --> 00:15:25.000
+Vodič · Dajmo biltenima svoje mjesto. Evo pretplate kod firme za sjeme.
+
+00:15:25.000 --> 00:15:31.000
+Vodič · Nađite plavu oznaku na desnom kraju reda pošiljaoca.
+
+00:15:31.000 --> 00:15:38.000
+Vodič · Otvara se Edit hashtags. Oznaka okuplja pisma istog pošiljaoca.
+
+00:15:38.000 --> 00:15:45.000
+Vodič · Gore lijevo upišite Newsletters. Kliknite Add uz naziv.
+
+00:15:45.000 --> 00:15:52.000
+Vodič · Nova oznaka je desno. Strelica dolje znači Filed, arhivirano.
+
+00:15:52.000 --> 00:15:59.000
+Vodič · Koverta bira Inbox, strelica Filed. Prije promjene provjerite ko dijeli oznaku.
+
+00:15:59.000 --> 00:16:06.000
+Vodič · Pazite na crvenu korpu. Može uticati na sve pošiljaoce s oznakom.
+
+00:16:06.000 --> 00:16:12.000
+Vodič · Iznad poruka otvorite meni za arhiviranje. Pogledajmo pet prikaza redom.
+
+00:16:12.000 --> 00:16:19.000
+Vodič · All Excluding Filed je svakodnevni prikaz bez arhiviranih poruka.
+
+00:16:19.000 --> 00:16:25.000
+Vodič · U Filed naći ćete odloženu poštu.
+
+00:16:25.000 --> 00:16:32.000
+Vodič · Evo je. Odabran je Filed i ispod se vidi bilten o sjemenu.
+
+00:16:32.000 --> 00:16:38.000
+Vodič · Priority Filed je prazan. Bilten je u Filed, ali nije ovdje.
+
+00:16:38.000 --> 00:16:45.000
+Vodič · All Including Filed spaja običnu i arhiviranu poštu.
+
+00:16:45.000 --> 00:16:53.000
+Vodič · All Including Priority Filed dodaje prioritetne poruke. Ovdje ih nema.
+
+00:16:53.000 --> 00:16:59.000
+Vodič · Za pojedinu oznaku pogledajte niže. Tu je Newsletters.
+
+00:16:59.000 --> 00:17:05.000
+Mina · Mogu li pisati cijelom orkestru odjednom?
+
+00:17:05.000 --> 00:17:12.000
+Vodič · Ljubičaste figure uz oznaku otvaraju Mailing lists.
+
+00:17:12.000 --> 00:17:19.000
+Vodič · Dajte listi ime koje ćete prepoznati kad pišete.
+
+00:17:19.000 --> 00:17:25.000
+Vodič · Ovdje je Bandstand rehearsal. Kliknite Add uz ime.
+
+00:17:25.000 --> 00:17:32.000
+Vodič · Odaberite nekoga iz Suggestions i dodajte desnom strelicom.
+
+00:17:32.000 --> 00:17:39.000
+Vodič · Desno su dvije osobe. Lijeva strelica uklanja odabranog člana.
+
+00:17:39.000 --> 00:17:46.000
+Vodič · Kliknite OK. U Compose provjerite adrese liste prije slanja.
+
+00:17:46.000 --> 00:17:49.320
+June · Čekaj. Ko će svirati pikolo?
+
+00:17:49.320 --> 00:17:50.780
+Mina · Koga sam zaboravila?
+
+00:17:50.780 --> 00:17:54.540
+June · Mog prijatelja s prozorske daske? Bio je na audiciji.
+
+00:17:54.540 --> 00:18:00.160
+Mina · On je na drugoj listi. Uglavnom oljuštene sjemenke suncokreta.
+
+00:18:06.000 --> 00:18:13.000
+Vodič · Lista služi za slanje. Odgovore uredite oznakom pošiljaoca.
+
+00:18:13.000 --> 00:18:20.000
+Vodič · Grupi za probu dajte posebnu oznaku s Filed. Ne dirajte Newsletters.
+
+00:18:20.000 --> 00:18:27.000
+Vodič · Koverta je za ovog pošiljaoca. Prije promjene prioriteta provjerite oznaku i broj pošiljalaca.
+
+00:18:27.000 --> 00:18:34.000
+Vodič · Provjerite rezultat u Priority Filed. Nismo mijenjali prioritet grupe.
+
+00:18:34.000 --> 00:18:41.000
+Vodič · Jednu poruku bacite crvenom korpom u njenom redu.
+
+00:18:41.000 --> 00:18:48.000
+Vodič · Provjerite Trash lijevo. Tomova pisma još trebamo.
+
+00:18:48.000 --> 00:18:54.000
+Vodič · Na vrhu primljene pošte su dva polja From.
+
+00:18:54.000 --> 00:19:01.000
+Vodič · Prvo je datum. Postavite početak i kraj perioda.
+
+00:19:01.000 --> 00:19:08.000
+Vodič · All time širi period. Pratite datume kad biramo pošiljaoca.
+
+00:19:08.000 --> 00:19:15.000
+Vodič · Drugi From je pošiljalac. Otvorite Anyone i odaberite Tomovu adresu.
+
+00:19:15.000 --> 00:19:22.000
+Vodič · Tri pisma od Toma. Lijevo je podvučeno Search Results i označeno All time.
+
+00:19:22.000 --> 00:19:29.000
+Vodič · Označite Attachment. Ostaje samo Bandstand rehearsal s programom.
+
+00:19:29.000 --> 00:19:36.000
+Vodič · Uklonite kvačicu. Vraćaju se sva tri. Uz Search upišite rehearsal.
+
+00:19:36.000 --> 00:19:43.000
+Vodič · Kliknite Search. Jedno pismo u Search Results. Kliknite Inbox za original.
+
+00:19:43.000 --> 00:19:49.000
+Vodič · Evo Bandstand rehearsal na prvobitnoj listi. Zapamtite naslov.
+
+00:19:49.000 --> 00:19:55.100
+Vodič · Sjećate se programa? Kliknite zlatni ključ ispod web-prečica.
+
+00:19:55.100 --> 00:20:02.000
+Vodič · Označite Received ispod svake moguće adrese. Jedna pretraga obuhvata sve te sandučiće.
+
+00:20:02.000 --> 00:20:09.000
+Vodič · Ostavite označeno samo Minino Received. U Must have upišite bandstand.
+
+00:20:09.000 --> 00:20:15.000
+Vodič · Kliknite Search na dnu. Prije promjene pravila provjerite broj.
+
+00:20:15.000 --> 00:20:22.000
+Vodič · Tri rezultata. To je početni broj za ovaj sandučić.
+
+00:20:22.000 --> 00:20:29.000
+Vodič · Pročitajte tri naslova. bandstand, Bandstand postcard i Bandstand rehearsal.
+
+00:20:29.000 --> 00:20:36.000
+Vodič · Ostavite bandstand. U srednje polje May have upišite picnic.
+
+00:20:36.000 --> 00:20:43.000
+Vodič · May have daje prednost. Prvo rezultati s picnic, ali ostaju sva tri s bandstand.
+
+00:20:43.000 --> 00:20:50.000
+Vodič · Za vidljivu promjenu zamijenite picnic sa waltz i kliknite Search.
+
+00:20:50.000 --> 00:20:56.000
+Vodič · Proba je prva. Ispraznite srednje polje.
+
+00:20:56.000 --> 00:21:03.000
+Vodič · U Must not have upišite waltz. Proba nestaje, ostaju druga dva.
+
+00:21:03.000 --> 00:21:09.000
+Vodič · Za novi početak odaberite Reset Filter. Provjerite da su sva tri polja prazna.
+
+00:21:09.000 --> 00:21:15.000
+Mina · Orkestar može dobiti program. Bilješke olovkom su samo za mene.
+
+00:21:15.000 --> 00:21:22.000
+Vodič · Odaberite ko vidi sadržaj. Mina traži kopiju u Private Library.
+
+00:21:22.000 --> 00:21:30.000
+Vodič · Za veliku datoteku provjerite ko može otvoriti dijeljenu kopiju. Pristup primaoca isprobajte zasebno.
+
+00:21:30.000 --> 00:21:37.000
+Vodič · Prije uklanjanja iz izvora otvorite trajnu kopiju i provjerite je li potpuna.
+
+00:21:37.000 --> 00:21:44.000
+Vodič · Zasebno provjerite original kod pružaoca. Lokalni prikaz ne pokazuje šta je tamo ostalo.
+
+00:21:44.000 --> 00:21:51.000
+Vodič · Mina zadržava original. Nismo ništa dijelili ni brisali.
+
+00:21:51.000 --> 00:21:58.000
+Vodič · Nazad na Bandstand rehearsal. Tom pita za prvi valcer i tonsku probu.
+
+00:21:58.000 --> 00:22:05.000
+Vodič · Ispod pisma nađite dokument. U Search Results otvorite Attachments.
+
+00:22:05.000 --> 00:22:13.000
+Vodič · Optičko prepoznavanje znakova, OCR, pretvara riječi sa skena u tekst.
+
+00:22:13.000 --> 00:22:21.000
+Vodič · Možete tražiti „waltz”, zalijepiti tekst u uređivač ili ga prevesti.
+
+00:22:21.000 --> 00:22:29.000
+Vodič · Sam tekst obično zauzima mnogo manje prostora od skena.
+
+00:22:29.000 --> 00:22:36.000
+Vodič · Odaberite PDF s naslovom Bandstand rehearsal. Pod File name piše „(no file name)”.
+
+00:22:36.000 --> 00:22:43.000
+Vodič · Kliknite View. Aether ne može otvoriti lokalni PDF i traži provjeru završetka preuzimanja.
+
+00:22:43.000 --> 00:22:50.000
+Vodič · U Attachments stanje na dnu pokazuje da prilog nije dostupan lokalno.
+
+00:22:50.000 --> 00:22:57.000
+Vodič · Create OCR je siv. Bez skena vrijeme prvog valcera ostaje tajna.
+
+00:22:57.000 --> 00:22:59.320
+June · Nosim svoje sretne čizme.
+
+00:22:59.320 --> 00:23:02.330
+Mina · Ja znam kad ćemo te čuti kako dolaziš.
+
+00:23:02.330 --> 00:23:06.000
+Mina · Desetak minuta prije nego čizme stignu.
+
+00:23:08.000 --> 00:23:15.000
+Vodič · Obrišite pravila za fraze. Uzet ćemo dva pisma iz ranije grupe od osam.
+
+00:23:15.000 --> 00:23:21.000
+Vodič · Prvo je već odabrano.
+
+00:23:21.000 --> 00:23:28.000
+Vodič · Provjerite naslov. Sunday picnic govori o termosu i deki.
+
+00:23:28.000 --> 00:23:35.000
+Vodič · Dodajte Bandstand rehearsal u izbor. Oba reda moraju biti plava.
+
+00:23:35.000 --> 00:23:42.000
+Vodič · Na dnu su odabrana dva od osam. Provjerite prije spajanja.
+
+00:23:42.000 --> 00:23:48.000
+Vodič · Kliknite Combine now i pratite stanje na dnu.
+
+00:23:48.000 --> 00:23:54.000
+Vodič · Na sto posto prelazi u PDF ready.
+
+00:23:54.000 --> 00:24:01.000
+Vodič · Koristite Save combined PDF, odaberite mapu i otvorite sačuvani dokument.
+
+00:24:01.000 --> 00:24:09.000
+Vodič · Prva stranica, Sunday picnic. Tom ima termos. Mina donosi deku.
+
+00:24:09.000 --> 00:24:17.000
+Vodič · Druga stranica, Bandstand rehearsal. Pismo sadrži pitanje. Program je zaseban.
+
+00:24:17.000 --> 00:24:22.140
+June · „Obećavam da ću ovaj put ostaviti mjesta u korpi za sendviče.”
+
+00:24:22.140 --> 00:24:26.020
+June · Ah, djede. Prošle godine pili smo čaj iz poklopca.
+
+00:24:26.020 --> 00:24:28.550
+Mina · Dvije šolje bi dobro došle.
+
+00:24:28.550 --> 00:24:32.470
+June · Čekaj. Nisam li već vidjela ovu pozivnicu?
+
+00:24:32.470 --> 00:24:37.340
+Mina · Okreni razglednicu. Jesi, prošle godine.
+
+00:24:37.340 --> 00:24:41.180
+Mina · Sad zajedno na tri. Spremna?
+
+00:24:41.180 --> 00:24:43.030
+Mina · I jedan…
+
+00:24:43.030 --> 00:24:44.770
+[Sjenica zacvrkuće prije „dva”.]
+
+00:24:44.770 --> 00:24:46.630
+June · Prestigao me!
+
+00:24:46.630 --> 00:24:49.440
+Mina · Skoro do dva.
+
+00:24:54.000 --> 00:25:00.000
+[Willowbank Park]
+

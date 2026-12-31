@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Gabay · Nasaan ang programa ng konsiyerto sa Linggo? May nag-email, pero saang address?
+
+00:00:06.600 --> 00:00:13.900
+Gabay · May Gmail, Yahoo, Hotmail at address mula sa internet provider ang pamilya ninyo.
+
+00:00:13.900 --> 00:00:19.700
+Gabay · Sa ibaba ng home page ng Aether Current, i-click ang asul na sobre kasunod ng paru-paro.
+
+00:00:19.700 --> 00:00:25.400
+Gabay · Ito ang mail dashboard. Sa unang bukas, parang malaking silid na walang laman.
+
+00:00:25.400 --> 00:00:31.100
+Gabay · Gamitin pa rin ang mga address mo. Isa-isang ikonekta ang mga account na may pahintulot kang gamitin.
+
+00:00:31.100 --> 00:00:36.900
+Gabay · Pagkatapos, puwedeng hanapin ang programa sa maraming inbox nang sabay. Ipapakita ko.
+
+00:00:36.900 --> 00:00:42.800
+Gabay · Mga website ang binubuksan ng makukulay na shortcut. Hanapin ang kahon sa ilalim ng Compose.
+
+00:00:42.800 --> 00:00:48.600
+Gabay · I-click ang maliit na pana sa kanan. Piliin ang Add or reconnect email.
+
+00:00:48.600 --> 00:00:54.300
+Gabay · Sa bagong window, i-click ang Choose provider. Hanapin ang serbisyo mo sa email.
+
+00:00:54.300 --> 00:01:01.100
+Gabay · Kung wala, piliin ang Other provider / ISP. Susubukan natin iyan kasama ni Mina.
+
+00:01:01.100 --> 00:01:08.000
+Gabay · Ang halimbawang angkop lang sa account mo ang sundan. Unahin si Tom.
+
+00:01:08.000 --> 00:01:15.000
+Gabay · Yahoo ang gamit ni Tom kaya Yahoo Mail ang pinili niya. Susunod ang mga wala sa listahan.
+
+00:01:15.000 --> 00:01:21.000
+Gabay · Dalawa ang kailangan ni Tom. Sa buong address malalaman ng Yahoo kung aling mailbox.
+
+00:01:21.000 --> 00:01:28.000
+Gabay · Ang app password ang pahintulot ng Aether. Gaya pa rin ng dati ang pagpasok ni Tom sa website ng Yahoo.
+
+00:01:28.000 --> 00:01:35.000
+Gabay · Sa Email address, ilagay ang buong address kasama ang kasunod ng @.
+
+00:01:35.000 --> 00:01:42.000
+Gabay · Reply name ang makikita ng sinusulatan mo. Tom Mercer ang gamit ni Tom.
+
+00:01:42.000 --> 00:01:49.000
+Gabay · Pangalan lang iyon. Hindi magbabago ang mailbox kapag pinalitan mo.
+
+00:01:49.000 --> 00:01:57.000
+Gabay · Para magamit ng Aether ang mailbox, piliin ang Create app password.
+
+00:01:57.000 --> 00:02:05.000
+Gabay · Pumasok sa sariling account sa Yahoo gaya ng dati. Gawin nang pribado ang pagkilala sa iyo.
+
+00:02:05.000 --> 00:02:12.000
+Gabay · Kung lumipat ang menu, hanapin ang “app passwords” sa Yahoo Help. Tiyaking tama ang account.
+
+00:02:12.000 --> 00:02:20.000
+Gabay · Sa Account Security, hanapin ang External connections. Piliin ang Create app password.
+
+00:02:20.000 --> 00:02:27.000
+Gabay · Pangalanang Aether para makilala. Piliin ang Generate password. Isekreto ang ibibigay nito.
+
+00:02:27.000 --> 00:02:35.000
+Gabay · Bumalik dito at idikit ang password mula sa Yahoo sa App password for Aether Current.
+
+00:02:35.000 --> 00:02:42.000
+Gabay · Sa sarili mong PC, piliin kung tatandaan ito ng Windows. Pagkatapos, Connect.
+
+00:02:42.000 --> 00:02:49.000
+Gabay · Kulay abo ang Connect dahil walang laman ang mga pribadong kahon. Hindi namin ikinonekta rito ang account ni Tom.
+
+00:02:49.000 --> 00:02:54.000
+Mina · Kailangan ko ba ng ibang address sa Mailo?
+
+00:02:54.000 --> 00:02:59.000
+Gabay · Puwede ang dati, Mina. Balik tayo sa listahan.
+
+00:02:59.000 --> 00:03:05.000
+Gabay · Kung wala sa listahan, piliin ang Other provider / ISP.
+
+00:03:05.000 --> 00:03:13.000
+Gabay · Ito ang buong form ni Mina. Kailangan din ang mga setting sa pagtanggap at pagpapadala.
+
+00:03:13.000 --> 00:03:20.000
+Gabay · Ilagay ang buong address at pangalang gusto mong makita ng babasa ng sagot mo.
+
+00:03:20.000 --> 00:03:28.000
+Gabay · Ang provider ang nagpapasiya kung password ng email o app ang kailangan.
+
+00:03:28.000 --> 00:03:35.000
+Gabay · Sa Mailo, nasa Options, saka Security ang app passwords. Kailangan ang dalawang hakbang na pagpapatunay.
+
+00:03:35.000 --> 00:03:42.000
+Gabay · Para sa kasalukuyang server ng Mailo, buksan ang Options sa webmail at hanapin ang Synchronization.
+
+00:03:42.000 --> 00:03:49.000
+Gabay · Ihambing ang bawat server, port at seguridad sa pinakabagong tagubilin ng provider.
+
+00:03:49.000 --> 00:03:57.000
+Gabay · IMAP ang tumatanggap. Gamit ni Mina ang mail.mailo.com, port 993, SSL/TLS.
+
+00:03:57.000 --> 00:04:05.000
+Gabay · SMTP ang nagpapadala. Mail server pa rin ang mail.mailo.com, port 465, SSL/TLS.
+
+00:04:05.000 --> 00:04:12.000
+Mina · Ah, pareho ang pangalan. Iyong dalawang maliit na numero ang dapat bantayan.
+
+00:04:12.000 --> 00:04:20.000
+Gabay · Suriin ang dalawang hanay at piliin ang Connect. Susubukan ng Aether ang dalawa bago i-save ang account.
+
+00:04:20.000 --> 00:04:28.000
+Gabay · Kung nagkaproblema, aling pindutan ang kulay abo? Kaninong pahina ito?
+
+00:04:28.000 --> 00:04:36.000
+Gabay · Tingnan ang form ni Tom. May pangalan na. Ano ang kulang?
+
+00:04:36.000 --> 00:04:44.000
+Gabay · Wala pang email address at app password.
+
+00:04:44.000 --> 00:04:52.000
+Gabay · Paano kung sa website ng provider ka hindi makagawa ng app password?
+
+00:04:52.000 --> 00:05:00.000
+Gabay · Nababasa mo ba roon ang email? Kung hindi, ipalutas muna sa kanila.
+
+00:05:00.000 --> 00:05:08.000
+Gabay · Kung oo, hanapin sa Help Centre ang “third-party mail apps”. Mga programang gaya nito iyon.
+
+00:05:08.000 --> 00:05:16.000
+Gabay · May provider na humihingi ng pagpayag sa website. Ang iba ay nagbibigay ng hiwalay na password.
+
+00:05:16.000 --> 00:05:24.000
+Gabay · Kung wala ang opsiyon, tingnan kung kailangan ng ikalawang pagpapatunay na ikaw nga iyan.
+
+00:05:24.000 --> 00:05:32.000
+Gabay · Bago ang account? Itanong kung kailangan munang maghintay. Iba-iba ang patakaran.
+
+00:05:32.000 --> 00:05:40.000
+Gabay · Payo ng Yahoo na gumamit ng browser na ilang araw mo nang ginagamit sa pagpasok.
+
+00:05:40.000 --> 00:05:48.000
+Gabay · Sa opisina o paaralan, baka kailangang payagan ng tagapangasiwa ang mga mail app.
+
+00:05:48.000 --> 00:05:56.000
+Gabay · Ganito ang tanong ko. Magagamit ba ang address ko sa ibang app? Anong paraan ng pagpasok ang puwede?
+
+00:05:56.000 --> 00:06:04.000
+Gabay · Sabihin kung anong opsiyon ang wala. Huwag ibigay ang password o verification code.
+
+00:06:04.000 --> 00:06:12.000
+Gabay · Pagkakonekta, magpasulat sa kaibigan. Sumagot at alamin kung natanggap niya.
+
+00:06:12.000 --> 00:06:20.000
+Gabay · Kung dumating ang sulat pero hindi ang sagot, suriin ang pagpapadala lang. Huwag galawin ang pagtanggap.
+
+00:06:20.000 --> 00:06:28.000
+Gabay · Kung nakapagpapadala pero walang dumarating, ihambing ang setting sa pagtanggap sa tagubilin ng provider.
+
+00:06:28.000 --> 00:06:35.600
+Gabay · Sa menu rin sa ilalim ng Compose magdagdag ng account. Pumili ng address para lumipat ng inbox.
+
+00:06:35.600 --> 00:06:42.000
+Gabay · Ito ang inbox ni Mina. Hanapin ang sulat ni Tom na The Bandstand ang paksa.
+
+00:06:42.000 --> 00:06:47.120
+Gabay · Galing New York si Mina para dalawin ang kaibigang si Tom sa Vancouver Island.
+
+00:06:47.120 --> 00:06:52.360
+Gabay · Ito si June, siyam na taong gulang na apo ni Tom. Inihatid siya ng nanay niya sa bulwagan.
+
+00:06:52.360 --> 00:06:56.680
+Gabay · Nag-eensayo sila ni Mina para sa konsiyerto sa Linggo. Si June ang pipiyano.
+
+00:06:56.680 --> 00:07:02.600
+Gabay · Nasa bahay si Tom. May nakita siyang postcard sa upuan ng piyano at nag-email kay Mina.
+
+00:07:02.600 --> 00:07:06.380
+June · Makinig ka. Nag-email sa iyo si Lolo.
+
+00:07:06.380 --> 00:07:10.720
+June · “I-scan ko ba para sa album mo?” Naku, Lolo.
+
+00:07:10.720 --> 00:07:14.730
+June · Ang postcard na iyan ang pananda ko sa una kong aklat ng piyano.
+
+00:07:14.730 --> 00:07:17.330
+Mina · Kailan mo huling binuksan iyon?
+
+00:07:17.330 --> 00:07:20.620
+June · Hindi ko pa abot ang mga pedal noon.
+
+00:07:20.620 --> 00:07:25.000
+Mina · Hayan ang munting pulang bandila! Puwede bang ipadala ang larawan?
+
+00:07:25.000 --> 00:07:31.000
+Gabay · Buksan ang sulat para basahin. Ito pa ang isa kay Tom, tungkol sa ensayo.
+
+00:07:31.000 --> 00:07:38.000
+Gabay · Ang unang asul na pana sa kanang itaas ang pansagot sa nagpadala.
+
+00:07:38.000 --> 00:07:45.000
+Gabay · Bago ipadala, suriin ang address sa To. Dito iyon sa bagong sulat.
+
+00:07:45.000 --> 00:07:51.000
+Gabay · Makikita sa Yahoo ni Tom ang sagot ni Mina. Oo raw, iyong panig lang na may larawan.
+
+00:07:51.000 --> 00:07:57.000
+Mina · Huwag gupitin ang gilid, ha? Gusto ko ang mga sulok na lumambot sa kalumaan.
+
+00:07:57.000 --> 00:08:01.160
+June · Ako ang pipiyano sa Linggo. Ensayuhin ulit natin ang bilang?
+
+00:08:01.160 --> 00:08:03.520
+Mina · Hanggang saan ako nakabilang noong huli?
+
+00:08:03.520 --> 00:08:07.640
+June · Tumugtog na ako paghinga mo pa lang bago magbilang.
+
+00:08:13.000 --> 00:08:19.000
+Gabay · Balik sa Mail, piliin ang Compose sa kaliwang itaas.
+
+00:08:19.000 --> 00:08:26.000
+Gabay · Magkakasama sa New message ang address, paksa at pagsusulatan.
+
+00:08:26.000 --> 00:08:33.000
+Gabay · Suriin muna ang From. Bandstand rehearsal ang inilagay ni Mina sa paksa.
+
+00:08:33.000 --> 00:08:40.000
+Gabay · Sumulat nang kaunti. Puwedeng mag-draft kahit wala pang tatanggap.
+
+00:08:40.000 --> 00:08:46.000
+Gabay · Isara ang di tapos na sulat gamit ang ekis sa kanang itaas.
+
+00:08:46.000 --> 00:08:52.000
+Gabay · Buksan ang Drafts. May isang naghihintay.
+
+00:08:52.000 --> 00:08:59.000
+Gabay · Piliin ayon sa paksa ang bilang sa pagtugtog. Hanapin ang unang linyang isinulat mo.
+
+00:08:59.000 --> 00:09:06.000
+Gabay · Nasa Compose na muli ang sulat. Kailangan pa ang address ni Tom para maipadala.
+
+00:09:06.000 --> 00:09:13.000
+Gabay · Ang mikropono sa dulo ng To ang nagbubukas ng Audio email.
+
+00:09:13.000 --> 00:09:20.000
+Gabay · May live na kuha ng kamera. Tinakpan namin para sa pagkapribado.
+
+00:09:20.000 --> 00:09:27.000
+Gabay · Sampung segundo sa Attach. Stream audio ang napili rito, hanggang isang minuto.
+
+00:09:27.000 --> 00:09:34.000
+Gabay · Kapag streaming, dapat online ang BBS mo pagdating ng sulat. Para sa maikling bilang, Attach.
+
+00:09:34.000 --> 00:09:42.000
+Gabay · Pindutin ang Record kapag handa na. Palipasin ang isang kumpas bago magbilang.
+
+00:09:42.000 --> 00:09:49.000
+Mina · Isa… dalawa… tatlo. Ang galing, nakaabot ako sa tatlo.
+
+00:09:49.000 --> 00:09:57.000
+Gabay · Pakinggan muna at suriin ang To bago ipadala. Kulang pa ang draft ni Mina ng address ni Tom.
+
+00:09:57.000 --> 00:10:05.000
+Gabay · Draft pa lang ito. Wala pang kalakip na tunog na mapapatugtog sa Aether o Yahoo.
+
+00:10:05.000 --> 00:10:11.000
+Mina · Sandali. May manonood sa pasimano.
+
+00:10:11.000 --> 00:10:18.000
+Gabay · Katabi ng mikropono ang kamera. I-click para buksan ang Video email.
+
+00:10:18.000 --> 00:10:24.000
+Gabay · Nasa itaas ng Record ang larawan. Nasa ibaba ang dalawang paraan ng pagpapadala.
+
+00:10:24.000 --> 00:10:31.000
+Gabay · Hanggang sampung segundo ang Attach. Para ito sa maikling video na kasama sa sulat.
+
+00:10:31.000 --> 00:10:38.000
+Gabay · Stream video ang napili. May hanggang animnapung segundo si Mina.
+
+00:10:38.000 --> 00:10:46.000
+Gabay · Basahin ang paalala sa ibaba. Dapat online ang BBS mo kapag natanggap ang sulat.
+
+00:10:46.000 --> 00:10:52.000
+Gabay · Isinadula ang kuha ng kamera. Tingnan ang sanga sa labas ng bintana ni Mina.
+
+00:10:52.000 --> 00:10:58.010
+[Huni ng chickadee bago lumipad.]
+
+00:10:58.010 --> 00:11:00.080
+June · Yumukod ba siya para magpasalamat?
+
+00:11:00.080 --> 00:11:04.000
+Mina · Oo. Umuulit pa siya sa may mga palumpong.
+
+00:11:07.000 --> 00:11:14.000
+Gabay · Sa sarili mong video, ihinto at panoorin muli. Piliin ang larawan sa card bago tanggapin.
+
+00:11:14.000 --> 00:11:21.000
+Gabay · Ito ang ibang halimbawa na masusundan hanggang inbox ni Mina.
+
+00:11:21.000 --> 00:11:28.000
+Gabay · Karaniwang kalakip na MP4 ito. Tingnan ang kahon ng video sa ibaba ng sulat.
+
+00:11:28.000 --> 00:11:35.000
+Gabay · Nasa To si Tom. Nilagay ni Mina ang sarili sa Bcc para may kopya rin siya.
+
+00:11:35.000 --> 00:11:41.000
+Gabay · Ang berdeng eroplanong papel ang nagpapadala. Suriin ngayon ang mailbox ng tatanggap.
+
+00:11:41.000 --> 00:11:48.000
+Gabay · Ito ang kopya ni Mina. Tingnan ang maliit na larawan ng video sa ibaba.
+
+00:11:48.000 --> 00:11:55.000
+Gabay · I-click iyon. Bubuksan ng Aether ang MP4 at ipapakita ang paglipad ng ibon.
+
+00:11:55.000 --> 00:12:03.000
+Gabay · File ang natanggap ni Mina. Sa webmail, tingnan sa parehong paksa kung may player, download o link.
+
+00:12:03.000 --> 00:12:10.000
+Gabay · Napanood na ang kalakip sa Aether. Hiwalay pang susubukan ang Yahoo at ang streaming.
+
+00:12:10.000 --> 00:12:17.000
+Gabay · Ngayon ang panig na may larawan. Ipapadala ni Mina ang scan kay Tom at magtatago ng kopya.
+
+00:12:17.000 --> 00:12:23.000
+Gabay · Gamitin ang paper clip katabi ng To para magkabit ng karaniwang file.
+
+00:12:23.000 --> 00:12:30.000
+Gabay · Suriin ang larawan at pangalan ng file sa ilalim ng sulat bago i-click ang Send.
+
+00:12:30.000 --> 00:12:37.000
+Gabay · Nasa Outbox ang postcard habang naghihintay.
+
+00:12:37.000 --> 00:12:44.000
+Gabay · Pagkaalis, tingnan sa Sent. Suriin ang paksa at folder.
+
+00:12:44.000 --> 00:12:50.000
+Gabay · Ngayon sa tumanggap. Binuksan ni Mina ang kopya niya sa Aether.
+
+00:12:50.000 --> 00:12:57.000
+Gabay · Nasa sulat ang litrato at nasa hanay ng kalakip ang maliit na larawan.
+
+00:12:57.000 --> 00:13:01.440
+Gabay · I-right click iyon para sa Preview, Save attachment o Print.
+
+00:13:01.440 --> 00:13:03.160
+[Puno ng postcard ang screen.]
+
+00:13:03.160 --> 00:13:04.000
+[Kwak ng pato.]
+
+00:13:04.000 --> 00:13:10.000
+Mina · Ilalagay ko iyan sa album, katabi ng mga programa tuwing Linggo.
+
+00:13:10.000 --> 00:13:17.000
+Gabay · Ang mga aklat sa ibaba ang bukasan ng Library. Puwede ring magpadala ng larawan sa naka-save na Echo.
+
+00:13:17.000 --> 00:13:24.000
+Gabay · Simulan sa larawan at pamagat. Tawagin nating Willowbank Park ang card.
+
+00:13:24.000 --> 00:13:26.000
+Gabay · Nakalista rito ang mga kategorya.
+
+00:13:26.000 --> 00:13:28.000
+[Buksan ang Print, saka Documents.]
+
+00:13:28.000 --> 00:13:31.000
+[Pumunta sa itaas. Ang paikot ay Create Echo.]
+
+00:13:31.000 --> 00:13:38.000
+Gabay · Sa draft, i-click ang paikot katabi ng paper clip para humanap ng naka-save na card.
+
+00:13:38.000 --> 00:13:45.000
+Gabay · Sa Attach Echo from Library, piliin ang folder sa kaliwa at card sa kanan.
+
+00:13:45.000 --> 00:13:52.000
+Gabay · Kulay abo ang Attach dahil wala pang napiling card. Suriin ang folder at card bago ipadala.
+
+00:13:52.000 --> 00:13:59.000
+Gabay · Para makita ang natanggap sa Library, pumunta sa Incoming Feeds at piliin ang Email.
+
+00:13:59.000 --> 00:14:06.000
+Gabay · Gamitin ang account na tumanggap. Hanapin ang petsa ng pagdating.
+
+00:14:06.000 --> 00:14:13.000
+Gabay · Pansinin ang sero katabi ng address ni Mina. Nasa Mail ang JPEG pero walang card dito na maitatabi ayon sa petsa.
+
+00:14:13.000 --> 00:14:20.000
+Gabay · May dalawang paglalagyan. Para itago ang natanggap na card, hanapin ang Move to permanent Library.
+
+00:14:20.000 --> 00:14:27.000
+Gabay · Sa Private Library itatago ni Mina ang kopya niya. Para sa pagbabahagi ang Public Library.
+
+00:14:27.000 --> 00:14:34.000
+Gabay · Pagkalipat, buksan muli ang folder at tingnan ang larawan. Nasa Mail pa rin ang orihinal.
+
+00:14:34.000 --> 00:14:38.680
+Mina · Tungkol sa programa… nasaan ang para sa Linggong ito?
+
+00:14:38.680 --> 00:14:42.020
+June · “Heto ang programa sa Linggo.” Saan, Lolo?
+
+00:14:42.020 --> 00:14:43.330
+Mina · Ganito na lang.
+
+00:14:43.330 --> 00:14:46.120
+Mina · Padalhan mo ako ng mapa para mahanap ang nauna.
+
+00:14:54.000 --> 00:14:59.000
+[Kabanata 2 · Gawing kapaki-pakinabang ang inbox]
+
+00:14:59.000 --> 00:15:05.000
+Gabay · Balik tayo sa sobre. Alam na nating nasa loob ang sulat.
+
+00:15:05.000 --> 00:15:12.000
+Gabay · Ito rin ang mga sulat. Magkahiwalay ang piknik, ensayo at postcard.
+
+00:15:12.000 --> 00:15:18.000
+Mina · Alamin natin kung anong oras ang unang balse.
+
+00:15:18.000 --> 00:15:25.000
+Gabay · Gawan ng sariling lugar ang mga newsletter. Ito ang suskrisyon sa kompanya ng binhi.
+
+00:15:25.000 --> 00:15:31.000
+Gabay · Hanapin ang asul na hashtag sa dulong kanan ng hanay ng nagpadala.
+
+00:15:31.000 --> 00:15:38.000
+Gabay · Bubukas ang Edit hashtags. Pinagsasama ng tag ang mga sulat na iisa ang pinagmulan.
+
+00:15:38.000 --> 00:15:45.000
+Gabay · I-type ang Newsletters sa kaliwang itaas. I-click ang Add sa tabi ng pangalan.
+
+00:15:45.000 --> 00:15:52.000
+Gabay · Nasa kanan ang bagong tag. Filed ang pana pababa.
+
+00:15:52.000 --> 00:15:59.000
+Gabay · Inbox ang sobre, Filed ang pana. Suriin ang mga nagpadala na may iisang tag bago baguhin.
+
+00:15:59.000 --> 00:16:06.000
+Gabay · Mag-ingat sa pulang basurahan. Maaari nitong maapektuhan ang lahat ng may tag na iyon.
+
+00:16:06.000 --> 00:16:12.000
+Gabay · Buksan ang menu ng pag-uuri sa itaas. Isa-isahin ang limang tanawin.
+
+00:16:12.000 --> 00:16:19.000
+Gabay · All Excluding Filed ang pang-araw-araw. Hindi kasama ang naitabi.
+
+00:16:19.000 --> 00:16:25.000
+Gabay · Sa Filed mahahanap ang mga itinabi mong sulat.
+
+00:16:25.000 --> 00:16:32.000
+Gabay · Hayan. Napili ang Filed at lumitaw ang newsletter sa ibaba.
+
+00:16:32.000 --> 00:16:38.000
+Gabay · Walang laman ang Priority Filed. Sa Filed lang makikita ang newsletter.
+
+00:16:38.000 --> 00:16:45.000
+Gabay · Sa All Including Filed, magkasama ang inbox at ang mga naitabi.
+
+00:16:45.000 --> 00:16:53.000
+Gabay · Idinadagdag ng All Including Priority Filed ang prayoridad sa inbox. Walang halimbawa rito.
+
+00:16:53.000 --> 00:16:59.000
+Gabay · Para sa isang tag lang, bumaba pa nang kaunti. Hayan ang Newsletters.
+
+00:16:59.000 --> 00:17:05.000
+Mina · Puwede ko bang sulatan ang buong banda nang sabay?
+
+00:17:05.000 --> 00:17:12.000
+Gabay · Ang mga taong kulay lila katabi ng hashtag ang bukasan ng Mailing lists.
+
+00:17:12.000 --> 00:17:19.000
+Gabay · Pumili ng pangalang makikilala mo kapag susulat ka.
+
+00:17:19.000 --> 00:17:25.000
+Gabay · Dito ay Bandstand rehearsal. I-click ang Add sa tabi ng pangalan.
+
+00:17:25.000 --> 00:17:32.000
+Gabay · Pumili sa Suggestions. Isama siya sa listahan gamit ang pana pakanan.
+
+00:17:32.000 --> 00:17:39.000
+Gabay · Dalawa na sa kanan. Pana pakaliwa para alisin ang napiling miyembro.
+
+00:17:39.000 --> 00:17:46.000
+Gabay · I-click ang OK. Kapag ginamit sa Compose, suriin ang mga address bago ipadala.
+
+00:17:46.000 --> 00:17:49.320
+June · Sandali. Sino ang tutugtog ng piccolo?
+
+00:17:49.320 --> 00:17:50.780
+Mina · Sino ang nakalimutan ko?
+
+00:17:50.780 --> 00:17:54.540
+June · Ang kaibigan ko sa bintana? Nag-audition siya.
+
+00:17:54.540 --> 00:18:00.160
+Mina · Ah, nasa ibang listahan siya. Karamihan, buto ng mirasol na binalatan.
+
+00:18:06.000 --> 00:18:13.000
+Gabay · Para sa pagpapadala ang mailing list. Para sa mga sagot, gamitin ang hashtag ng nagpadala.
+
+00:18:13.000 --> 00:18:20.000
+Gabay · Bigyan ang grupo ng ensayo ng sariling tag at itakda sa Filed. Huwag galawin ang Newsletters.
+
+00:18:20.000 --> 00:18:27.000
+Gabay · Sa nagpadalang ito ang sobre. Suriin ang tag at dami ng nagpadala bago baguhin ang prayoridad.
+
+00:18:27.000 --> 00:18:34.000
+Gabay · Sa Priority Filed tingnan ang resulta. Hindi natin binago ang prayoridad ng grupo.
+
+00:18:34.000 --> 00:18:41.000
+Gabay · Para magtapon ng isang sulat, gamitin ang pulang basurahan sa hanay nito.
+
+00:18:41.000 --> 00:18:48.000
+Gabay · Suriin ang Trash sa kaliwa. Ititira ang sulat ni Tom para sa susunod.
+
+00:18:48.000 --> 00:18:54.000
+Gabay · Sa itaas ng inbox, may dalawang From.
+
+00:18:54.000 --> 00:19:01.000
+Gabay · Petsa ang una. Itakda ang simula at dulo ng panahong gusto mong makita.
+
+00:19:01.000 --> 00:19:08.000
+Gabay · Pinalalawak ng All time ang saklaw. Pansinin ang mga petsa kapag pumili ng nagpadala.
+
+00:19:08.000 --> 00:19:15.000
+Gabay · Nagpadala ang pangalawang From. Buksan ang Anyone at piliin ang address ni Tom.
+
+00:19:15.000 --> 00:19:22.000
+Gabay · Tatlong sulat ni Tom. May salungguhit ang Search Results sa kaliwa at tsek ang All time.
+
+00:19:22.000 --> 00:19:29.000
+Gabay · Tsekan ang Attachment. Bandstand rehearsal lang ang natira. Ito ang may programa.
+
+00:19:29.000 --> 00:19:36.000
+Gabay · Alisin ang tsek. Bumalik ang tatlo. I-type ang rehearsal sa tabi ng Search.
+
+00:19:36.000 --> 00:19:43.000
+Gabay · I-click ang Search. Isang sulat ang lumitaw sa resulta. I-click ang Inbox para makita ang orihinal.
+
+00:19:43.000 --> 00:19:49.000
+Gabay · Ito ang Bandstand rehearsal sa unang listahan. Tandaan ang paksang iyan.
+
+00:19:49.000 --> 00:19:55.100
+Gabay · Naaalala ang nawawalang programa? I-click ang gintong susi sa ilalim ng mga shortcut.
+
+00:19:55.100 --> 00:20:02.000
+Gabay · Tsekan ang Received sa bawat posibleng address. Sabay-sabay na hahanapin sa mga inbox na iyon.
+
+00:20:02.000 --> 00:20:09.000
+Gabay · Sa ngayon, Received lang ni Mina ang tsekan. I-type ang bandstand sa Must have.
+
+00:20:09.000 --> 00:20:15.000
+Gabay · I-click ang Search sa ibaba. Tingnan ang bilang bago baguhin ang tuntunin.
+
+00:20:15.000 --> 00:20:22.000
+Gabay · Tatlong resulta. Iyan ang unang bilang sa mailbox na ito.
+
+00:20:22.000 --> 00:20:29.000
+Gabay · Ang tatlo ay bandstand, Bandstand postcard at Bandstand rehearsal.
+
+00:20:29.000 --> 00:20:36.000
+Gabay · Iwan ang bandstand. Sa gitna, sa May have, i-type ang picnic.
+
+00:20:36.000 --> 00:20:43.000
+Gabay · Prayoridad ang May have. Mauuna ang picnic pero mananatili ang tatlong sulat na may bandstand.
+
+00:20:43.000 --> 00:20:50.000
+Gabay · Para kita ang pagbabago, palitan ang picnic ng waltz at i-click ang Search.
+
+00:20:50.000 --> 00:20:56.000
+Gabay · Una na ang ensayo. Burahin ang laman ng gitnang kahon.
+
+00:20:56.000 --> 00:21:03.000
+Gabay · Ilagay ang waltz sa Must not have. Mawawala ang ensayo at dalawa ang matitira.
+
+00:21:03.000 --> 00:21:09.000
+Gabay · Para umulit, piliin ang Reset Filter. Tiyaking walang laman ang tatlong kahon.
+
+00:21:09.000 --> 00:21:15.000
+Mina · Puwede sa banda ang programa. Akin lang ang mga sulat-lapis ko.
+
+00:21:15.000 --> 00:21:22.000
+Gabay · Piliin kung sino ang makakakita. Sa Private Library hahanapin ni Mina ang kopya niya.
+
+00:21:22.000 --> 00:21:30.000
+Gabay · Para sa malalaking file, tingnan kung sino ang makabubukas. Subukin nang hiwalay ang access ng tatanggap.
+
+00:21:30.000 --> 00:21:37.000
+Gabay · Bago alisin sa feed, buksan muli ang permanenteng kopya at tiyaking kumpleto.
+
+00:21:37.000 --> 00:21:44.000
+Gabay · Suriin din ang orihinal sa provider. Hindi malalaman sa lokal na kopya lang kung ano ang naroon pa.
+
+00:21:44.000 --> 00:21:51.000
+Gabay · Itinago ni Mina ang orihinal na postcard. Hindi tayo nagbahagi o nagbura.
+
+00:21:51.000 --> 00:21:58.000
+Gabay · Balik sa Bandstand rehearsal. Tanong ni Tom ang unang balse at pagsusuri ng tunog.
+
+00:21:58.000 --> 00:22:05.000
+Gabay · Hanapin ang dokumento sa ibaba ng sulat. Sa Search Results, buksan ang Attachments.
+
+00:22:05.000 --> 00:22:13.000
+Gabay · Ginagawang teksto ng optical character recognition o OCR ang mga salita sa na-scan na larawan.
+
+00:22:13.000 --> 00:22:21.000
+Gabay · Puwedeng hanapin ang “waltz”, idikit sa editor ang teksto, o isalin.
+
+00:22:21.000 --> 00:22:29.000
+Gabay · Kung teksto lang ang i-save, karaniwang mas maliit ang file kaysa scan.
+
+00:22:29.000 --> 00:22:36.000
+Gabay · Piliin ang PDF. Bandstand rehearsal ang paksa. “(no file name)” ang nasa File name.
+
+00:22:36.000 --> 00:22:43.000
+Gabay · I-click ang View. Di mabuksan ng Aether ang lokal na PDF. Suriin daw kung tapos nang i-download.
+
+00:22:43.000 --> 00:22:50.000
+Gabay · Sa Attachments, nakasulat sa ibaba ang “Attachment unavailable locally”.
+
+00:22:50.000 --> 00:22:57.000
+Gabay · Kulay abo ang Create OCR. Hangga't di mabuksan ang scan, misteryo pa ang oras ng unang balse.
+
+00:22:57.000 --> 00:22:59.320
+June · Isusuot ko ang masuwerteng bota ko.
+
+00:22:59.320 --> 00:23:02.330
+Mina · Alam ko kung kailan kita maririnig na paparating.
+
+00:23:02.330 --> 00:23:06.000
+Mina · Mga sampung minuto bago dumating ang bota.
+
+00:23:08.000 --> 00:23:15.000
+Gabay · Alisin ang mga tuntunin sa parirala. Gamitin natin ang dalawa sa walong sulat kanina.
+
+00:23:15.000 --> 00:23:21.000
+Gabay · Napili na ang unang sulat.
+
+00:23:21.000 --> 00:23:28.000
+Gabay · Suriin ang unang paksa. Tungkol sa termos at kumot ang Sunday picnic.
+
+00:23:28.000 --> 00:23:35.000
+Gabay · Isama ang Bandstand rehearsal. Panatilihing asul ang dalawang hanay.
+
+00:23:35.000 --> 00:23:42.000
+Gabay · Dalawa sa walo ang napili ayon sa ibaba. Suriin bago pagsamahin.
+
+00:23:42.000 --> 00:23:48.000
+Gabay · I-click ang Combine now at bantayan ang kalagayan sa ibaba.
+
+00:23:48.000 --> 00:23:54.000
+Gabay · Pagdating sa 100%, magiging PDF ready.
+
+00:23:54.000 --> 00:24:01.000
+Gabay · Piliin ang Save combined PDF, pumili ng folder at buksan ang na-save na dokumento.
+
+00:24:01.000 --> 00:24:09.000
+Gabay · Unang pahina ang Sunday picnic. Kay Tom ang termos. Si Mina ang magdadala ng kumot.
+
+00:24:09.000 --> 00:24:17.000
+Gabay · Ikalawang pahina ang Bandstand rehearsal. Tanong ang nasa sulat. Hiwalay ang programa.
+
+00:24:17.000 --> 00:24:22.140
+June · “Pangako, magtitira ako ng lugar sa basket para sa mga sandwich.”
+
+00:24:22.140 --> 00:24:26.020
+June · Naku, Lolo. Noong nakaraang taon sa takip tayo uminom ng tsaa.
+
+00:24:26.020 --> 00:24:28.550
+Mina · Sana may dalawang tasa.
+
+00:24:28.550 --> 00:24:32.470
+June · Sandali. Nakita ko na yata ang paanyayang ito?
+
+00:24:32.470 --> 00:24:37.340
+Mina · Baligtarin ang postcard. Oo, noong nakaraang taon.
+
+00:24:37.340 --> 00:24:41.180
+Mina · Sabay tayo sa tatlo. Handa na?
+
+00:24:41.180 --> 00:24:43.030
+Mina · At isa…
+
+00:24:43.030 --> 00:24:44.770
+[Huni ng chickadee bago ang “dalawa”.]
+
+00:24:44.770 --> 00:24:46.630
+June · Naunahan niya ako!
+
+00:24:46.630 --> 00:24:49.440
+Mina · Muntik nang umabot sa dalawa.
+
+00:24:54.000 --> 00:25:00.000
+[Willowbank Park]
+

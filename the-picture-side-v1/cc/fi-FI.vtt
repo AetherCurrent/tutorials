@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Opas · Missä sunnuntaikonsertin ohjelma on? Se tuli sähköpostilla, mutta mihin osoitteeseen?
+
+00:00:06.600 --> 00:00:13.900
+Opas · Perheessä on Gmail, Yahoo, Hotmail ja operaattorin osoite.
+
+00:00:13.900 --> 00:00:19.700
+Opas · Napsauta Aether Currentin etusivun alareunassa heti perhosen jälkeen sinistä kuorta.
+
+00:00:19.700 --> 00:00:25.400
+Opas · Tässä on postin ohjauspaneeli. Aluksi se on suuri tyhjä huone.
+
+00:00:25.400 --> 00:00:31.100
+Opas · Pidä omat osoitteesi. Yhdistä yksi kerrallaan tilit, joita saat käyttää.
+
+00:00:31.100 --> 00:00:36.900
+Opas · Voit etsiä ohjelmaa yhdellä haulla monesta postilaatikosta. Näytän miten.
+
+00:00:36.900 --> 00:00:42.800
+Opas · Värikkäät oikotiet avaavat sivustoja. Etsi tyhjä kenttä Compose-painikkeen alta.
+
+00:00:42.800 --> 00:00:48.600
+Opas · Napsauta oikean reunan nuolta. Valitse Add or reconnect email.
+
+00:00:48.600 --> 00:00:54.300
+Opas · Napsauta ikkunassa Choose provider. Etsi sähköpostipalvelusi.
+
+00:00:54.300 --> 00:01:01.100
+Opas · Jos se puuttuu, valitse Other provider / ISP. Näytämme tämän kohta Minan kanssa.
+
+00:01:01.100 --> 00:01:08.000
+Opas · Seuraa vain tilillesi sopivaa esimerkkiä. Aloitetaan ystävästämme Tomista.
+
+00:01:08.000 --> 00:01:15.000
+Opas · Tom valitsee oman palvelunsa Yahoo Mail. Puuttuvia palveluja käsitellään seuraavaksi.
+
+00:01:15.000 --> 00:01:21.000
+Opas · Tom tarvitsee kaksi asiaa. Koko osoite kertoo Yahoolle, mistä laatikosta on kyse.
+
+00:01:21.000 --> 00:01:28.000
+Opas · Sovellussalasana antaa Aetherille käyttöluvan. Sivustolle Tom kirjautuu kuten ennenkin.
+
+00:01:28.000 --> 00:01:35.000
+Opas · Kirjoita Email address -kenttään koko osoite, myös ät-merkin jälkeinen osa.
+
+00:01:35.000 --> 00:01:42.000
+Opas · Reply name näkyy lukijoille nimenä. Tom käyttää nimeä Tom Mercer.
+
+00:01:42.000 --> 00:01:49.000
+Opas · Nimi on vain tunniste. Sen muuttaminen ei vaihda postilaatikkoa.
+
+00:01:49.000 --> 00:01:57.000
+Opas · Sovellussalasana antaa pääsyn postiin. Valitse Create app password.
+
+00:01:57.000 --> 00:02:05.000
+Opas · Kirjaudu Yahoo-sivustolle tavalliseen tapaan. Vahvista henkilöllisyytesi suojassa.
+
+00:02:05.000 --> 00:02:12.000
+Opas · Jos valikot muuttuivat, etsi ohjeista sovellussalasanoja. Tarkista tili.
+
+00:02:12.000 --> 00:02:20.000
+Opas · Etsi kohdasta Account Security valinta External connections. Valitse Create app password.
+
+00:02:20.000 --> 00:02:27.000
+Opas · Nimeä sovellus Aetheriksi, jotta tunnistat sen. Valitse Generate password. Pidä salasana salassa.
+
+00:02:27.000 --> 00:02:35.000
+Opas · Liitä Yahoon luoma salasana kohtaan App password for Aether Current.
+
+00:02:35.000 --> 00:02:42.000
+Opas · Päätä omalla koneellasi, saako Windows muistaa sen. Valitse Connect.
+
+00:02:42.000 --> 00:02:49.000
+Opas · Connect on harmaa, koska yksityiset kentät ovat tyhjiä. Emme yhdistäneet Tomin tiliä ruudulla.
+
+00:02:49.000 --> 00:02:54.000
+Mina · Tarvitsenko Mailoon toisen osoitteen?
+
+00:02:54.000 --> 00:02:59.000
+Opas · Voit pitää omasi, Mina. Palataan luetteloon.
+
+00:02:59.000 --> 00:03:05.000
+Opas · Jos palvelu puuttuu, valitse Other provider / ISP.
+
+00:03:05.000 --> 00:03:13.000
+Opas · Tässä Minan lomake. Tarvitaan myös palvelun saapuvan ja lähtevän postin asetukset.
+
+00:03:13.000 --> 00:03:20.000
+Opas · Anna koko osoite ja nimi, jonka lukijat näkevät vastatessasi.
+
+00:03:20.000 --> 00:03:28.000
+Opas · Kohdassa Email or app password palveluntarjoaja määrää, kumpi salasana tarvitaan.
+
+00:03:28.000 --> 00:03:35.000
+Opas · Mailon sovellussalasanat ovat suojausasetuksissa. Luominen vaatii kaksivaiheisen vahvistuksen.
+
+00:03:35.000 --> 00:03:42.000
+Opas · Mailon ajantasaiset palvelimet löytyvät verkkopostin synkronointiasetuksista.
+
+00:03:42.000 --> 00:03:49.000
+Opas · Vertaa palvelimia, portteja ja suojausta palveluntarjoajan uusimpiin ohjeisiin.
+
+00:03:49.000 --> 00:03:57.000
+Opas · IMAP vastaanottaa postin. Minalla on mail.mailo.com, portti 993 ja SSL/TLS.
+
+00:03:57.000 --> 00:04:05.000
+Opas · SMTP lähettää postin. Minalla on taas mail.mailo.com, nyt portti 465 ja SSL/TLS.
+
+00:04:05.000 --> 00:04:12.000
+Mina · Ahaa, nimet ovat samat. Pitää tarkkailla noita kahta pientä lukua.
+
+00:04:12.000 --> 00:04:20.000
+Opas · Tarkista rivit ja valitse Connect. Aether testaa molemmat yhteydet ennen tilin tallennusta.
+
+00:04:20.000 --> 00:04:28.000
+Opas · Eikö onnistu? Mikä painike on harmaa ja kenen sivulla olet?
+
+00:04:28.000 --> 00:04:36.000
+Opas · Katso Tomin lomaketta. Nimi on täytetty. Mitä puuttuu?
+
+00:04:36.000 --> 00:04:44.000
+Opas · Osoite ja sovellussalasana ovat vielä tyhjiä.
+
+00:04:44.000 --> 00:04:52.000
+Opas · Entä jos palvelun sivusto ei anna luoda sovellussalasanaa?
+
+00:04:52.000 --> 00:05:00.000
+Opas · Voitko lukea siellä postia? Jos et, selvitä asia ensin palveluntarjoajan kanssa.
+
+00:05:00.000 --> 00:05:08.000
+Opas · Jos voit, etsi ohjeista kolmansien osapuolten postisovelluksia. Tämä on sellainen.
+
+00:05:08.000 --> 00:05:16.000
+Opas · Jotkut vaativat sovelluksen hyväksymistä verkossa. Toiset antavat erillisen salasanan.
+
+00:05:16.000 --> 00:05:24.000
+Opas · Jos valinta puuttuu, selvitä tarvitaanko kaksivaiheista vahvistusta eli lisätunnistusta.
+
+00:05:24.000 --> 00:05:32.000
+Opas · Uusi tili? Kysy odotusajasta. Palveluilla on eri säännöt.
+
+00:05:32.000 --> 00:05:40.000
+Opas · Yahoo suosittelee selainta, jolla olet kirjautunut jo useana päivänä.
+
+00:05:40.000 --> 00:05:48.000
+Opas · Työssä tai koulussa ylläpitäjän pitää ehkä sallia postisovellukset.
+
+00:05:48.000 --> 00:05:56.000
+Opas · Kysyisin, voinko käyttää osoitetta toisessa sovelluksessa ja miten kirjaudun.
+
+00:05:56.000 --> 00:06:04.000
+Opas · Kerro puuttuvasta valinnasta. Älä paljasta salasanoja tai vahvistuskoodeja.
+
+00:06:04.000 --> 00:06:12.000
+Opas · Kun yhteys toimii, pyydä ystävää lähettämään viesti. Vastaa ja varmista, että vastaus tuli perille.
+
+00:06:12.000 --> 00:06:20.000
+Opas · Jos vain hänen kirjeensä tulee perille, tarkista lähtevä posti. Älä muuta saapuvaa.
+
+00:06:20.000 --> 00:06:28.000
+Opas · Jos vain lähetys toimii, vertaa saapuvan postin asetuksia palvelun ohjeisiin.
+
+00:06:28.000 --> 00:06:35.600
+Opas · Lisää tilejä samasta valikosta Compose-kohdan alta. Vaihda laatikkoa valitsemalla osoite.
+
+00:06:35.600 --> 00:06:42.000
+Opas · Tässä Minan postilaatikko. Etsi Tomin viesti aiheella The Bandstand.
+
+00:06:42.000 --> 00:06:47.120
+Opas · Mina tuli New Yorkista tapaamaan ystäväänsä Tomia Vancouverinsaarelle.
+
+00:06:47.120 --> 00:06:52.360
+Opas · Tässä on June, Tomin yhdeksänvuotias lapsenlapsi. Äiti toi hänet salille.
+
+00:06:52.360 --> 00:06:56.680
+Opas · Hän harjoittelee Minan kanssa sunnuntaikonserttiin. June soittaa pianoa.
+
+00:06:56.680 --> 00:07:02.600
+Opas · Tom löysi kotona pianotuolista postikortin ja kirjoitti siitä Minalle.
+
+00:07:02.600 --> 00:07:06.380
+June · Kuulehan. Vaari lähetti sinulle viestin.
+
+00:07:06.380 --> 00:07:10.720
+June · ”Skannaisinko sen albumiisi?” Voi vaari.
+
+00:07:10.720 --> 00:07:14.730
+June · Kortti oli kirjanmerkkinä ensimmäisessä pianokirjassani.
+
+00:07:14.730 --> 00:07:17.330
+Mina · Milloin viimeksi avasit sen kirjan?
+
+00:07:17.330 --> 00:07:20.620
+June · Jalkani eivät yltäneet polkimille.
+
+00:07:20.620 --> 00:07:25.000
+Mina · Tuolla on punainen lippu! Lähettäisitkö kuvan?
+
+00:07:25.000 --> 00:07:31.000
+Opas · Avaa viesti lukeaksesi sen. Tässä toinen Tomin kirje harjoituksista.
+
+00:07:31.000 --> 00:07:38.000
+Opas · Oikean yläkulman ensimmäinen sininen nuoli vastaa lähettäjälle.
+
+00:07:38.000 --> 00:07:45.000
+Opas · Tarkista To-kentän osoite ennen lähetystä. Tähän se tulee uudessa viestissä.
+
+00:07:45.000 --> 00:07:51.000
+Opas · Tom näkee Minan vastauksen Yahoossa. Kyllä, vain kuvapuoli.
+
+00:07:51.000 --> 00:07:57.000
+Mina · Jätä reunat, jooko? Pidän kuluneista kulmista.
+
+00:07:57.000 --> 00:08:01.160
+June · Soitan sunnuntaina pianoa. Harjoitellaanko alkulaskua vielä?
+
+00:08:01.160 --> 00:08:03.520
+Mina · Mihin asti pääsin viimeksi?
+
+00:08:03.520 --> 00:08:07.640
+June · Aloitin jo kun vedit henkeä ennen laskemista.
+
+00:08:13.000 --> 00:08:19.000
+Opas · Valitse postissa vasemmasta yläkulmasta Compose.
+
+00:08:19.000 --> 00:08:26.000
+Opas · New message kokoaa osoitteet, aiheen ja kirjoituskentän.
+
+00:08:26.000 --> 00:08:33.000
+Opas · Tarkista ensin From. Mina aloittaa aiheen sanoilla Bandstand rehearsal.
+
+00:08:33.000 --> 00:08:40.000
+Opas · Kirjoita pari sanaa. Luonnoksesta on hyötyä jo ennen vastaanottajan valintaa.
+
+00:08:40.000 --> 00:08:46.000
+Opas · Sulje keskeneräinen viesti oikean yläkulman rististä.
+
+00:08:46.000 --> 00:08:52.000
+Opas · Avaa Drafts. Yksi viesti odottaa.
+
+00:08:52.000 --> 00:08:59.000
+Opas · Valitse alkulasku aiheen mukaan. Etsi ensimmäinen kirjoittamasi rivi.
+
+00:08:59.000 --> 00:09:06.000
+Opas · Teksti palasi Compose-ikkunaan. Lähetykseen tarvitaan vielä Tomin osoite.
+
+00:09:06.000 --> 00:09:13.000
+Opas · To-kentän lopun mikrofoni avaa Audio email -ikkunan.
+
+00:09:13.000 --> 00:09:20.000
+Opas · Näet kameran suoran kuvan. Peitimme sen yksityisyyden vuoksi.
+
+00:09:20.000 --> 00:09:27.000
+Opas · Attach sallii kymmenen sekuntia. Valittu Stream audio sallii minuutin.
+
+00:09:27.000 --> 00:09:34.000
+Opas · Suoratoistossa BBS:n tulee olla verkossa viestin saapuessa. Lyhyeen laskuun valitse Attach.
+
+00:09:34.000 --> 00:09:42.000
+Opas · Paina Record kun olet valmis. Odota yksi isku ennen laskemista.
+
+00:09:42.000 --> 00:09:49.000
+Mina · Yksi… kaksi… kolme. Ihanaa! Pääsin kolmeen asti.
+
+00:09:49.000 --> 00:09:57.000
+Opas · Kuuntele tallenne ja tarkista To ennen lähetystä. Minan luonnoksesta puuttuu yhä Tomin osoite.
+
+00:09:57.000 --> 00:10:05.000
+Opas · Tämä on vielä luonnos. Ei ääniliitettä toistettavaksi Aetherissa tai Yahoossa.
+
+00:10:05.000 --> 00:10:11.000
+Mina · Hetkinen. Meillä on yleisöä ikkunalaudalla.
+
+00:10:11.000 --> 00:10:18.000
+Opas · Avaa Video email napsauttamalla mikrofonin vieressä olevaa kameraa.
+
+00:10:18.000 --> 00:10:24.000
+Opas · Esikatselu on Record-painikkeen yläpuolella. Alla on kaksi lähetystapaa.
+
+00:10:24.000 --> 00:10:31.000
+Opas · Attach antaa liittää viestiin kymmenen sekunnin videon.
+
+00:10:31.000 --> 00:10:38.000
+Opas · Valittuna on Stream video. Minalla on enintään minuutti.
+
+00:10:38.000 --> 00:10:46.000
+Opas · Lue alla oleva ilmoitus. BBS:n on oltava verkossa vastaanottajan saadessa viestin.
+
+00:10:46.000 --> 00:10:52.000
+Opas · Tilanne on lavastettu. Katso oksaa Minan ikkunan takana.
+
+00:10:52.000 --> 00:10:58.010
+[Tiainen ääntelee ja lähtee lentoon.]
+
+00:10:58.010 --> 00:11:00.080
+June · Kumarsiko se juuri?
+
+00:11:00.080 --> 00:11:04.000
+Mina · Kyllä. Ylimääräinen numero tulee pensasaidasta.
+
+00:11:07.000 --> 00:11:14.000
+Opas · Pysäytä tallennus ja katso video. Valitse kortin kuva ennen hyväksymistä.
+
+00:11:14.000 --> 00:11:21.000
+Opas · Seurataan toista esimerkkiä Minan postilaatikkoon asti.
+
+00:11:21.000 --> 00:11:28.000
+Opas · Tavallinen MP4-liite. Etsi videoruutu viestin alta.
+
+00:11:28.000 --> 00:11:35.000
+Opas · Tom on To-kentässä. Mina lisäsi itsensä Bcc-kenttään saadakseen piilokopion.
+
+00:11:35.000 --> 00:11:41.000
+Opas · Vihreä paperilennokki lähettää viestin. Tarkista vastaanottajan laatikko.
+
+00:11:41.000 --> 00:11:48.000
+Opas · Tässä Minan kopio. Etsi videon pikkukuva viestin alta.
+
+00:11:48.000 --> 00:11:55.000
+Opas · Napsauta sitä. Aether avaa MP4-liitteen ja näyttää tiaisen lennon.
+
+00:11:55.000 --> 00:12:03.000
+Opas · Mina sai tiedoston. Etsi verkkopostista samasta aiheesta soitin, lataus tai linkki.
+
+00:12:03.000 --> 00:12:10.000
+Opas · Liite toistuu Aetherissa. Yahoo ja suoratoisto pitää vielä testata erikseen.
+
+00:12:10.000 --> 00:12:17.000
+Opas · Nyt kuvapuoli. Mina lähettää skannauksen Tomille ja säilyttää kopion.
+
+00:12:17.000 --> 00:12:23.000
+Opas · Liitä tavallinen tiedosto To-kentän vieressä olevalla paperiliittimellä.
+
+00:12:23.000 --> 00:12:30.000
+Opas · Tarkista pikkukuva ja tiedostonimi kirjeen alta ennen Send-painiketta.
+
+00:12:30.000 --> 00:12:37.000
+Opas · Kortti odottaa lähetystä Outbox-kansiossa.
+
+00:12:37.000 --> 00:12:44.000
+Opas · Katso sitten Sent-kansiosta. Tarkista kansio ja aihe.
+
+00:12:44.000 --> 00:12:50.000
+Opas · Vastaanottajana Mina avaa kopionsa Aetherissa.
+
+00:12:50.000 --> 00:12:57.000
+Opas · Kuva näkyy kirjeessä ja pikkukuvana liiterivillä.
+
+00:12:57.000 --> 00:13:01.440
+Opas · Napsauta pikkukuvaa oikealla esikatselua, tallennusta tai tulostusta varten.
+
+00:13:01.440 --> 00:13:03.160
+[Kortti täyttää ruudun.]
+
+00:13:03.160 --> 00:13:04.000
+[Ankka vaakkuu.]
+
+00:13:04.000 --> 00:13:10.000
+Mina · Se tulee albumiini sunnuntaiohjelmien viereen.
+
+00:13:10.000 --> 00:13:17.000
+Opas · Alareunan kirjat avaavat kirjaston. Kuvan voi lähettää myös tallennetun Echon avulla.
+
+00:13:17.000 --> 00:13:24.000
+Opas · Aloita kuvasta ja otsikosta. Annetaan kortille nimi Willowbank Park.
+
+00:13:24.000 --> 00:13:26.000
+Opas · Tässä ovat luokat.
+
+00:13:26.000 --> 00:13:28.000
+[Avaa Print, sitten Documents.]
+
+00:13:28.000 --> 00:13:31.000
+[Siirry ylös. Spiraali on ”Create Echo”.]
+
+00:13:31.000 --> 00:13:38.000
+Opas · Etsi tallennettu kortti napsauttamalla luonnoksessa paperiliittimen vieressä olevaa spiraalia.
+
+00:13:38.000 --> 00:13:45.000
+Opas · Valitse Attach Echo from Library -ikkunassa kansio vasemmalta ja kortti oikealta.
+
+00:13:45.000 --> 00:13:52.000
+Opas · Attach on harmaa ilman korttivalintaa. Tarkista kansio ja kortti ennen lähetystä.
+
+00:13:52.000 --> 00:13:59.000
+Opas · Kirjastossa saapuva aineisto löytyy kohdasta Incoming Feeds, Email.
+
+00:13:59.000 --> 00:14:06.000
+Opas · Valitse viestin saanut tili ja etsi saapumispäivä.
+
+00:14:06.000 --> 00:14:13.000
+Opas · Huomaa nolla Minan osoitteen vieressä. JPEG on postissa, mutta täällä ei ole korttia päivälle.
+
+00:14:13.000 --> 00:14:20.000
+Opas · Tässä ovat molemmat kohteet. Säilytä kortti valinnalla Move to permanent Library.
+
+00:14:20.000 --> 00:14:27.000
+Opas · Mina haluaa kopion Private Library -kirjastoon. Public Library on jakamiseen.
+
+00:14:27.000 --> 00:14:34.000
+Opas · Avaa siirron jälkeen kohdekansio ja tarkista kuva. Alkuperäinen on yhä postissa.
+
+00:14:34.000 --> 00:14:38.680
+Mina · Ohjelmista puheen ollen… missä sunnuntain ohjelma on?
+
+00:14:38.680 --> 00:14:42.020
+June · ”Tässä sunnuntain ohjelma.” Missä, vaari?
+
+00:14:42.020 --> 00:14:43.330
+Mina · Tiedätkö mitä?
+
+00:14:43.330 --> 00:14:46.120
+Mina · Lähetä kartta, jolla löydän edellisen.
+
+00:14:54.000 --> 00:14:59.000
+[Luku 2 · Postilaatikko järjestykseen]
+
+00:14:59.000 --> 00:15:05.000
+Opas · Palataan kuoren kautta. Nyt tiedämme, että kirje on siellä jossakin.
+
+00:15:05.000 --> 00:15:12.000
+Opas · Sama posti. Retki, harjoitukset ja kortti ovat kolme eri viestiä.
+
+00:15:12.000 --> 00:15:18.000
+Mina · Selvitetään milloin ensimmäinen valssi alkaa.
+
+00:15:18.000 --> 00:15:25.000
+Opas · Annetaan uutiskirjeille oma paikka. Tässä siemenliikkeen tilaus.
+
+00:15:25.000 --> 00:15:31.000
+Opas · Etsi lähettäjärivin oikeasta päästä sininen ristikkomerkki.
+
+00:15:31.000 --> 00:15:38.000
+Opas · Edit hashtags avautuu. Tunniste kokoaa saman lähettäjän kirjeet.
+
+00:15:38.000 --> 00:15:45.000
+Opas · Kirjoita vasempaan yläkulmaan Newsletters. Napsauta nimen vierestä Add.
+
+00:15:45.000 --> 00:15:52.000
+Opas · Uusi tunniste on oikealla. Alanuoli tarkoittaa Filed eli arkistoitu.
+
+00:15:52.000 --> 00:15:59.000
+Opas · Kuori valitsee Inbox ja nuoli Filed. Tarkista ennen muutosta, ketkä jakavat tunnisteen.
+
+00:15:59.000 --> 00:16:06.000
+Opas · Varo punaista roskakoria. Se voi vaikuttaa kaikkiin tunnisteen lähettäjiin.
+
+00:16:06.000 --> 00:16:12.000
+Opas · Avaa arkistovalikko viestien yläpuolelta. Käymme viisi näkymää läpi järjestyksessä.
+
+00:16:12.000 --> 00:16:19.000
+Opas · All Excluding Filed on perusnäkymä ilman arkistoitua postia.
+
+00:16:19.000 --> 00:16:25.000
+Opas · Filed näyttää sivuun laitetun postin.
+
+00:16:25.000 --> 00:16:32.000
+Opas · Siinä se on. Filed on valittu ja siemenliikkeen kirje näkyy alla.
+
+00:16:32.000 --> 00:16:38.000
+Opas · Priority Filed on tyhjä. Uutiskirje näkyy Filed-näkymässä, mutta ei täällä.
+
+00:16:38.000 --> 00:16:45.000
+Opas · All Including Filed yhdistää saapuneen ja arkistoidun postin.
+
+00:16:45.000 --> 00:16:53.000
+Opas · All Including Priority Filed lisää tärkeät viestit saapuneisiin. Täällä niitä ei ole.
+
+00:16:53.000 --> 00:16:59.000
+Opas · Yksittäinen tunniste löytyy alempaa. Tuossa on Newsletters.
+
+00:16:59.000 --> 00:17:05.000
+Mina · Voinko kirjoittaa koko orkesterille kerralla?
+
+00:17:05.000 --> 00:17:12.000
+Opas · Violetit hahmot ristikkomerkin vieressä avaavat Mailing lists -ikkunan.
+
+00:17:12.000 --> 00:17:19.000
+Opas · Anna listalle nimi, jonka tunnistat kirjoittaessasi.
+
+00:17:19.000 --> 00:17:25.000
+Opas · Tässä Bandstand rehearsal. Napsauta nimen vierestä Add.
+
+00:17:25.000 --> 00:17:32.000
+Opas · Valitse joku kohdasta Suggestions ja lisää oikealla nuolella.
+
+00:17:32.000 --> 00:17:39.000
+Opas · Oikealla on kaksi ihmistä. Vasen nuoli poistaa valitun jäsenen.
+
+00:17:39.000 --> 00:17:46.000
+Opas · Napsauta OK. Tarkista listan osoitteet Compose-ikkunassa ennen lähetystä.
+
+00:17:46.000 --> 00:17:49.320
+June · Hetkinen. Kuka soittaa pikkoloa?
+
+00:17:49.320 --> 00:17:50.780
+Mina · Kenet unohdin?
+
+00:17:50.780 --> 00:17:54.540
+June · Pikku ystäväni ikkunalaudalta? Hän oli koesoitossa.
+
+00:17:54.540 --> 00:18:00.160
+Mina · Hän on toisella listalla. Lähinnä kuorittuja auringonkukansiemeniä.
+
+00:18:06.000 --> 00:18:13.000
+Opas · Lista on lähettämiseen. Järjestä vastaukset lähettäjätunnisteella.
+
+00:18:13.000 --> 00:18:20.000
+Opas · Anna harjoitusryhmälle oma tunniste ja valitse Filed. Älä muuta Newsletters-tunnistetta.
+
+00:18:20.000 --> 00:18:27.000
+Opas · Kuori kuuluu tälle lähettäjälle. Tarkista tunniste ja lähettäjämäärä ennen tärkeyden muutosta.
+
+00:18:27.000 --> 00:18:34.000
+Opas · Katso tulos kohdasta Priority Filed. Ryhmän tärkeyttä ei muutettu.
+
+00:18:34.000 --> 00:18:41.000
+Opas · Poista yksi viesti rivin punaisella roskakorilla.
+
+00:18:41.000 --> 00:18:48.000
+Opas · Katso vasemmalta Trash. Tomin kirjeitä tarvitaan vielä.
+
+00:18:48.000 --> 00:18:54.000
+Opas · Saapuneiden yläreunassa on kaksi From-kenttää.
+
+00:18:54.000 --> 00:19:01.000
+Opas · Ensimmäinen on päiväys. Aseta jakson alku ja loppu.
+
+00:19:01.000 --> 00:19:08.000
+Opas · All time laajentaa jaksoa. Tarkkaile päivämääriä valitessamme lähettäjää.
+
+00:19:08.000 --> 00:19:15.000
+Opas · Toinen From on lähettäjä. Avaa Anyone ja valitse Tomin osoite.
+
+00:19:15.000 --> 00:19:22.000
+Opas · Kolme kirjettä Tomilta. Vasemmalla Search Results on alleviivattu ja All time valittu.
+
+00:19:22.000 --> 00:19:29.000
+Opas · Valitse Attachment. Vain Bandstand rehearsal ohjelmineen jää.
+
+00:19:29.000 --> 00:19:36.000
+Opas · Poista valinta. Kaikki kolme palaavat. Kirjoita rehearsal Search-painikkeen viereen.
+
+00:19:36.000 --> 00:19:43.000
+Opas · Napsauta Search. Yksi kirje kohdassa Search Results. Tarkista alkuperäinen valitsemalla Inbox.
+
+00:19:43.000 --> 00:19:49.000
+Opas · Tässä Bandstand rehearsal alkuperäisellä listalla. Muista aihe.
+
+00:19:49.000 --> 00:19:55.100
+Opas · Muistatko kadonneen ohjelman? Napsauta kulta-avainta verkkolinkkien alla.
+
+00:19:55.100 --> 00:20:02.000
+Opas · Valitse Received jokaisen mahdollisen osoitteen alta. Yksi haku tutkii ne kaikki.
+
+00:20:02.000 --> 00:20:09.000
+Opas · Jätä vain Minan Received valituksi. Kirjoita bandstand kohtaan Must have.
+
+00:20:09.000 --> 00:20:15.000
+Opas · Napsauta alhaalta Search. Katso määrä ennen säännön muuttamista.
+
+00:20:15.000 --> 00:20:22.000
+Opas · Kolme tulosta. Tämä on laatikon lähtömäärä.
+
+00:20:22.000 --> 00:20:29.000
+Opas · Lue kolme aihetta. bandstand, Bandstand postcard ja Bandstand rehearsal.
+
+00:20:29.000 --> 00:20:36.000
+Opas · Jätä bandstand paikalleen. Kirjoita keskelle May have -kenttään picnic.
+
+00:20:36.000 --> 00:20:43.000
+Opas · May have antaa etusijan. Ensin picnic-osumat, mutta kaikki kolme bandstand-viestiä pysyvät.
+
+00:20:43.000 --> 00:20:50.000
+Opas · Näet eron, kun vaihdat sanan picnic tilalle waltz ja napsautat Search.
+
+00:20:50.000 --> 00:20:56.000
+Opas · Harjoitukset nousevat kärkeen. Tyhjennä keskikenttä.
+
+00:20:56.000 --> 00:21:03.000
+Opas · Kirjoita waltz kohtaan Must not have. Harjoitukset poistuvat ja kaksi muuta jäävät.
+
+00:21:03.000 --> 00:21:09.000
+Opas · Aloita alusta valitsemalla Reset Filter. Tarkista, että kolme kenttää ovat tyhjät.
+
+00:21:09.000 --> 00:21:15.000
+Mina · Orkesteri saa ohjelman. Lyijykynämerkintäni ovat vain minulle.
+
+00:21:15.000 --> 00:21:22.000
+Opas · Valitse ketkä saavat nähdä kohteen. Mina etsii kopiota kohdasta Private Library.
+
+00:21:22.000 --> 00:21:30.000
+Opas · Tarkista suurten tiedostojen käyttöoikeudet. Testaa vastaanottajan pääsy erikseen.
+
+00:21:30.000 --> 00:21:37.000
+Opas · Avaa pysyvä kopio ja tarkista sen eheys ennen kuin poistat kohteen syötteestä.
+
+00:21:37.000 --> 00:21:44.000
+Opas · Tarkista alkuperäinen erikseen palvelusta. Paikallinen näkymä ei näytä, mitä sinne jäi.
+
+00:21:44.000 --> 00:21:51.000
+Opas · Mina säilyttää alkuperäisen kortin. Emme jakaneet tai poistaneet mitään.
+
+00:21:51.000 --> 00:21:58.000
+Opas · Takaisin viestiin Bandstand rehearsal. Tom kysyy ensimmäisestä valssista ja äänikokeesta.
+
+00:21:58.000 --> 00:22:05.000
+Opas · Etsi asiakirja kirjeen alta. Avaa kohdasta Search Results valinta Attachments.
+
+00:22:05.000 --> 00:22:13.000
+Opas · Optinen tekstintunnistus eli OCR muuntaa skannatun kuvan sanat tekstiksi.
+
+00:22:13.000 --> 00:22:21.000
+Opas · Voit hakea sanaa ”waltz”, liittää tekstin muokkaimeen tai kääntää sen.
+
+00:22:21.000 --> 00:22:29.000
+Opas · Pelkkä teksti vie yleensä paljon vähemmän tilaa kuin skannaus.
+
+00:22:29.000 --> 00:22:36.000
+Opas · Valitse PDF aiheella Bandstand rehearsal. Kohdassa File name lukee ”(no file name)”.
+
+00:22:36.000 --> 00:22:43.000
+Opas · Napsauta View. Aether ei avaa paikallista PDF:ää ja pyytää tarkistamaan latauksen valmistumisen.
+
+00:22:43.000 --> 00:22:50.000
+Opas · Attachments-näkymän alalaidassa lukee, ettei liite ole paikallisesti saatavilla.
+
+00:22:50.000 --> 00:22:57.000
+Opas · Create OCR on harmaa. Ilman skannausta valssin alkamisaika jää arvoitukseksi.
+
+00:22:57.000 --> 00:22:59.320
+June · Minulla on onnensaappaat jalassa.
+
+00:22:59.320 --> 00:23:02.330
+Mina · Minä tiedän, milloin kuulemme tulosi.
+
+00:23:02.330 --> 00:23:06.000
+Mina · Kymmenen minuuttia ennen saappaiden saapumista.
+
+00:23:08.000 --> 00:23:15.000
+Opas · Poista hakusäännöt. Käytämme kahta kirjettä aiemmasta kahdeksikosta.
+
+00:23:15.000 --> 00:23:21.000
+Opas · Ensimmäinen on jo valittu.
+
+00:23:21.000 --> 00:23:28.000
+Opas · Tarkista aihe. Sunday picnic kertoo termospullosta ja huovasta.
+
+00:23:28.000 --> 00:23:35.000
+Opas · Valitse myös Bandstand rehearsal. Molempien rivien tulee olla sinisiä.
+
+00:23:35.000 --> 00:23:42.000
+Opas · Alhaalla näkyy kaksi kahdeksasta valittu. Tarkista ennen yhdistämistä.
+
+00:23:42.000 --> 00:23:48.000
+Opas · Napsauta Combine now ja seuraa tilaa alhaalla.
+
+00:23:48.000 --> 00:23:54.000
+Opas · Sadassa prosentissa tilaksi tulee PDF ready.
+
+00:23:54.000 --> 00:24:01.000
+Opas · Valitse Save combined PDF, valitse kansio ja avaa tallennettu asiakirja.
+
+00:24:01.000 --> 00:24:09.000
+Opas · Sivu yksi, Sunday picnic. Tomilla on termospullo. Mina tuo huovan.
+
+00:24:09.000 --> 00:24:17.000
+Opas · Sivu kaksi, Bandstand rehearsal. Kirjeessä on kysymys. Ohjelma on erikseen.
+
+00:24:17.000 --> 00:24:22.140
+June · ”Lupaan tällä kertaa jättää koriin tilaa voileiville.”
+
+00:24:22.140 --> 00:24:26.020
+June · Voi vaari. Viime vuonna joimme teetä kannesta.
+
+00:24:26.020 --> 00:24:28.550
+Mina · Kaksi kuppia olisi mukava lisä.
+
+00:24:28.550 --> 00:24:32.470
+June · Hetkinen. Enkö ole nähnyt kutsun ennenkin?
+
+00:24:32.470 --> 00:24:37.340
+Mina · Käännä kortti. Kyllä, viime vuonna.
+
+00:24:37.340 --> 00:24:41.180
+Mina · Nyt yhdessä kolmella. Valmiina?
+
+00:24:41.180 --> 00:24:43.030
+Mina · Ja yksi…
+
+00:24:43.030 --> 00:24:44.770
+[Tiainen visertää ennen kakkosta.]
+
+00:24:44.770 --> 00:24:46.630
+June · Se ehti ensin!
+
+00:24:46.630 --> 00:24:49.440
+Mina · Melkein kahteen asti.
+
+00:24:54.000 --> 00:25:00.000
+[Willowbank Park]
+

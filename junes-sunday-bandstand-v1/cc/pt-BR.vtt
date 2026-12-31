@@ -1,0 +1,494 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.720
+Guia · Antigamente, para visitar um mural eletrônico,
+
+00:00:03.720 --> 00:00:07.360
+Guia · você ligava para outro computador pelo telefone.
+
+00:00:07.360 --> 00:00:12.800
+[Um modem faz uma conexão discada.]
+
+00:00:12.800 --> 00:00:14.240
+June · Está quebrado?
+
+00:00:14.240 --> 00:00:17.200
+Mina · Não, querida. Está se conectando.
+
+00:00:17.200 --> 00:00:18.520
+June · Dói?
+
+00:00:18.520 --> 00:00:22.760
+Mina · Só se alguém tirar o telefone do gancho lá embaixo.
+
+00:00:22.760 --> 00:00:24.800
+June · Podemos ouvir de novo?
+
+00:00:24.800 --> 00:00:25.920
+Mina · Por quê?
+
+00:00:25.920 --> 00:00:28.000
+June · Acho que estão brigando.
+
+00:00:28.000 --> 00:00:30.600
+[Os modems tentam de novo.]
+
+00:00:30.760 --> 00:00:34.640
+Guia · Daí veio o nome. BBS.
+
+00:00:34.640 --> 00:00:37.000
+Guia · Bulletin Board System, um mural eletrônico.
+
+00:00:37.000 --> 00:00:42.120
+Guia · Hoje o BBS do Aether é um servidor web no seu computador.
+
+00:00:42.120 --> 00:00:45.960
+Guia · Com o computador ligado e o mural no ar,
+
+00:00:45.960 --> 00:00:48.800
+Guia · seus amigos podem visitá-lo pelo navegador.
+
+00:00:48.800 --> 00:00:52.320
+Mina · Vamos pôr o nosso no ar depois do jantar?
+
+00:00:52.320 --> 00:00:54.800
+June · Podemos ficar com o barulho?
+
+00:00:55.020 --> 00:01:00.240
+Tom · É minha neta. Tenho tarifa família. Dois biscoitos e uma cadeira.
+
+00:01:00.820 --> 00:01:06.840
+Guia · Este é Tom. Ele ajuda a neta June a pôr o primeiro concerto dela na internet.
+
+00:01:07.420 --> 00:01:13.640
+Guia · Clique no alfinete vermelho embaixo. Aqui se edita o BBS.
+
+00:01:14.220 --> 00:01:20.240
+Guia · A lista da esquerda é sua, assim como as ferramentas abaixo e os contornos das células.
+
+00:01:20.820 --> 00:01:26.340
+Guia · Os visitantes não veem nada disso. Vamos comparar as duas vistas na apresentação.
+
+00:01:26.920 --> 00:01:32.840
+Guia · Clique no nome dela. À direita, dá para ver onde ficam o título e as imagens.
+
+00:01:33.420 --> 00:01:39.640
+Tom · Viu o olhinho ao lado da página? Clique nele. Aí! Era isso que eu procurava.
+
+00:01:40.320 --> 00:01:45.740
+Guia · Clique no mesmo botão para recuperar as ferramentas de edição.
+
+00:01:46.320 --> 00:01:52.240
+Guia · Abaixo delas, o botão verde grande com a seta para fora é View site.
+
+00:01:52.820 --> 00:01:58.640
+Guia · Ele abre a porta da frente. A página com a estrela dourada aparece primeiro.
+
+00:01:59.220 --> 00:02:04.440
+Guia · Clique no alfinete para voltar à mesa de trabalho. Vamos criar uma página.
+
+00:02:04.950 --> 00:02:09.900
+Guia · No BBS, abra Site settings. Dê um título ao site,
+
+00:02:10.050 --> 00:02:14.850
+Guia · escolha um nome de exibição e escreva uma breve descrição. Clique em Apply.
+
+00:02:15.420 --> 00:02:21.340
+Guia · Vamos criar do zero a página do concerto. Procure Site no alto da lista à esquerda.
+
+00:02:21.920 --> 00:02:27.440
+Guia · Clique na folhinha com o sinal de mais. Em Page name, digite Sunday concert.
+
+00:02:28.020 --> 00:02:34.240
+Guia · Duas linhas e duas colunas. Clique em Apply. Temos quatro espaços.
+
+00:02:34.820 --> 00:02:41.340
+Guia · A faixa é o cabeçalho. Fica separado das quatro células. Vamos pôr o nome de June lá em cima.
+
+00:02:41.920 --> 00:02:48.140
+Guia · Clique no meio da faixa. É o editor de cabeçalhos. O exemplo tem imagem, título e links.
+
+00:02:48.720 --> 00:02:54.440
+Guia · Abra a lista no canto superior esquerdo do painel. Escolha New header para preservar o exemplo.
+
+00:02:55.020 --> 00:03:01.040
+Guia · Dê o nome Willowbank. Vamos procurá-lo na lista. O público não verá esse nome.
+
+00:03:01.620 --> 00:03:07.740
+Guia · Vamos reservar 15% da tela. Clique em Apply para criar a faixa vazia.
+
+00:03:08.320 --> 00:03:14.940
+Guia · Clique nela e digite June’s Sunday Bandstand. É isso que as pessoas vão ler.
+
+00:03:15.520 --> 00:03:21.640
+Guia · Selecione o texto. Abra o botão de fontes no alto. Vou usar Georgia, 24 pontos, e clicar em OK.
+
+00:03:22.220 --> 00:03:28.240
+Guia · Clique em Apply sob o título. Na página, a faixa mostra Current Header, Willowbank.
+
+00:03:28.820 --> 00:03:34.940
+Guia · O título aparece quando abrimos o site. Abaixo, continuam as quatro células.
+
+00:03:35.520 --> 00:03:41.540
+Guia · Clique na célula superior esquerda. O contorno azul indica exatamente qual célula você edita.
+
+00:03:42.120 --> 00:03:48.240
+Guia · Escolha o ícone de paisagem nas ferramentas. Vamos usar um lago da galeria de imagens.
+
+00:03:48.820 --> 00:03:54.940
+Guia · Para a programação, clique na célula vazia à direita. Confira se o contorno se moveu.
+
+00:03:55.520 --> 00:04:01.540
+Guia · Uma célula vazia começa com a ferramenta de texto, o T. Digite o local e um horário por linha.
+
+00:04:02.120 --> 00:04:08.240
+Guia · Teste de som à uma e quarenta e cinco. June toca às duas. Piquenique às duas e meia.
+
+00:04:08.820 --> 00:04:15.040
+Guia · Clique na próxima célula para terminar. A foto fica à esquerda e a programação à direita.
+
+00:04:15.620 --> 00:04:21.740
+Guia · Agora embaixo à esquerda. June deixou um recado para os convidados. Ano passado dividimos a tampa.
+
+00:04:22.320 --> 00:04:28.640
+Guia · Vamos pôr outra foto em frente ao recado. Clique na célula vazia embaixo à direita.
+
+00:04:29.220 --> 00:04:36.040
+Guia · Clique na ferramenta de imagem. No alto da janela, abra a lista e escolha Forest sunlight.
+
+00:04:36.620 --> 00:04:42.740
+Guia · Vamos conferir. Clique no olho ao lado de Sunday concert. As quatro células estão funcionando.
+
+00:04:43.320 --> 00:04:50.040
+Guia · Nesta versão, a prévia deixou um vazio no lugar do título. Vamos conferir o site também.
+
+00:04:50.620 --> 00:04:56.840
+Guia · Clique no olho para editar e na estrela ao lado de Sunday concert. A dourada marca a página inicial.
+
+00:04:57.420 --> 00:05:03.640
+Guia · Escolha View site. Lá está o título acima das duas linhas. As ferramentas sumiram.
+
+00:05:04.220 --> 00:05:09.940
+Guia · De volta ao alfinete, dá para mudar qualquer uma das células sem refazer o cabeçalho.
+
+00:05:10.520 --> 00:05:16.740
+Guia · A moldura da página só aparece no editor. Para compartilhar o site, olhe no alto à direita.
+
+00:05:17.320 --> 00:05:23.440
+Guia · O microfone riscado indica que o mural está fora do ar. É o interruptor do site.
+
+00:05:24.020 --> 00:05:29.840
+Guia · Clique uma vez para transmitir. Espere o microfone vermelho. Estamos no ar.
+
+00:05:30.420 --> 00:05:36.240
+Guia · Deixe o computador ligado com o Aether aberto. É aí que ficam as páginas.
+
+00:05:36.820 --> 00:05:43.140
+Guia · Clique em View site. Veja a longa barra de endereço na base da janela.
+
+00:05:43.720 --> 00:05:49.640
+Guia · Cobrimos o nosso endereço para a gravação. O seu estará lá, pronto para copiar.
+
+00:05:50.220 --> 00:05:55.840
+Guia · Tem um truque. Um clique com o botão esquerdo limpa o campo para um novo endereço.
+
+00:05:56.420 --> 00:06:02.740
+Guia · Então, com o endereço visível, clique com o botão direito. Escolha Select All no menu.
+
+00:06:03.320 --> 00:06:08.740
+Guia · Com o endereço todo marcado, segure Ctrl e aperte C. Esse é o seu link.
+
+00:06:09.320 --> 00:06:16.040
+Guia · Abra o Chrome ou outro navegador. Cole com Ctrl+V na barra de endereço e aperte Enter.
+
+00:06:16.620 --> 00:06:22.640
+Guia · Seus amigos podem abrir o mesmo link no celular sem instalar o Aether.
+
+00:06:23.220 --> 00:06:29.340
+Guia · Cada site gratuito tem endereço próprio. Os caracteres que parecem aleatórios identificam o computador servidor.
+
+00:06:29.920 --> 00:06:36.640
+Guia · Eles fazem parte do endereço. Mantenha-os ao compartilhar. Mudar o título não muda o link.
+
+00:06:37.220 --> 00:06:43.440
+Guia · Com o Premium, escolha um nome livre mais fácil de lembrar. O endereço gratuito de June já funciona.
+
+00:06:44.020 --> 00:06:50.340
+Guia · Para tirar o site do ar, volte ao editor, clique no microfone vermelho e escolha Apply.
+
+00:06:50.920 --> 00:06:57.040
+Guia · Deixe um recado abaixo dos horários. Para reabrir, clique no microfone riscado.
+
+00:06:57.620 --> 00:07:03.440
+Guia · À esquerda, escolha Slideshows. Clique na foto da grade.
+
+00:07:04.020 --> 00:07:10.040
+Guia · Dê um título. Seconds per photo define quanto tempo cada foto fica na tela.
+
+00:07:10.620 --> 00:07:16.240
+Guia · Escolha Coastal sunset na lista. Acima estão a foto, o título e uma frase sobre o litoral.
+
+00:07:16.820 --> 00:07:23.640
+Guia · Para incluir outra, escolha Add item, selecione uma foto e escreva uma legenda.
+
+00:07:24.220 --> 00:07:30.440
+Guia · Use Move up e Move down para ordenar os slides. Depois clique em Apply para salvar.
+
+00:07:31.020 --> 00:07:37.340
+Guia · Vou cancelar para preservar o exemplo. Clique no olho e depois no botão Play da imagem.
+
+00:07:37.920 --> 00:07:43.740
+Guia · Abre em tela cheia. Para voltar, clique no X no alto à direita.
+
+00:07:44.320 --> 00:07:50.240
+Guia · June quer que o público ajude a decidir o que vem depois. Abra Interactive stories.
+
+00:07:50.820 --> 00:07:56.540
+Guia · Clique no texto da grade. Cada trecho tem um nome. Aqui está Start.
+
+00:07:57.120 --> 00:08:03.440
+Guia · Vamos usar uma ideia de June. Clique em Add item. Chamaremos o trecho de Bandstand.
+
+00:08:04.020 --> 00:08:10.640
+Guia · No texto, June ouve uma melodia que vem do lago. Um pato está com o triângulo do vovô.
+
+00:08:11.220 --> 00:08:17.040
+Guia · Digite dois colchetes de abertura e as palavras que o leitor deve ver.
+
+00:08:17.620 --> 00:08:23.540
+Guia · Follow the music, siga a música. Depois um hífen, um sinal de maior e o nome do destino.
+
+00:08:24.120 --> 00:08:30.140
+Guia · Vamos usar Song, que já está na lista. Feche com dois colchetes. Aí está uma opção.
+
+00:08:30.720 --> 00:08:37.240
+Guia · Inclua também um link para Bandstand num trecho anterior. Senão, como alguém chegaria lá?
+
+00:08:37.820 --> 00:08:43.940
+Guia · Apply salva seu trabalho. Vou cancelar o rascunho e mostrar a história original.
+
+00:08:44.520 --> 00:08:50.540
+Guia · Clique no olho. Viu as duas opções sublinhadas? Vamos buscar uma pista. Já estamos lá fora.
+
+00:08:51.120 --> 00:08:57.340
+Guia · Escolha FAQ. Clique no grupo de perguntas à direita para abrir a lista toda.
+
+00:08:57.920 --> 00:09:03.540
+Guia · Selecione uma pergunta para ver a resposta. Para criar um novo par, clique em Add item.
+
+00:09:04.120 --> 00:09:10.340
+Guia · Em cima, onde vamos nos encontrar para o concerto de June? Embaixo, perto do salgueiro.
+
+00:09:10.920 --> 00:09:17.140
+Guia · Escolha Apply. Clique no olho, role até o fim e abra a nova pergunta. Aí está a resposta.
+
+00:09:17.720 --> 00:09:23.740
+Guia · News é diferente. Talvez queira registrar o que aconteceu a cada semana. Isso é um blog.
+
+00:09:24.320 --> 00:09:30.240
+Guia · O lápis no alto abre o editor. Escolha New na lista para iniciar um rascunho privado.
+
+00:09:30.820 --> 00:09:36.740
+Guia · Confira data e hora. Dê um título curto ao texto. O de June é The Piccolo Arrived Early.
+
+00:09:37.320 --> 00:09:43.940
+Guia · Escreva no espaço grande abaixo. Os botões acima permitem incluir imagem, vídeo ou som.
+
+00:09:44.520 --> 00:09:50.140
+Guia · Agrupe textos com hashtags. O disquete salva o rascunho. Procure Draft saved.
+
+00:09:50.720 --> 00:09:56.640
+Guia · Publish é uma etapa à parte. Só use quando quiser que todos leiam o texto.
+
+00:09:57.220 --> 00:10:03.140
+Guia · Vamos aos números. Procure Charts perto do alto da lista. Clique na primeira célula grande.
+
+00:10:03.720 --> 00:10:09.740
+Guia · Mesmo que pareça vazia no editor, um clique abre Chart view options.
+
+00:10:10.320 --> 00:10:16.340
+Guia · Escolha um CSV, um arquivo com linhas de números. Usaremos o exemplo Monthly visitors.
+
+00:10:16.920 --> 00:10:22.940
+Guia · Abra Chart type. Um gráfico de barras facilita comparar um mês com outro.
+
+00:10:23.520 --> 00:10:29.040
+Guia · Show values exibe os números junto às barras. Show legend explica as cores.
+
+00:10:29.620 --> 00:10:35.340
+Guia · Escolha Apply e clique no olho. Os mesmos números aparecem em barras e, abaixo, em fatias.
+
+00:10:35.950 --> 00:10:39.610
+Guia · Tom já criou uma página na internet.
+
+00:10:39.810 --> 00:10:44.610
+Guia · Lá está o cartão-postal. E enfim, a hora da valsa.
+
+00:10:45.400 --> 00:10:48.560
+Guia · Mina até publicou o ensaio.
+
+00:10:49.560 --> 00:10:53.340
+Mina · Agora, juntas no três. Pronta?
+
+00:10:53.400 --> 00:10:55.130
+Mina · E um…
+
+00:10:55.150 --> 00:10:56.850
+[Um chapim canta.]
+
+00:10:57.010 --> 00:10:58.570
+June · Ele foi mais rápido!
+
+00:10:58.760 --> 00:11:01.110
+Mina · Quase chegamos ao dois.
+
+00:11:01.900 --> 00:11:04.790
+Guia · O flautinista tem sua própria audição.
+
+00:11:05.490 --> 00:11:09.240
+[Um chapim canta e sai voando.]
+
+00:11:09.750 --> 00:11:11.860
+Guia · E o vovô desenhou um mapa.
+
+00:11:12.440 --> 00:11:17.490
+Guia · June incluiu uma lista. Ano passado ninguém trouxe copos.
+
+00:11:18.240 --> 00:11:23.540
+Guia · A conta Premium de Tom cobre até cinco computadores, incluindo o dele.
+
+00:11:24.190 --> 00:11:29.390
+Guia · Sobram vagas para quatro amigos. Mina pode participar sem custo extra.
+
+00:11:30.290 --> 00:11:34.890
+Guia · Abra Settings. Escolha Manage Registration e depois Manage computers.
+
+00:11:35.540 --> 00:11:39.740
+Guia · Cada linha é um computador. Tom usa o primeiro.
+
+00:11:40.190 --> 00:11:44.740
+Guia · Mina dá a ele seu ID do Aether ou o e-mail usado no cadastro.
+
+00:11:45.190 --> 00:11:50.640
+Guia · Tom digita aqui, escolhe Find computers e confere o nome do computador.
+
+00:11:51.090 --> 00:11:56.440
+Guia · Para um computador disponível, selecione a linha certa e escolha Add selected.
+
+00:11:57.040 --> 00:12:01.690
+Guia · Mina fica com o computador dela. Tom fica com a conta.
+
+00:12:02.580 --> 00:12:07.800
+Tom · Muito bem. Os copos, as cadeiras e o triângulo. O que esqueci?
+
+00:12:08.380 --> 00:12:12.600
+Tom · Ah! Minha neta. June! Vamos nos atrasar!
+
+00:12:13.670 --> 00:12:17.040
+Guia · Bom, chegaram ao parque. Quer ver como foi o concerto?
+
+00:12:17.620 --> 00:12:23.140
+Guia · Agora visitamos o site de June. Olhe bem no meio, no rodapé da página.
+
+00:12:23.720 --> 00:12:28.740
+Guia · Clique no caderninho para abrir o blog. Aqui está o texto mais recente, A Day in the Park.
+
+00:12:29.320 --> 00:12:35.040
+Guia · Para achar uma história antiga, digite algumas palavras na busca ou restrinja as datas.
+
+00:12:35.620 --> 00:12:41.340
+Guia · Viu a palavra park com uma cerquilha na frente? Clique em #park para achar histórias do mesmo tema.
+
+00:12:41.920 --> 00:12:47.240
+Guia · Só há uma por enquanto. Você vê o título, a data e uma prévia.
+
+00:12:47.820 --> 00:12:53.340
+Guia · Clique no título para ler tudo. Vou dar um tempo para você ler a opinião de June sobre o público.
+
+00:13:07.920 --> 00:13:12.240
+Guia · Seis patos. E o vovô tem certeza de que vieram pelo triângulo.
+
+00:13:12.820 --> 00:13:17.640
+Guia · Clique em Blog abaixo do nome de June para voltar à lista.
+
+00:13:18.220 --> 00:13:23.740
+Guia · Digamos que você goste das histórias de June. O que ela gosta de ler?
+
+00:13:24.320 --> 00:13:30.140
+Guia · Embaixo, à esquerda do caderno, clique na fileira de livros. É Library.
+
+00:13:30.720 --> 00:13:36.840
+Guia · Você explora a coleção compartilhada pelo dono do mural. Experimente o botão em outro mural.
+
+00:13:37.420 --> 00:13:42.840
+Guia · Talvez encontre quem colecione programas antigos de rádio ou adore jardinagem tanto quanto você.
+
+00:13:43.420 --> 00:13:48.340
+Guia · Vamos achar um livro. Escolha Print. Temos Books e News.
+
+00:13:48.920 --> 00:13:54.540
+Guia · Abra Books. Cada ficha dá uma amostra do conteúdo. Experimente A Flower Book.
+
+00:13:55.120 --> 00:14:01.240
+Guia · Aqui está a descrição. Volte para escolher outro livro. Para recomeçar, clique em Library no alto.
+
+00:14:01.820 --> 00:14:06.840
+Guia · Como achar os sites que essa pessoa recomenda? Procure a fita à direita.
+
+00:14:07.420 --> 00:14:13.340
+Guia · Ela abre Reviews. O dono agrupou os links por atividade. Aqui estão Build e Create.
+
+00:14:13.920 --> 00:14:19.640
+Guia · Role até Read. Há um link para uma coleção de livros gratuitos, com uma nota abaixo.
+
+00:14:20.220 --> 00:14:24.740
+Guia · Clique no nome para visitar o site. Assim dá para descobrir uma biblioteca inteira.
+
+00:14:25.320 --> 00:14:31.040
+Guia · E o balão ao lado da fita? É Chat. Foi assim que Mina conheceu Tom.
+
+00:14:31.620 --> 00:14:37.440
+Guia · Dá para acompanhar pelo navegador. Para participar, abra o mural no Aether e entre na sua conta.
+
+00:14:38.020 --> 00:14:43.540
+Guia · Vamos recriar a primeira conversa em murais de exemplo. Assim ninguém recebe mensagens.
+
+00:14:44.120 --> 00:14:50.040
+Guia · June visitava o mural de Mina com o avô. Tinha uma pergunta para uma musicista.
+
+00:14:50.620 --> 00:14:55.940
+Guia · Como fazer um chapim esperar até três? O vovô já tentou explicar duas vezes.
+
+00:14:56.520 --> 00:15:02.540
+Guia · Acima da pergunta, Posted on indica onde foi escrita. June escreveu no mural de Mina.
+
+00:15:03.120 --> 00:15:09.140
+Guia · Agora somos Mina. Lemos a pergunta e queremos perguntar algo ao vovô no mural dele.
+
+00:15:09.720 --> 00:15:15.440
+Guia · Sob a mensagem de June, abra Choose a board to continue on. Esses murais fazem parte da conversa.
+
+00:15:16.020 --> 00:15:21.340
+Guia · Escolha o mural de Tom e clique em Reply. Chegamos ao chat de Tom.
+
+00:15:21.920 --> 00:15:27.540
+Guia · Escreva a resposta em Message. Antes de enviar, leia o botão. Ele diz Post on Tom.
+
+00:15:28.120 --> 00:15:34.040
+Guia · Mina pergunta se o pássaro lê música. Agora Tom pode ler e escrever por sua vez.
+
+00:15:34.620 --> 00:15:40.640
+Guia · Sob a mensagem dela, ele escolhe o mural de Mina, clica em Reply e envia a resposta para lá.
+
+00:15:41.220 --> 00:15:46.840
+Guia · Só os trechos com pausas. Aliás, sou Tom. O avô de June.
+
+00:15:47.420 --> 00:15:53.340
+Guia · Viu o link sob a resposta? Ele leva de volta à pergunta no mural de Tom.
+
+00:15:53.920 --> 00:15:59.740
+Guia · Assim a conversa passa de uma sala para outra. Cada leitor pode ser o próximo a escrever.
+
+00:16:00.320 --> 00:16:05.440
+Guia · June diz que apresentou os dois. O chapim ainda leva todo o crédito.
+

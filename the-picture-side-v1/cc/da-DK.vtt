@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Fortæller · Hvor er programmet til søndagens koncert? Det kom på mail, men til hvilken adresse?
+
+00:00:06.600 --> 00:00:13.900
+Fortæller · I familien har I Gmail, Yahoo, Hotmail og en adresse fra internetudbyderen.
+
+00:00:13.900 --> 00:00:19.700
+Fortæller · Klik på den blå kuvert lige efter sommerfuglen nederst på Aether Currents forside.
+
+00:00:19.700 --> 00:00:25.400
+Fortæller · Her er dit mailpanel. Første gang er det et stort tomt rum.
+
+00:00:25.400 --> 00:00:31.100
+Fortæller · Behold dine adresser. Tilslut de konti, du må bruge, én ad gangen.
+
+00:00:31.100 --> 00:00:36.900
+Fortæller · Så kan én søgning finde programmet i flere indbakker. Se hvordan.
+
+00:00:36.900 --> 00:00:42.800
+Fortæller · De farvede genveje åbner hjemmesider. Find det tomme felt under Compose til den første konto.
+
+00:00:42.800 --> 00:00:48.600
+Fortæller · Klik på pilen til højre. Vælg Add or reconnect email.
+
+00:00:48.600 --> 00:00:54.300
+Fortæller · Klik på Choose provider i vinduet. Find din mailudbyder.
+
+00:00:54.300 --> 00:01:01.100
+Fortæller · Mangler den, så vælg Other provider / ISP. Det viser vi snart med Mina.
+
+00:01:01.100 --> 00:01:08.000
+Fortæller · Følg blot det eksempel, der passer til din konto. Vi begynder med vores ven Tom.
+
+00:01:08.000 --> 00:01:15.000
+Fortæller · Tom vælger sin udbyder Yahoo Mail. Bagefter ser vi på manglende udbydere.
+
+00:01:15.000 --> 00:01:21.000
+Fortæller · Tom skal bruge to ting. Hele adressen fortæller Yahoo, hvilken postkasse det gælder.
+
+00:01:21.000 --> 00:01:28.000
+Fortæller · Appadgangskoden giver Aether adgang. Tom bruger sit normale Yahoo-login på nettet.
+
+00:01:28.000 --> 00:01:35.000
+Fortæller · Skriv hele adressen i Email address, også det efter snabel-a.
+
+00:01:35.000 --> 00:01:42.000
+Fortæller · Reply name er det navn, andre ser. Tom bruger Tom Mercer.
+
+00:01:42.000 --> 00:01:49.000
+Fortæller · Navnet er kun en mærkat. Det ændrer ikke, hvilken postkasse du åbner.
+
+00:01:49.000 --> 00:01:57.000
+Fortæller · En appadgangskode giver adgang til posten. Vælg Create app password.
+
+00:01:57.000 --> 00:02:05.000
+Fortæller · Log ind på Yahoo som normalt. Bekræft din identitet i fred.
+
+00:02:05.000 --> 00:02:12.000
+Fortæller · Er menuerne flyttet, så søg efter appadgangskoder i hjælpen. Tjek kontoen.
+
+00:02:12.000 --> 00:02:20.000
+Fortæller · Find External connections under Account Security. Vælg Create app password.
+
+00:02:20.000 --> 00:02:27.000
+Fortæller · Kald appen Aether, så du kan kende den. Vælg Generate password. Hold koden hemmelig.
+
+00:02:27.000 --> 00:02:35.000
+Fortæller · Indsæt Yahoo-koden her under App password for Aether Current.
+
+00:02:35.000 --> 00:02:42.000
+Fortæller · Vælg på din egen pc, om Windows skal huske den. Vælg Connect.
+
+00:02:42.000 --> 00:02:49.000
+Fortæller · Connect er grå, da private felter er tomme. Vi har ikke tilsluttet Toms konto på skærmen.
+
+00:02:49.000 --> 00:02:54.000
+Mina · Skal jeg bruge en ny adresse til Mailo?
+
+00:02:54.000 --> 00:02:59.000
+Fortæller · Behold din egen, Mina. Tilbage til listen.
+
+00:02:59.000 --> 00:03:05.000
+Fortæller · Vælg Other provider / ISP for en tjeneste uden for listen.
+
+00:03:05.000 --> 00:03:13.000
+Fortæller · Her er Minas formular. Hun skal også bruge udbyderens indstillinger for ind- og udgående post.
+
+00:03:13.000 --> 00:03:20.000
+Fortæller · Brug hele adressen og det navn, som læserne skal se, når du svarer.
+
+00:03:20.000 --> 00:03:28.000
+Fortæller · Email or app password betyder, at udbyderen afgør, hvilken kode appen kræver.
+
+00:03:28.000 --> 00:03:35.000
+Fortæller · Hos Mailo står appadgangskoder under Indstillinger, Sikkerhed. Det kræver totrinsbekræftelse at oprette en.
+
+00:03:35.000 --> 00:03:42.000
+Fortæller · Find aktuelle Mailo-servere under Synkronisering i webmailens indstillinger.
+
+00:03:42.000 --> 00:03:49.000
+Fortæller · Sammenlign servernavne, porte og sikkerhed med udbyderens aktuelle vejledning.
+
+00:03:49.000 --> 00:03:57.000
+Fortæller · IMAP henter post. Mina bruger mail.mailo.com, port 993, med SSL/TLS.
+
+00:03:57.000 --> 00:04:05.000
+Fortæller · SMTP sender post. Mina bruger igen mail.mailo.com, nu port 465 med SSL/TLS.
+
+00:04:05.000 --> 00:04:12.000
+Mina · Nå, navnene er ens. Jeg skal holde øje med de to små tal.
+
+00:04:12.000 --> 00:04:20.000
+Fortæller · Tjek begge linjer og vælg Connect. Aether tester begge forbindelser, før kontoen gemmes.
+
+00:04:20.000 --> 00:04:28.000
+Fortæller · Sidder du fast? Hvilken knap er grå, og hvis side er du på?
+
+00:04:28.000 --> 00:04:36.000
+Fortæller · Se Toms formular. Han har skrevet sit navn. Hvad mangler?
+
+00:04:36.000 --> 00:04:44.000
+Fortæller · Både mailadressen og appadgangskoden er tomme.
+
+00:04:44.000 --> 00:04:52.000
+Fortæller · Hvad hvis udbyderens side ikke lader dig oprette en appadgangskode?
+
+00:04:52.000 --> 00:05:00.000
+Fortæller · Kan du læse mail på siden? Ellers må du først løse det med dem.
+
+00:05:00.000 --> 00:05:08.000
+Fortæller · Hvis ja, så søg i hjælpen efter mailapps fra tredjeparter. Det er programmer som dette.
+
+00:05:08.000 --> 00:05:16.000
+Fortæller · Nogle kræver godkendelse af appen på nettet. Andre giver en særskilt kode.
+
+00:05:16.000 --> 00:05:24.000
+Fortæller · Mangler valget, så tjek om der kræves totrinsbekræftelse. Det er et ekstra identitetstjek.
+
+00:05:24.000 --> 00:05:32.000
+Fortæller · Ny konto? Spørg om ventetid. Hver udbyder har sine regler.
+
+00:05:32.000 --> 00:05:40.000
+Fortæller · Yahoo anbefaler en browser, du har logget ind med i flere dage.
+
+00:05:40.000 --> 00:05:48.000
+Fortæller · På jobbet eller i skolen skal administratoren måske godkende mailapps.
+
+00:05:48.000 --> 00:05:56.000
+Fortæller · Jeg ville spørge, om jeg må bruge adressen i en anden mailapp, og hvordan jeg logger ind.
+
+00:05:56.000 --> 00:06:04.000
+Fortæller · Sig, hvilket valg der mangler. Behold adgangskoder og bekræftelseskoder for dig selv.
+
+00:06:04.000 --> 00:06:12.000
+Fortæller · Bed en ven sende en mail efter tilslutning. Svar og tjek, at svaret kom frem.
+
+00:06:12.000 --> 00:06:20.000
+Fortæller · Kommer kun vennens brev frem, så tjek udgående post. Lad indgående være.
+
+00:06:20.000 --> 00:06:28.000
+Fortæller · Kan du kun sende, så sammenlign indgående post med udbyderens vejledning.
+
+00:06:28.000 --> 00:06:35.600
+Fortæller · Tilføj flere konti under Compose. Skift indbakke ved at vælge en adresse.
+
+00:06:35.600 --> 00:06:42.000
+Fortæller · Her er Minas indbakke. Find Toms mail med emnet The Bandstand.
+
+00:06:42.000 --> 00:06:47.120
+Fortæller · Mina er kommet fra New York for at besøge sin ven Tom på Vancouver Island.
+
+00:06:47.120 --> 00:06:52.360
+Fortæller · Mød June, Toms niårige barnebarn. Hendes mor har kørt hende til salen.
+
+00:06:52.360 --> 00:06:56.680
+Fortæller · Hun øver med Mina til søndagens koncert. June spiller klaver.
+
+00:06:56.680 --> 00:07:02.600
+Fortæller · Tom fandt et postkort i klaverbænken derhjemme og skrev til Mina om det.
+
+00:07:02.600 --> 00:07:06.380
+June · Hør lige. Morfar har skrevet til dig.
+
+00:07:06.380 --> 00:07:10.720
+June · »Skal jeg scanne det til dit album?« Åh, morfar.
+
+00:07:10.720 --> 00:07:14.730
+June · Det var mit bogmærke i min allerførste klaverbog.
+
+00:07:14.730 --> 00:07:17.330
+Mina · Hvornår åbnede du sidst den bog?
+
+00:07:17.330 --> 00:07:20.620
+June · Jeg kunne ikke nå pedalerne.
+
+00:07:20.620 --> 00:07:25.000
+Mina · Der er det lille røde flag! Vil du sende billedet?
+
+00:07:25.000 --> 00:07:31.000
+Fortæller · Åbn en mail for at læse den. Her er endnu et brev fra Tom om prøven.
+
+00:07:31.000 --> 00:07:38.000
+Fortæller · Den første blå pil øverst til højre svarer afsenderen.
+
+00:07:38.000 --> 00:07:45.000
+Fortæller · Tjek adressen i To før afsendelse. Her står den i en ny mail.
+
+00:07:45.000 --> 00:07:51.000
+Fortæller · Tom ser Minas svar hos Yahoo. Ja, kun billedsiden.
+
+00:07:51.000 --> 00:07:57.000
+Mina · Lad kanterne være, ikke? Jeg kan godt lide de slidte hjørner.
+
+00:07:57.000 --> 00:08:01.160
+June · Jeg spiller klaver på søndag. Skal vi øve indtællingen igen?
+
+00:08:01.160 --> 00:08:03.520
+Mina · Hvor langt kom jeg sidst?
+
+00:08:03.520 --> 00:08:07.640
+June · Jeg kom ind, da du trak vejret, før du begyndte.
+
+00:08:13.000 --> 00:08:19.000
+Fortæller · Tilbage i Mail, vælg Compose øverst til venstre.
+
+00:08:19.000 --> 00:08:26.000
+Fortæller · New message samler adresser, emne og skrivefelt.
+
+00:08:26.000 --> 00:08:33.000
+Fortæller · Tjek først From. Mina begynder emnet med Bandstand rehearsal.
+
+00:08:33.000 --> 00:08:40.000
+Fortæller · Skriv et par ord. En kladde er nyttig selv uden modtager.
+
+00:08:40.000 --> 00:08:46.000
+Fortæller · Luk den ufærdige besked med krydset øverst til højre.
+
+00:08:46.000 --> 00:08:52.000
+Fortæller · Åbn Drafts. Én mail venter.
+
+00:08:52.000 --> 00:08:59.000
+Fortæller · Vælg indtællingen efter emne. Find din første linje.
+
+00:08:59.000 --> 00:09:06.000
+Fortæller · Teksten er tilbage i Compose. Vi mangler Toms adresse før afsendelse.
+
+00:09:06.000 --> 00:09:13.000
+Fortæller · Mikrofonen for enden af To åbner Audio email.
+
+00:09:13.000 --> 00:09:20.000
+Fortæller · Du ser kameraet direkte. Vi har dækket billedet af hensyn til privatlivet.
+
+00:09:20.000 --> 00:09:27.000
+Fortæller · Attach giver ti sekunder. Her er Stream audio valgt med et minut.
+
+00:09:27.000 --> 00:09:34.000
+Fortæller · Ved streaming skal dit BBS være online ved modtagelsen. Vælg Attach til en kort indtælling.
+
+00:09:34.000 --> 00:09:42.000
+Fortæller · Tryk på Record, når du er klar. Vent et slag med at tælle.
+
+00:09:42.000 --> 00:09:49.000
+Mina · En… to… tre. Skønt! Jeg nåede helt til tre.
+
+00:09:49.000 --> 00:09:57.000
+Fortæller · Lyt efter og tjek To før afsendelse. Toms adresse mangler stadig i Minas kladde.
+
+00:09:57.000 --> 00:10:05.000
+Fortæller · Det er stadig en kladde. Der er ingen lydfil at afspille i Aether eller Yahoo.
+
+00:10:05.000 --> 00:10:11.000
+Mina · Vent. Vi har publikum i vindueskarmen.
+
+00:10:11.000 --> 00:10:18.000
+Fortæller · Klik på kameraet ved mikrofonen for at åbne Video email.
+
+00:10:18.000 --> 00:10:24.000
+Fortæller · Forhåndsvisningen er over Record. Under knappen står de to sendemåder.
+
+00:10:24.000 --> 00:10:31.000
+Fortæller · Med Attach kan du vedhæfte en video på ti sekunder.
+
+00:10:31.000 --> 00:10:38.000
+Fortæller · Her er Stream video valgt. Mina har op til tres sekunder.
+
+00:10:38.000 --> 00:10:46.000
+Fortæller · Læs beskeden nedenunder. Dit BBS skal være online, når den anden får mailen.
+
+00:10:46.000 --> 00:10:52.000
+Fortæller · Scenen er opstillet. Se på grenen uden for Minas vindue.
+
+00:10:52.000 --> 00:10:58.010
+[En mejse kalder og flyver væk.]
+
+00:10:58.010 --> 00:11:00.080
+June · Bukkede han lige?
+
+00:11:00.080 --> 00:11:04.000
+Mina · Ja. Han giver ekstranummer i hækken.
+
+00:11:07.000 --> 00:11:14.000
+Fortæller · Stop optagelsen og se den igen. Vælg billedet til kortet, før du godkender.
+
+00:11:14.000 --> 00:11:21.000
+Fortæller · Lad os følge et andet eksempel helt til Minas indbakke.
+
+00:11:21.000 --> 00:11:28.000
+Fortæller · Et almindeligt MP4-bilag. Se efter videofeltet under mailen.
+
+00:11:28.000 --> 00:11:35.000
+Fortæller · Tom står i To. Mina har sat sig i Bcc for at få en skjult kopi.
+
+00:11:35.000 --> 00:11:41.000
+Fortæller · Det grønne papirfly sender mailen. Tjek nu modtagerens postkasse.
+
+00:11:41.000 --> 00:11:48.000
+Fortæller · Her er Minas kopi. Se efter det lille videobillede under mailen.
+
+00:11:48.000 --> 00:11:55.000
+Fortæller · Klik på det. Aether åbner MP4-filen og viser mejsens flugt.
+
+00:11:55.000 --> 00:12:03.000
+Fortæller · Mina fik en fil. Se i webmail under samme emne efter afspiller, download eller link.
+
+00:12:03.000 --> 00:12:10.000
+Fortæller · Bilaget spiller i Aether. Yahoo og streaming skal stadig testes hver for sig.
+
+00:12:10.000 --> 00:12:17.000
+Fortæller · Nu til billedsiden. Mina sender scanningen til Tom og beholder en kopi.
+
+00:12:17.000 --> 00:12:23.000
+Fortæller · Brug clipsen ved To til at vedhæfte en almindelig fil.
+
+00:12:23.000 --> 00:12:30.000
+Fortæller · Tjek miniature og filnavn under brevet, før du klikker på Send.
+
+00:12:30.000 --> 00:12:37.000
+Fortæller · Kortet står i Outbox, mens det venter.
+
+00:12:37.000 --> 00:12:44.000
+Fortæller · Se bagefter i Sent. Tjek både mappe og emne.
+
+00:12:44.000 --> 00:12:50.000
+Fortæller · I den anden ende åbner Mina sin kopi i Aether.
+
+00:12:50.000 --> 00:12:57.000
+Fortæller · Fotoet ses i brevet og som miniature blandt bilagene.
+
+00:12:57.000 --> 00:13:01.440
+Fortæller · Højreklik på miniaturen for at se, gemme eller udskrive.
+
+00:13:01.440 --> 00:13:03.160
+[Kortet fylder skærmen.]
+
+00:13:03.160 --> 00:13:04.000
+[En and rapper.]
+
+00:13:04.000 --> 00:13:10.000
+Mina · Det skal i mit album ved siden af søndagsprogrammerne.
+
+00:13:10.000 --> 00:13:17.000
+Fortæller · Bøgerne nederst åbner biblioteket. Et gemt Echo kan også sende billeder.
+
+00:13:17.000 --> 00:13:24.000
+Fortæller · Begynd med billede og titel. Vi kalder kortet Willowbank Park.
+
+00:13:24.000 --> 00:13:26.000
+Fortæller · Her er kategorierne.
+
+00:13:26.000 --> 00:13:28.000
+[Åbn Print, så Documents.]
+
+00:13:28.000 --> 00:13:31.000
+[Gå helt op. Spiralen er »Create Echo«.]
+
+00:13:31.000 --> 00:13:38.000
+Fortæller · Klik i kladden på spiralen ved clipsen for at finde et gemt kort.
+
+00:13:38.000 --> 00:13:45.000
+Fortæller · Vælg mappe til venstre og kort til højre i Attach Echo from Library.
+
+00:13:45.000 --> 00:13:52.000
+Fortæller · Attach er grå uden et valgt kort. Tjek mappe og kort før afsendelse.
+
+00:13:52.000 --> 00:13:59.000
+Fortæller · Find modtaget indhold i biblioteket via Incoming Feeds og Email.
+
+00:13:59.000 --> 00:14:06.000
+Fortæller · Vælg kontoen, der fik mailen, og find modtagelsesdatoen.
+
+00:14:06.000 --> 00:14:13.000
+Fortæller · Bemærk nullet ved Minas adresse. Hendes JPEG er i Mail, men her er intet kort at arkivere efter dato.
+
+00:14:13.000 --> 00:14:20.000
+Fortæller · Her er begge mål. Find Move to permanent Library for at beholde kortet.
+
+00:14:20.000 --> 00:14:27.000
+Fortæller · Mina vil have sin kopi i Private Library. Public Library er til deling.
+
+00:14:27.000 --> 00:14:34.000
+Fortæller · Åbn målmappen efter flytning og tjek billedet. Originalen er stadig i Mail.
+
+00:14:34.000 --> 00:14:38.680
+Mina · Apropos programmer… hvor er det til på søndag?
+
+00:14:38.680 --> 00:14:42.020
+June · »Her er søndagens program.« Hvor, morfar?
+
+00:14:42.020 --> 00:14:43.330
+Mina · Ved du hvad?
+
+00:14:43.330 --> 00:14:46.120
+Mina · Send mig et kort til det sidste.
+
+00:14:54.000 --> 00:14:59.000
+[Kapitel 2 · Få styr på indbakken]
+
+00:14:59.000 --> 00:15:05.000
+Fortæller · Tilbage gennem kuverten. Nu ved vi, at brevet er der et sted.
+
+00:15:05.000 --> 00:15:12.000
+Fortæller · Den samme post. Skovturen, prøven og postkortet er tre forskellige mails.
+
+00:15:12.000 --> 00:15:18.000
+Mina · Lad os finde ud af, hvornår første vals begynder.
+
+00:15:18.000 --> 00:15:25.000
+Fortæller · Giv nyhedsbreve deres egen plads. Her er et abonnement fra et frøfirma.
+
+00:15:25.000 --> 00:15:31.000
+Fortæller · Find det blå nummertegn til højre på afsenderens linje.
+
+00:15:31.000 --> 00:15:38.000
+Fortæller · Edit hashtags åbner. Et mærke samler breve fra samme afsender.
+
+00:15:38.000 --> 00:15:45.000
+Fortæller · Skriv Newsletters øverst til venstre. Klik på Add ved navnet.
+
+00:15:45.000 --> 00:15:52.000
+Fortæller · Det nye mærke står til højre. Pil ned betyder Filed, arkiveret.
+
+00:15:52.000 --> 00:15:59.000
+Fortæller · Kuverten vælger Inbox, pilen Filed. Tjek hvem der deler mærket, før du ændrer det.
+
+00:15:59.000 --> 00:16:06.000
+Fortæller · Pas på den røde papirkurv. Den kan påvirke alle afsendere med mærket.
+
+00:16:06.000 --> 00:16:12.000
+Fortæller · Åbn arkivmenuen over beskederne. Her er de fem visninger i rækkefølge.
+
+00:16:12.000 --> 00:16:19.000
+Fortæller · All Excluding Filed er hverdagsvisningen uden arkiveret post.
+
+00:16:19.000 --> 00:16:25.000
+Fortæller · I Filed finder du post, du har lagt til side.
+
+00:16:25.000 --> 00:16:32.000
+Fortæller · Der er den. Filed er valgt og frøfirmaets brev står nedenunder.
+
+00:16:32.000 --> 00:16:38.000
+Fortæller · Priority Filed er tom. Nyhedsbrevet står i Filed, men ikke her.
+
+00:16:38.000 --> 00:16:45.000
+Fortæller · All Including Filed samler indbakken og arkiveret post.
+
+00:16:45.000 --> 00:16:53.000
+Fortæller · All Including Priority Filed tilføjer prioriteret post til indbakken. Her er der ingen.
+
+00:16:53.000 --> 00:16:59.000
+Fortæller · Se længere nede for ét mærke. Der står Newsletters.
+
+00:16:59.000 --> 00:17:05.000
+Mina · Kan jeg skrive til hele orkestret på én gang?
+
+00:17:05.000 --> 00:17:12.000
+Fortæller · De lilla figurer ved nummertegnet åbner Mailing lists.
+
+00:17:12.000 --> 00:17:19.000
+Fortæller · Giv listen et navn, du genkender, når du skriver.
+
+00:17:19.000 --> 00:17:25.000
+Fortæller · Her hedder den Bandstand rehearsal. Klik på Add ved navnet.
+
+00:17:25.000 --> 00:17:32.000
+Fortæller · Vælg en person i Suggestions og tilføj med højrepilen.
+
+00:17:32.000 --> 00:17:39.000
+Fortæller · Nu står der to til højre. Venstrepilen fjerner det valgte medlem.
+
+00:17:39.000 --> 00:17:46.000
+Fortæller · Klik på OK. Tjek listens adresser i Compose før afsendelse.
+
+00:17:46.000 --> 00:17:49.320
+June · Vent lidt. Hvem spiller piccolo?
+
+00:17:49.320 --> 00:17:50.780
+Mina · Hvem glemte jeg?
+
+00:17:50.780 --> 00:17:54.540
+June · Min lille ven fra vindueskarmen? Han var til prøve.
+
+00:17:54.540 --> 00:18:00.160
+Mina · Åh, han står på en anden liste. Mest solsikkekerner.
+
+00:18:06.000 --> 00:18:13.000
+Fortæller · En liste bruges til udgående post. Sortér svar med et afsendermærke.
+
+00:18:13.000 --> 00:18:20.000
+Fortæller · Giv prøvegruppen et særskilt mærke med Filed. Lad Newsletters være.
+
+00:18:20.000 --> 00:18:27.000
+Fortæller · Kuverten hører til denne afsender. Tjek mærke og antal afsendere før ændring af prioritet.
+
+00:18:27.000 --> 00:18:34.000
+Fortæller · Se resultatet i Priority Filed. Vi har ikke ændret gruppens prioritet.
+
+00:18:34.000 --> 00:18:41.000
+Fortæller · Smid én mail ud med den røde papirkurv på dens linje.
+
+00:18:41.000 --> 00:18:48.000
+Fortæller · Tjek Trash til venstre. Toms breve skal vi bruge igen.
+
+00:18:48.000 --> 00:18:54.000
+Fortæller · Øverst i indbakken står From to steder.
+
+00:18:54.000 --> 00:19:01.000
+Fortæller · Det første er en dato. Indstil start og slut på perioden.
+
+00:19:01.000 --> 00:19:08.000
+Fortæller · All time udvider perioden. Hold øje med datoerne, når vi vælger afsender.
+
+00:19:08.000 --> 00:19:15.000
+Fortæller · Det andet From er afsenderen. Åbn Anyone og vælg Toms adresse.
+
+00:19:15.000 --> 00:19:22.000
+Fortæller · Tre breve fra Tom. Search Results er understreget til venstre og All time markeret.
+
+00:19:22.000 --> 00:19:29.000
+Fortæller · Markér Attachment. Kun Bandstand rehearsal med programmet er tilbage.
+
+00:19:29.000 --> 00:19:36.000
+Fortæller · Fjern markeringen. Alle tre kommer igen. Skriv rehearsal ved Search.
+
+00:19:36.000 --> 00:19:43.000
+Fortæller · Klik på Search. Ét brev i Search Results. Klik på Inbox for at tjekke originalen.
+
+00:19:43.000 --> 00:19:49.000
+Fortæller · Her står Bandstand rehearsal på den oprindelige liste. Husk emnet.
+
+00:19:49.000 --> 00:19:55.100
+Fortæller · Husker du programmet? Klik på guldnøglen under webgenvejene.
+
+00:19:55.100 --> 00:20:02.000
+Fortæller · Markér Received under hver mulig adresse. Én søgning dækker alle de indbakker.
+
+00:20:02.000 --> 00:20:09.000
+Fortæller · Her skal kun Minas Received være markeret. Skriv bandstand i Must have.
+
+00:20:09.000 --> 00:20:15.000
+Fortæller · Klik på Search nederst. Se antallet før regelændringen.
+
+00:20:15.000 --> 00:20:22.000
+Fortæller · Tre resultater. Det er udgangspunktet for denne postkasse.
+
+00:20:22.000 --> 00:20:29.000
+Fortæller · Læs de tre emner. bandstand, Bandstand postcard og Bandstand rehearsal.
+
+00:20:29.000 --> 00:20:36.000
+Fortæller · Lad bandstand stå. Skriv picnic i det midterste felt May have.
+
+00:20:36.000 --> 00:20:43.000
+Fortæller · May have betyder foretrukket. Træf med picnic kommer først, men alle tre med bandstand bliver.
+
+00:20:43.000 --> 00:20:50.000
+Fortæller · Skift picnic til waltz og klik på Search for at se en forskel.
+
+00:20:50.000 --> 00:20:56.000
+Fortæller · Prøven står først. Tøm nu det midterste felt.
+
+00:20:56.000 --> 00:21:03.000
+Fortæller · Skriv waltz i Must not have. Prøven falder ud og de to andre bliver.
+
+00:21:03.000 --> 00:21:09.000
+Fortæller · Vælg Reset Filter for at starte forfra. Tjek at alle tre felter er tomme.
+
+00:21:09.000 --> 00:21:15.000
+Mina · Orkestret må få programmet. Mine blyantsnoter er kun til mig.
+
+00:21:15.000 --> 00:21:22.000
+Fortæller · Vælg hvem der må se det. Mina finder sin kopi i Private Library.
+
+00:21:22.000 --> 00:21:30.000
+Fortæller · Ved store filer skal du tjekke hvem der kan åbne den delte kopi. Test modtageren særskilt.
+
+00:21:30.000 --> 00:21:37.000
+Fortæller · Åbn den faste kopi og tjek at alt er med, før du fjerner noget fra feedet.
+
+00:21:37.000 --> 00:21:44.000
+Fortæller · Tjek originalen hos udbyderen særskilt. Lokalt kan du ikke se, hvad der er tilbage der.
+
+00:21:44.000 --> 00:21:51.000
+Fortæller · Mina beholder originalen. Vi har hverken delt eller slettet noget.
+
+00:21:51.000 --> 00:21:58.000
+Fortæller · Tilbage til Bandstand rehearsal. Tom spørger til første vals og lydprøven.
+
+00:21:58.000 --> 00:22:05.000
+Fortæller · Find dokumentet under brevet. Åbn Attachments i Search Results.
+
+00:22:05.000 --> 00:22:13.000
+Fortæller · Optisk tegngenkendelse, OCR, laver ord i et scannet billede om til tekst.
+
+00:22:13.000 --> 00:22:21.000
+Fortæller · Søg efter »waltz«, indsæt teksten i et redigeringsprogram eller oversæt den.
+
+00:22:21.000 --> 00:22:29.000
+Fortæller · Teksten alene fylder normalt meget mindre end scanningen.
+
+00:22:29.000 --> 00:22:36.000
+Fortæller · Vælg PDF’en med emnet Bandstand rehearsal. Under File name står »(no file name)«.
+
+00:22:36.000 --> 00:22:43.000
+Fortæller · Klik på View. Aether kan ikke åbne den lokale PDF og beder os tjekke, om den er hentet helt.
+
+00:22:43.000 --> 00:22:50.000
+Fortæller · Under Attachments står nederst, at bilaget ikke er tilgængeligt lokalt.
+
+00:22:50.000 --> 00:22:57.000
+Fortæller · Create OCR er grå. Uden scanningen er første vals stadig et mysterium.
+
+00:22:57.000 --> 00:22:59.320
+June · Jeg har mine lykkestøvler på.
+
+00:22:59.320 --> 00:23:02.330
+Mina · Jeg ved godt, hvornår vi hører dig komme.
+
+00:23:02.330 --> 00:23:06.000
+Mina · Omtrent ti minutter før støvlerne er her.
+
+00:23:08.000 --> 00:23:15.000
+Fortæller · Ryd søgereglerne. Vi tager to breve fra en tidligere gruppe på otte.
+
+00:23:15.000 --> 00:23:21.000
+Fortæller · Det første brev er allerede valgt.
+
+00:23:21.000 --> 00:23:28.000
+Fortæller · Tjek emnet. Sunday picnic handler om termokanden og tæppet.
+
+00:23:28.000 --> 00:23:35.000
+Fortæller · Tilføj Bandstand rehearsal til valget. Begge linjer skal være blå.
+
+00:23:35.000 --> 00:23:42.000
+Fortæller · Nederst står to af otte valgt. Tjek det før sammenlægning.
+
+00:23:42.000 --> 00:23:48.000
+Fortæller · Klik på Combine now og følg status nederst.
+
+00:23:48.000 --> 00:23:54.000
+Fortæller · Ved hundrede procent skifter den til PDF ready.
+
+00:23:54.000 --> 00:24:01.000
+Fortæller · Brug Save combined PDF, vælg en mappe og åbn det gemte dokument.
+
+00:24:01.000 --> 00:24:09.000
+Fortæller · Side et, Sunday picnic. Tom har kanden. Mina tager tæppet med.
+
+00:24:09.000 --> 00:24:17.000
+Fortæller · Side to, Bandstand rehearsal. Brevet stiller et spørgsmål. Programmet er for sig.
+
+00:24:17.000 --> 00:24:22.140
+June · »Jeg lover at gøre plads til sandwichene i kurven denne gang.«
+
+00:24:22.140 --> 00:24:26.020
+June · Åh, morfar. Sidste år drak vi te af låget.
+
+00:24:26.020 --> 00:24:28.550
+Mina · To kopper ville være fint.
+
+00:24:28.550 --> 00:24:32.470
+June · Vent. Har jeg ikke set den invitation før?
+
+00:24:32.470 --> 00:24:37.340
+Mina · Vend kortet om. Jo, sidste år.
+
+00:24:37.340 --> 00:24:41.180
+Mina · Nu sammen på tre. Klar?
+
+00:24:41.180 --> 00:24:43.030
+Mina · Og en…
+
+00:24:43.030 --> 00:24:44.770
+[Mejsen pipper før »to«.]
+
+00:24:44.770 --> 00:24:46.630
+June · Han kom først!
+
+00:24:46.630 --> 00:24:49.440
+Mina · Næsten til to.
+
+00:24:54.000 --> 00:25:00.000
+[Willowbank Park]
+

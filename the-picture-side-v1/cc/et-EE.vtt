@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Juhendaja · Kus on pühapäevase kontserdi kava? See saadeti meilitsi, aga millisele aadressile?
+
+00:00:06.600 --> 00:00:13.900
+Juhendaja · Perel on Gmail, Yahoo, Hotmail ja internetipakkuja aadress.
+
+00:00:13.900 --> 00:00:19.700
+Juhendaja · Klõpsa Aether Currenti avalehe allservas kohe liblika järel sinist ümbrikku.
+
+00:00:19.700 --> 00:00:25.400
+Juhendaja · See on postipaneel. Algul on see suur tühi tuba.
+
+00:00:25.400 --> 00:00:31.100
+Juhendaja · Jäta oma aadressid alles. Ühenda ükshaaval kontod, mida sul on luba kasutada.
+
+00:00:31.100 --> 00:00:36.900
+Juhendaja · Siis saad kava otsida mitmest postkastist korraga. Näitan kuidas.
+
+00:00:36.900 --> 00:00:42.800
+Juhendaja · Värvilised otseteed avavad veebilehti. Esimeseks kontoks leia tühi väli Compose’i all.
+
+00:00:42.800 --> 00:00:48.600
+Juhendaja · Klõpsa paremal noolt. Vali Add or reconnect email.
+
+00:00:48.600 --> 00:00:54.300
+Juhendaja · Klõpsa aknas Choose provider. Leia oma postiteenus.
+
+00:00:54.300 --> 00:01:01.100
+Juhendaja · Kui see puudub, vali Other provider / ISP. Näitame seda peagi Minaga.
+
+00:01:01.100 --> 00:01:08.000
+Juhendaja · Jälgi vaid oma kontole sobivat näidet. Alustame sõber Tomist.
+
+00:01:08.000 --> 00:01:15.000
+Juhendaja · Tom valib oma teenuse Yahoo Mail. Puuduvaid teenuseid vaatame järgmisena.
+
+00:01:15.000 --> 00:01:21.000
+Juhendaja · Tom vajab kaht asja. Täisaadress näitab Yahoole õiget postkasti.
+
+00:01:21.000 --> 00:01:28.000
+Juhendaja · Rakenduse parool annab Aetherile ligipääsu. Veebis logib Tom sisse nagu ikka.
+
+00:01:28.000 --> 00:01:35.000
+Juhendaja · Sisesta väljale Email address kogu aadress, ka osa pärast ätimärki.
+
+00:01:35.000 --> 00:01:42.000
+Juhendaja · Reply name on nimi, mida teised näevad. Tom kirjutab Tom Mercer.
+
+00:01:42.000 --> 00:01:49.000
+Juhendaja · Nimi on vaid silt. Selle muutmine ei vaheta postkasti.
+
+00:01:49.000 --> 00:01:57.000
+Juhendaja · Rakenduse parool annab postkastile ligipääsu. Vali Create app password.
+
+00:01:57.000 --> 00:02:05.000
+Juhendaja · Logi Yahoo lehele tavapäraselt sisse. Kinnita isik privaatselt.
+
+00:02:05.000 --> 00:02:12.000
+Juhendaja · Kui menüüd muutusid, otsi abist rakenduste paroole. Kontrolli kontot.
+
+00:02:12.000 --> 00:02:20.000
+Juhendaja · Leia Account Security alt External connections ja vali Create app password.
+
+00:02:20.000 --> 00:02:27.000
+Juhendaja · Pane nimeks Aether, et tunneksid selle ära. Vali Generate password. Hoia parool saladuses.
+
+00:02:27.000 --> 00:02:35.000
+Juhendaja · Kleebi Yahoo loodud parool väljale App password for Aether Current.
+
+00:02:35.000 --> 00:02:42.000
+Juhendaja · Otsusta oma arvutis, kas Windows võib seda mäletada. Vali Connect.
+
+00:02:42.000 --> 00:02:49.000
+Juhendaja · Connect on hall, sest isiklikud väljad on tühjad. Me ei ühendanud ekraanil Tomi kontot.
+
+00:02:49.000 --> 00:02:54.000
+Mina · Kas Mailo jaoks vajan teist aadressi?
+
+00:02:54.000 --> 00:02:59.000
+Juhendaja · Jäta oma aadress alles, Mina. Tagasi loendisse.
+
+00:02:59.000 --> 00:03:05.000
+Juhendaja · Puuduva teenuse korral vali Other provider / ISP.
+
+00:03:05.000 --> 00:03:13.000
+Juhendaja · Siin on Mina vorm. Ta vajab ka teenusepakkuja siseneva ja väljuva posti sätteid.
+
+00:03:13.000 --> 00:03:20.000
+Juhendaja · Kasuta täisaadressi ja nime, mida vastuse saajad näevad.
+
+00:03:20.000 --> 00:03:28.000
+Juhendaja · Email or app password tähendab, et teenusepakkuja määrab vajaliku parooli.
+
+00:03:28.000 --> 00:03:35.000
+Juhendaja · Mailos on rakenduste paroolid turvasätetes. Loomiseks on vaja kaheastmelist kinnitamist.
+
+00:03:35.000 --> 00:03:42.000
+Juhendaja · Mailo serveriandmed leiad veebiposti sätete sünkroonimise jaotisest.
+
+00:03:42.000 --> 00:03:49.000
+Juhendaja · Võrdle serverinimesid, porte ja turvasätteid teenusepakkuja uusimate juhistega.
+
+00:03:49.000 --> 00:03:57.000
+Juhendaja · IMAP võtab kirju vastu. Mina kasutab mail.mailo.com, port 993, SSL/TLS.
+
+00:03:57.000 --> 00:04:05.000
+Juhendaja · SMTP saadab kirju. Taas mail.mailo.com, seekord port 465 ja SSL/TLS.
+
+00:04:05.000 --> 00:04:12.000
+Mina · Ah, nimed kattuvad. Pean jälgima neid kaht väikest arvu.
+
+00:04:12.000 --> 00:04:20.000
+Juhendaja · Kontrolli mõlemat rida ja vali Connect. Aether testib mõlemat ühendust enne salvestust.
+
+00:04:20.000 --> 00:04:28.000
+Juhendaja · Jäid hätta? Milline nupp on hall ja kelle lehel oled?
+
+00:04:28.000 --> 00:04:36.000
+Juhendaja · Vaata Tomi vormi. Nimi on kirjas. Mis puudub?
+
+00:04:36.000 --> 00:04:44.000
+Juhendaja · Meiliaadress ja rakenduse parool on tühjad.
+
+00:04:44.000 --> 00:04:52.000
+Juhendaja · Mis siis, kui teenusepakkuja leht ei lase rakenduse parooli luua?
+
+00:04:52.000 --> 00:05:00.000
+Juhendaja · Kas saad seal kirju lugeda? Kui ei, lahenda esmalt see mure nendega.
+
+00:05:00.000 --> 00:05:08.000
+Juhendaja · Kui saad, otsi abist kolmandate osapoolte postirakendusi. See programm on üks neist.
+
+00:05:08.000 --> 00:05:16.000
+Juhendaja · Mõni nõuab rakenduse lubamist veebis. Teine annab eraldi parooli.
+
+00:05:16.000 --> 00:05:24.000
+Juhendaja · Kui valik puudub, vaata, kas nõutakse kaheastmelist kinnitamist ehk isiku lisakontrolli.
+
+00:05:24.000 --> 00:05:32.000
+Juhendaja · Uus konto? Küsi ooteaja kohta. Igal teenusel on oma reeglid.
+
+00:05:32.000 --> 00:05:40.000
+Juhendaja · Yahoo soovitab brauserit, millega oled mitu päeva sisse loginud.
+
+00:05:40.000 --> 00:05:48.000
+Juhendaja · Tööl või koolis peab kontohaldur ehk postirakendused lubama.
+
+00:05:48.000 --> 00:05:56.000
+Juhendaja · Küsiksin, kas võin kasutada aadressi teises rakenduses ja kuidas sisse logida.
+
+00:05:56.000 --> 00:06:04.000
+Juhendaja · Ütle, mis valik puudub. Hoia paroolid ja kinnituskoodid enda teada.
+
+00:06:04.000 --> 00:06:12.000
+Juhendaja · Pärast ühendamist palu sõbral kirjutada. Vasta ja kontrolli, kas vastus jõudis kohale.
+
+00:06:12.000 --> 00:06:20.000
+Juhendaja · Kui saabub vaid tema kiri, kontrolli väljuvat posti. Ära muuda sisenevat.
+
+00:06:20.000 --> 00:06:28.000
+Juhendaja · Kui saad ainult saata, võrdle siseneva posti sätteid teenusepakkuja juhistega.
+
+00:06:28.000 --> 00:06:35.600
+Juhendaja · Lisa konto samast menüüst Compose’i all. Postkasti vahetamiseks vali aadress.
+
+00:06:35.600 --> 00:06:42.000
+Juhendaja · Siin on Mina postkast. Leia Tomi kiri teemaga The Bandstand.
+
+00:06:42.000 --> 00:06:47.120
+Juhendaja · Mina tuli New Yorgist sõber Tomile Vancouveri saarele külla.
+
+00:06:47.120 --> 00:06:52.360
+Juhendaja · See on June, Tomi üheksa-aastane lapselaps. Ema tõi ta saali.
+
+00:06:52.360 --> 00:06:56.680
+Juhendaja · Ta harjutab Minaga pühapäevaseks kontserdiks. June mängib klaverit.
+
+00:06:56.680 --> 00:07:02.600
+Juhendaja · Tom leidis kodus klaveripingist postkaardi ja kirjutas sellest Minale.
+
+00:07:02.600 --> 00:07:06.380
+June · Kuule, vanaisa kirjutas sulle.
+
+00:07:06.380 --> 00:07:10.720
+June · „Kas skannin selle su albumi jaoks?” Oh, vanaisa.
+
+00:07:10.720 --> 00:07:14.730
+June · See kaart oli järjehoidjaks mu esimeses klaveriõpikus.
+
+00:07:14.730 --> 00:07:17.330
+Mina · Millal sa seda viimati avasid?
+
+00:07:17.330 --> 00:07:20.620
+June · Mu jalad ei ulatunud pedaalideni.
+
+00:07:20.620 --> 00:07:25.000
+Mina · Seal on väike punane lipp! Kas saadaksid mulle pildi?
+
+00:07:25.000 --> 00:07:31.000
+Juhendaja · Ava kiri lugemiseks. Siin on veel üks Tomi kiri proovist.
+
+00:07:31.000 --> 00:07:38.000
+Juhendaja · Esimene sinine nool paremal üleval vastab saatjale.
+
+00:07:38.000 --> 00:07:45.000
+Juhendaja · Enne saatmist kontrolli aadressi väljal To. Siia läheb see uues kirjas.
+
+00:07:45.000 --> 00:07:51.000
+Juhendaja · Tom näeb Yahoos Mina vastust. Jah, ainult pildipool.
+
+00:07:51.000 --> 00:07:57.000
+Mina · Jäta servad alles, eks? Mulle meeldivad kulunud nurgad.
+
+00:07:57.000 --> 00:08:01.160
+June · Mängin pühapäeval klaverit. Harjutame veel takti lugemist?
+
+00:08:01.160 --> 00:08:03.520
+Mina · Kui kaugele viimati jõudsin?
+
+00:08:03.520 --> 00:08:07.640
+June · Alustasin juba siis, kui sa enne lugemist hingasid.
+
+00:08:13.000 --> 00:08:19.000
+Juhendaja · Postis vali vasakult ülevalt Compose.
+
+00:08:19.000 --> 00:08:26.000
+Juhendaja · New message koondab aadressid, teema ja tekstivälja.
+
+00:08:26.000 --> 00:08:33.000
+Juhendaja · Kontrolli esmalt From. Mina alustab teemat sõnadega Bandstand rehearsal.
+
+00:08:33.000 --> 00:08:40.000
+Juhendaja · Kirjuta paar sõna. Mustand on kasulik ka ilma adressaadita.
+
+00:08:40.000 --> 00:08:46.000
+Juhendaja · Sulge pooleli kiri ristist paremal üleval.
+
+00:08:46.000 --> 00:08:52.000
+Juhendaja · Ava Drafts. Üks kiri ootab.
+
+00:08:52.000 --> 00:08:59.000
+Juhendaja · Vali taktilugemine teema järgi. Leia esimene kirjutatud rida.
+
+00:08:59.000 --> 00:09:06.000
+Juhendaja · Tekst on taas Compose’is. Saatmiseks puudub veel Tomi aadress.
+
+00:09:06.000 --> 00:09:13.000
+Juhendaja · Välja To lõpus avab mikrofon Audio emaili.
+
+00:09:13.000 --> 00:09:20.000
+Juhendaja · Näed kaamera otsepilti. Privaatsuse nimel katsime selle kinni.
+
+00:09:20.000 --> 00:09:27.000
+Juhendaja · Attach annab kümme sekundit. Valitud Stream audio annab minuti.
+
+00:09:27.000 --> 00:09:34.000
+Juhendaja · Voogedastusel peab BBS vastuvõtu ajal võrgus olema. Lühikeseks lugemiseks vali Attach.
+
+00:09:34.000 --> 00:09:42.000
+Juhendaja · Kui valmis, vajuta Record. Oota enne lugemist üks löök.
+
+00:09:42.000 --> 00:09:49.000
+Mina · Üks… kaks… kolm. Tore! Jõudsin kolmeni.
+
+00:09:49.000 --> 00:09:57.000
+Juhendaja · Kuula salvestist ja kontrolli To. Mina mustandis puudub ikka Tomi aadress.
+
+00:09:57.000 --> 00:10:05.000
+Juhendaja · See on veel mustand. Aetheris ega Yahoos pole helimanust kuulata.
+
+00:10:05.000 --> 00:10:11.000
+Mina · Oota. Meil on aknalaual publik.
+
+00:10:11.000 --> 00:10:18.000
+Juhendaja · Mikrofoni kõrval on kaamera. Ava sellega Video email.
+
+00:10:18.000 --> 00:10:24.000
+Juhendaja · Eelvaade on Recordi kohal. Nupu all on kaks saatmisviisi.
+
+00:10:24.000 --> 00:10:31.000
+Juhendaja · Attach lubab kirjale lisada kümnesekundilise klipi.
+
+00:10:31.000 --> 00:10:38.000
+Juhendaja · Valitud on Stream video. Minal on kuni kuuskümmend sekundit.
+
+00:10:38.000 --> 00:10:46.000
+Juhendaja · Loe allolevat teadet. BBS peab kirja saabudes võrgus olema.
+
+00:10:46.000 --> 00:10:52.000
+Juhendaja · Stseen on lavastatud. Vaata oksa Mina akna taga.
+
+00:10:52.000 --> 00:10:58.010
+[Tihane hüüab ja tõuseb lendu.]
+
+00:10:58.010 --> 00:11:00.080
+June · Kas ta kummardas?
+
+00:11:00.080 --> 00:11:04.000
+Mina · Jah. Ta annab hekis lisapala.
+
+00:11:07.000 --> 00:11:14.000
+Juhendaja · Peata salvestus ja vaata videot. Enne kinnitamist vali kaardi pilt.
+
+00:11:14.000 --> 00:11:21.000
+Juhendaja · Jälgime teist näidet Mina postkastini.
+
+00:11:21.000 --> 00:11:28.000
+Juhendaja · Tavaline MP4-manus. Leia kirja alt videopaan.
+
+00:11:28.000 --> 00:11:35.000
+Juhendaja · Tom on väljal To. Mina lisas end pimekoopia jaoks väljale Bcc.
+
+00:11:35.000 --> 00:11:41.000
+Juhendaja · Roheline paberlennuk saadab kirja. Kontrolli saaja postkasti.
+
+00:11:41.000 --> 00:11:48.000
+Juhendaja · Siin on Mina koopia. Leia kirja alt video pisipilt.
+
+00:11:48.000 --> 00:11:55.000
+Juhendaja · Klõpsa seda. Aether avab MP4 ja näitab tihase lendu.
+
+00:11:55.000 --> 00:12:03.000
+Juhendaja · Mina sai faili. Veebipostis otsi sama teema alt pleierit, allalaadimist või linki.
+
+00:12:03.000 --> 00:12:10.000
+Juhendaja · Manus mängib Aetheris. Yahoo ja voogedastus vajavad veel eraldi katset.
+
+00:12:10.000 --> 00:12:17.000
+Juhendaja · Nüüd pildipool. Mina saadab skanni Tomile ja jätab koopia.
+
+00:12:17.000 --> 00:12:23.000
+Juhendaja · Lisa tavaline fail kirjaklambriga To kõrval.
+
+00:12:23.000 --> 00:12:30.000
+Juhendaja · Kontrolli pisipilti ja failinime kirja all enne Send-nuppu.
+
+00:12:30.000 --> 00:12:37.000
+Juhendaja · Outbox näitab saatmist ootavat kaarti.
+
+00:12:37.000 --> 00:12:44.000
+Juhendaja · Pärast vaata kausta Sent. Kontrolli kausta ja teemat.
+
+00:12:44.000 --> 00:12:50.000
+Juhendaja · Saajana avab Mina koopia Aetheris.
+
+00:12:50.000 --> 00:12:57.000
+Juhendaja · Foto on kirjas ja pisipilt manuseribal.
+
+00:12:57.000 --> 00:13:01.440
+Juhendaja · Paremklõps pisipildil pakub eelvaadet, salvestust ja printimist.
+
+00:13:01.440 --> 00:13:03.160
+[Kaart täidab ekraani.]
+
+00:13:03.160 --> 00:13:04.000
+[Part prääksub.]
+
+00:13:04.000 --> 00:13:10.000
+Mina · See läheb albumisse pühapäevaste kavade kõrvale.
+
+00:13:10.000 --> 00:13:17.000
+Juhendaja · Raamatud all avavad teegi. Pildi saab saata ka salvestatud Echoga.
+
+00:13:17.000 --> 00:13:24.000
+Juhendaja · Alusta pildist ja pealkirjast. Nimetame kaardi Willowbank Park.
+
+00:13:24.000 --> 00:13:26.000
+Juhendaja · Siin on jaotised.
+
+00:13:26.000 --> 00:13:28.000
+[Ava Print, siis Documents.]
+
+00:13:28.000 --> 00:13:31.000
+[Liigu üles. Spiraal on „Create Echo“.]
+
+00:13:31.000 --> 00:13:38.000
+Juhendaja · Klõpsa mustandis kirjaklambri kõrval spiraali, et leida salvestatud kaart.
+
+00:13:38.000 --> 00:13:45.000
+Juhendaja · Vali aknas Attach Echo from Library vasakult kaust ja paremalt kaart.
+
+00:13:45.000 --> 00:13:52.000
+Juhendaja · Attach on hall, sest kaart on valimata. Enne saatmist kontrolli kausta ja kaarti.
+
+00:13:52.000 --> 00:13:59.000
+Juhendaja · Saabunud materjalid leiad teegis valikust Incoming Feeds, Email.
+
+00:13:59.000 --> 00:14:06.000
+Juhendaja · Vali kirja saanud konto. Leia saabumiskuupäev.
+
+00:14:06.000 --> 00:14:13.000
+Juhendaja · Märka nulli Mina aadressi kõrval. JPEG on postis, aga siin pole kaarti kuupäeva järgi liigitada.
+
+00:14:13.000 --> 00:14:20.000
+Juhendaja · Siin on mõlemad sihtkohad. Kaardi hoidmiseks otsi Move to permanent Library.
+
+00:14:20.000 --> 00:14:27.000
+Juhendaja · Mina tahab koopiat teeki Private Library. Public Library on jagamiseks.
+
+00:14:27.000 --> 00:14:34.000
+Juhendaja · Pärast teisaldamist ava sihtkaust ja kontrolli pilti. Originaal on postis alles.
+
+00:14:34.000 --> 00:14:38.680
+Mina · Kavadest rääkides… kus on selle pühapäeva oma?
+
+00:14:38.680 --> 00:14:42.020
+June · „Siin on pühapäeva kava.” Kus, vanaisa?
+
+00:14:42.020 --> 00:14:43.330
+Mina · Tead mis?
+
+00:14:43.330 --> 00:14:46.120
+Mina · Saada kaart, kuidas eelmiseni jõuda.
+
+00:14:54.000 --> 00:14:59.000
+[Peatükk 2 · Postkast korda]
+
+00:14:59.000 --> 00:15:05.000
+Juhendaja · Tagasi ümbriku kaudu. Nüüd teame, et kiri on kuskil siin.
+
+00:15:05.000 --> 00:15:12.000
+Juhendaja · Sama post. Piknik, proov ja postkaart on kolm eri kirja.
+
+00:15:12.000 --> 00:15:18.000
+Mina · Uurime, millal esimene valss algab.
+
+00:15:18.000 --> 00:15:25.000
+Juhendaja · Anname uudiskirjadele oma koha. Siin on seemnefirma tellimus.
+
+00:15:25.000 --> 00:15:31.000
+Juhendaja · Leia saatjarea paremast otsast sinine trellimärk.
+
+00:15:31.000 --> 00:15:38.000
+Juhendaja · Avaneb Edit hashtags. Saatjasilt koondab sama saatja kirjad.
+
+00:15:38.000 --> 00:15:45.000
+Juhendaja · Kirjuta vasakule üles Newsletters. Klõpsa nime kõrval Add.
+
+00:15:45.000 --> 00:15:52.000
+Juhendaja · Uus silt on paremal. Allanool tähendab Filed ehk arhiveeritud.
+
+00:15:52.000 --> 00:15:59.000
+Juhendaja · Ümbrik valib Inbox, nool Filed. Enne muutmist uuri, kes silti jagavad.
+
+00:15:59.000 --> 00:16:06.000
+Juhendaja · Ettevaatust punase prügikastiga. See võib mõjutada kõiki sildiga saatjaid.
+
+00:16:06.000 --> 00:16:12.000
+Juhendaja · Ava kirjade kohal arhiveerimismenüü. Vaatame järjekorras viit vaadet.
+
+00:16:12.000 --> 00:16:19.000
+Juhendaja · All Excluding Filed on igapäevavaade ilma arhiveeritud postita.
+
+00:16:19.000 --> 00:16:25.000
+Juhendaja · Filed näitab kõrvalepandud kirju.
+
+00:16:25.000 --> 00:16:32.000
+Juhendaja · Siin see on. Filed on valitud ja all on seemnefirma kiri.
+
+00:16:32.000 --> 00:16:38.000
+Juhendaja · Priority Filed on tühi. Uudiskiri on vaates Filed, aga mitte siin.
+
+00:16:38.000 --> 00:16:45.000
+Juhendaja · All Including Filed ühendab tavalise ja arhiveeritud posti.
+
+00:16:45.000 --> 00:16:53.000
+Juhendaja · All Including Priority Filed lisab tähtsa posti. Siin seda pole.
+
+00:16:53.000 --> 00:16:59.000
+Juhendaja · Üksiku sildi leiad altpoolt. Seal on Newsletters.
+
+00:16:59.000 --> 00:17:05.000
+Mina · Kas saan kogu orkestrile korraga kirjutada?
+
+00:17:05.000 --> 00:17:12.000
+Juhendaja · Lillad kujud trellimärgi kõrval avavad Mailing lists.
+
+00:17:12.000 --> 00:17:19.000
+Juhendaja · Anna loendile nimi, mille kirjutades ära tunned.
+
+00:17:19.000 --> 00:17:25.000
+Juhendaja · Siin Bandstand rehearsal. Klõpsa nime kõrval Add.
+
+00:17:25.000 --> 00:17:32.000
+Juhendaja · Vali keegi jaotisest Suggestions ja lisa paremnoolega.
+
+00:17:32.000 --> 00:17:39.000
+Juhendaja · Paremal on kaks inimest. Vasaknool eemaldab valitud liikme.
+
+00:17:39.000 --> 00:17:46.000
+Juhendaja · Klõpsa OK. Enne saatmist kontrolli Compose’is loendi aadresse.
+
+00:17:46.000 --> 00:17:49.320
+June · Oota. Kes mängib pikolot?
+
+00:17:49.320 --> 00:17:50.780
+Mina · Kelle ma unustasin?
+
+00:17:50.780 --> 00:17:54.540
+June · Mu väikese sõbra aknalaualt? Ta käis prooviesinemisel.
+
+00:17:54.540 --> 00:18:00.160
+Mina · Tema on teises loendis. Peamiselt kooritud päevalilleseemned.
+
+00:18:06.000 --> 00:18:13.000
+Juhendaja · Loend on saatmiseks. Vastused korrasta saatjasildiga.
+
+00:18:13.000 --> 00:18:20.000
+Juhendaja · Loo proovigrupile eraldi silt valikuga Filed. Ära muuda Newslettersit.
+
+00:18:20.000 --> 00:18:27.000
+Juhendaja · Ümbrik kuulub sellele saatjale. Enne tähtsuse muutmist kontrolli silti ja saatjate arvu.
+
+00:18:27.000 --> 00:18:34.000
+Juhendaja · Vaata tulemust vaates Priority Filed. Me ei muutnud grupi tähtsust.
+
+00:18:34.000 --> 00:18:41.000
+Juhendaja · Ühe kirja kustutamiseks kasuta rea punast prügikasti.
+
+00:18:41.000 --> 00:18:48.000
+Juhendaja · Vaata vasakult Trash. Tomi kirju vajame veel.
+
+00:18:48.000 --> 00:18:54.000
+Juhendaja · Postkasti ülaservas on kaks välja From.
+
+00:18:54.000 --> 00:19:01.000
+Juhendaja · Esimene tähistab kuupäeva. Määra perioodi algus ja lõpp.
+
+00:19:01.000 --> 00:19:08.000
+Juhendaja · All time laiendab perioodi. Jälgi kuupäevi saatja valimisel.
+
+00:19:08.000 --> 00:19:15.000
+Juhendaja · Teine From on saatja. Ava Anyone ja vali Tomi aadress.
+
+00:19:15.000 --> 00:19:22.000
+Juhendaja · Kolm Tomi kirja. Vasakul on Search Results alla joonitud ja All time märgitud.
+
+00:19:22.000 --> 00:19:29.000
+Juhendaja · Märgi Attachment. Jääb vaid Bandstand rehearsal koos kavaga.
+
+00:19:29.000 --> 00:19:36.000
+Juhendaja · Eemalda märge. Kõik kolm naasevad. Kirjuta Searchi kõrvale rehearsal.
+
+00:19:36.000 --> 00:19:43.000
+Juhendaja · Klõpsa Search. Üks kiri vaates Search Results. Originaali vaatamiseks klõpsa Inbox.
+
+00:19:43.000 --> 00:19:49.000
+Juhendaja · Siin on Bandstand rehearsal algses loendis. Pea teema meeles.
+
+00:19:49.000 --> 00:19:55.100
+Juhendaja · Mäletad kadunud kava? Klõpsa veebiviidete all kuldvõtit.
+
+00:19:55.100 --> 00:20:02.000
+Juhendaja · Märgi iga võimaliku aadressi all Received. Üks otsing hõlmab kõiki neid postkaste.
+
+00:20:02.000 --> 00:20:09.000
+Juhendaja · Jäta ainult Mina Received märgituks. Kirjuta väljale Must have bandstand.
+
+00:20:09.000 --> 00:20:15.000
+Juhendaja · Klõpsa all Search. Vaata arvu enne reegli muutmist.
+
+00:20:15.000 --> 00:20:22.000
+Juhendaja · Kolm tulemust. See on selle postkasti algarv.
+
+00:20:22.000 --> 00:20:29.000
+Juhendaja · Loe kolme teemat. bandstand, Bandstand postcard ja Bandstand rehearsal.
+
+00:20:29.000 --> 00:20:36.000
+Juhendaja · Jäta bandstand alles. Kirjuta keskele väljale May have picnic.
+
+00:20:36.000 --> 00:20:43.000
+Juhendaja · May have tähendab eelistust. Esmalt picnic-vasted, kuid kõik kolm bandstand-kirja jäävad.
+
+00:20:43.000 --> 00:20:50.000
+Juhendaja · Erinevuse nägemiseks asenda picnic sõnaga waltz ja klõpsa Search.
+
+00:20:50.000 --> 00:20:56.000
+Juhendaja · Proov tõuseb esimeseks. Nüüd tühjenda keskmine väli.
+
+00:20:56.000 --> 00:21:03.000
+Juhendaja · Kirjuta väljale Must not have waltz. Proov kaob, kaks ülejäänut jäävad.
+
+00:21:03.000 --> 00:21:09.000
+Juhendaja · Algusest alustamiseks vali Reset Filter. Kontrolli, et kolm välja oleksid tühjad.
+
+00:21:09.000 --> 00:21:15.000
+Mina · Orkester võib kava saada. Pliiatsimärkmed on ainult mulle.
+
+00:21:15.000 --> 00:21:22.000
+Juhendaja · Vali, kes seda näeb. Mina otsib koopiat teegist Private Library.
+
+00:21:22.000 --> 00:21:30.000
+Juhendaja · Suure faili puhul kontrolli, kes saab jagatud koopia avada. Katseta saaja ligipääsu eraldi.
+
+00:21:30.000 --> 00:21:37.000
+Juhendaja · Ava püsikoopia ja kontrolli terviklikkust enne vooüksuse eemaldamist.
+
+00:21:37.000 --> 00:21:44.000
+Juhendaja · Kontrolli originaali eraldi teenusepakkuja juures. Kohalik vaade ei näita, mis sinna jäi.
+
+00:21:44.000 --> 00:21:51.000
+Juhendaja · Mina jätab algse kaardi alles. Me ei jaganud ega kustutanud midagi.
+
+00:21:51.000 --> 00:21:58.000
+Juhendaja · Tagasi kirja Bandstand rehearsal juurde. Tom küsib esimese valsi ja heliproovi kohta.
+
+00:21:58.000 --> 00:22:05.000
+Juhendaja · Leia kirja alt dokument. Ava vaates Search Results valik Attachments.
+
+00:22:05.000 --> 00:22:13.000
+Juhendaja · Optiline märgituvastus ehk OCR muudab skannitud pildi sõnad tekstiks.
+
+00:22:13.000 --> 00:22:21.000
+Juhendaja · Võid otsida sõna „waltz”, kleepida teksti redaktorisse või tõlkida.
+
+00:22:21.000 --> 00:22:29.000
+Juhendaja · Ainult tekst on tavaliselt skannist palju väiksem.
+
+00:22:29.000 --> 00:22:36.000
+Juhendaja · Vali PDF teemaga Bandstand rehearsal. File name all on „(no file name)”.
+
+00:22:36.000 --> 00:22:43.000
+Juhendaja · Klõpsa View. Aether ei ava kohalikku PDF-i ja palub kontrollida allalaadimise lõppu.
+
+00:22:43.000 --> 00:22:50.000
+Juhendaja · Vaate Attachments allservas on teade, et manus pole kohapeal saadaval.
+
+00:22:50.000 --> 00:22:57.000
+Juhendaja · Create OCR on hall. Skanni avamata jääb esimese valsi aeg saladuseks.
+
+00:22:57.000 --> 00:22:59.320
+June · Mul on õnnesaapad jalas.
+
+00:22:59.320 --> 00:23:02.330
+Mina · Ma tean, millal su tulekut kuuleme.
+
+00:23:02.330 --> 00:23:06.000
+Mina · Kümme minutit enne saabaste saabumist.
+
+00:23:08.000 --> 00:23:15.000
+Juhendaja · Kustuta fraasireeglid. Võtame kaks kirja varasemast kaheksast.
+
+00:23:15.000 --> 00:23:21.000
+Juhendaja · Esimene kiri on juba valitud.
+
+00:23:21.000 --> 00:23:28.000
+Juhendaja · Kontrolli teemat. Sunday picnic räägib termosest ja tekist.
+
+00:23:28.000 --> 00:23:35.000
+Juhendaja · Lisa valikusse Bandstand rehearsal. Mõlemad read peavad olema sinised.
+
+00:23:35.000 --> 00:23:42.000
+Juhendaja · All on valitud kaks kaheksast. Kontrolli enne liitmist.
+
+00:23:42.000 --> 00:23:48.000
+Juhendaja · Klõpsa Combine now ja jälgi all olekut.
+
+00:23:48.000 --> 00:23:54.000
+Juhendaja · Saja protsendi juures saab olekuks PDF ready.
+
+00:23:54.000 --> 00:24:01.000
+Juhendaja · Vali Save combined PDF, vali kaust ja ava salvestatud dokument.
+
+00:24:01.000 --> 00:24:09.000
+Juhendaja · Esimene leht, Sunday picnic. Tomil on termos. Mina toob teki.
+
+00:24:09.000 --> 00:24:17.000
+Juhendaja · Teine leht, Bandstand rehearsal. Kirjas on küsimus. Kava on eraldi.
+
+00:24:17.000 --> 00:24:22.140
+June · „Luban seekord korvi võileibadele ruumi jätta.”
+
+00:24:22.140 --> 00:24:26.020
+June · Oh, vanaisa. Mullu jõime teed kaanest.
+
+00:24:26.020 --> 00:24:28.550
+Mina · Kaks tassi oleks tore.
+
+00:24:28.550 --> 00:24:32.470
+June · Oota. Kas ma pole seda kutset varem näinud?
+
+00:24:32.470 --> 00:24:37.340
+Mina · Pööra kaart ümber. Jah, mullu.
+
+00:24:37.340 --> 00:24:41.180
+Mina · Nüüd koos kolme peal. Valmis?
+
+00:24:41.180 --> 00:24:43.030
+Mina · Ja üks…
+
+00:24:43.030 --> 00:24:44.770
+[Tihane siristab enne kaht.]
+
+00:24:44.770 --> 00:24:46.630
+June · Ta jõudis ette!
+
+00:24:46.630 --> 00:24:49.440
+Mina · Peaaegu kaheni.
+
+00:24:54.000 --> 00:25:00.000
+[Willowbank Park]
+

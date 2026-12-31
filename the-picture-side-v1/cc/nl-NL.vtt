@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Gids · Waar is het programma voor het concert van zondag? Het is gemaild, maar naar welk adres?
+
+00:00:06.600 --> 00:00:13.900
+Gids · Samen met je partner en kinderen heb je Gmail, Yahoo, Hotmail en een adres van je provider.
+
+00:00:13.900 --> 00:00:19.700
+Gids · Klik onderaan de startpagina van Aether Current net na de vlinder op de blauwe envelop.
+
+00:00:19.700 --> 00:00:25.400
+Gids · Dit is je mailoverzicht. Eerst is het een grote lege kamer.
+
+00:00:25.400 --> 00:00:31.100
+Gids · Behoud je adressen. Koppel een voor een de accounts die je mag gebruiken.
+
+00:00:31.100 --> 00:00:36.900
+Gids · Zo zoek je in één keer in meerdere postvakken naar het programma. Kijk maar.
+
+00:00:36.900 --> 00:00:42.800
+Gids · De gekleurde snelkoppelingen openen websites. Zoek voor je eerste account het lege vak onder Compose.
+
+00:00:42.800 --> 00:00:48.600
+Gids · Klik rechts op het pijltje. Kies Add or reconnect email.
+
+00:00:48.600 --> 00:00:54.300
+Gids · Klik in het venster op Choose provider en zoek je maildienst.
+
+00:00:54.300 --> 00:01:01.100
+Gids · Staat die er niet bij, kies dan Other provider / ISP. Dat zien we zo met Mina.
+
+00:01:01.100 --> 00:01:08.000
+Gids · Volg alleen het voorbeeld voor jouw account. We beginnen met onze vriend Tom.
+
+00:01:08.000 --> 00:01:15.000
+Gids · Tom kiest zijn dienst Yahoo Mail. Ontbreekt die van jou, kijk dan straks verder.
+
+00:01:15.000 --> 00:01:21.000
+Gids · Tom heeft twee dingen nodig. Zijn hele adres vertelt Yahoo welk postvak hij bedoelt.
+
+00:01:21.000 --> 00:01:28.000
+Gids · Het appwachtwoord geeft Aether toegang. Voor de site houdt Tom zijn gewone Yahoo-login.
+
+00:01:28.000 --> 00:01:35.000
+Gids · Vul bij Email address het hele adres in, ook het deel na het apenstaartje.
+
+00:01:35.000 --> 00:01:42.000
+Gids · Bij Reply name staat de naam die anderen zien. Tom kiest Tom Mercer.
+
+00:01:42.000 --> 00:01:49.000
+Gids · Die naam is een etiket. Een andere naam opent geen ander postvak.
+
+00:01:49.000 --> 00:01:57.000
+Gids · Met een appwachtwoord krijgt Aether toegang. Kies Create app password.
+
+00:01:57.000 --> 00:02:05.000
+Gids · Meld je zoals gewoonlijk aan op de Yahoo-site. Bevestig je identiteit privé.
+
+00:02:05.000 --> 00:02:12.000
+Gids · Zijn de menu’s verplaatst, zoek dan in de hulp naar ‘appwachtwoorden’. Controleer het account.
+
+00:02:12.000 --> 00:02:20.000
+Gids · Zoek bij Account Security naar External connections. Kies Create app password.
+
+00:02:20.000 --> 00:02:27.000
+Gids · Noem de app ‘Aether’ om hem te herkennen. Kies Generate password. Houd het wachtwoord geheim.
+
+00:02:27.000 --> 00:02:35.000
+Gids · Plak het wachtwoord van Yahoo hier bij App password for Aether Current.
+
+00:02:35.000 --> 00:02:42.000
+Gids · Beslis op je eigen pc of Windows het mag onthouden. Kies Connect.
+
+00:02:42.000 --> 00:02:49.000
+Gids · Connect is grijs omdat privévelden leeg zijn. We hebben Toms account hier niet gekoppeld.
+
+00:02:49.000 --> 00:02:54.000
+Mina · Heb ik voor Mailo een ander adres nodig?
+
+00:02:54.000 --> 00:02:59.000
+Gids · Je kunt je adres houden, Mina. Terug naar de lijst.
+
+00:02:59.000 --> 00:03:05.000
+Gids · Kies voor een ontbrekende dienst Other provider / ISP.
+
+00:03:05.000 --> 00:03:13.000
+Gids · Dit is Mina’s formulier. Ook de instellingen voor inkomende en uitgaande post zijn nodig.
+
+00:03:13.000 --> 00:03:20.000
+Gids · Gebruik je hele adres en de naam die je bij antwoorden wilt tonen.
+
+00:03:20.000 --> 00:03:28.000
+Gids · Bij Email or app password bepaalt de provider welk wachtwoord de app nodig heeft.
+
+00:03:28.000 --> 00:03:35.000
+Gids · Bij Mailo staan appwachtwoorden onder Opties, Beveiliging. Aanmaken vereist tweestapsverificatie.
+
+00:03:35.000 --> 00:03:42.000
+Gids · Zoek in Mailo-webmail onder Opties naar Synchronisatie voor actuele servergegevens.
+
+00:03:42.000 --> 00:03:49.000
+Gids · Vergelijk servernamen, poorten en beveiliging met de laatste instructies van je provider.
+
+00:03:49.000 --> 00:03:57.000
+Gids · IMAP haalt post op. Mina gebruikt mail.mailo.com, poort 993, met SSL/TLS.
+
+00:03:57.000 --> 00:04:05.000
+Gids · SMTP verstuurt post. Ook hier mail.mailo.com, nu met poort 465 en SSL/TLS.
+
+00:04:05.000 --> 00:04:12.000
+Mina · O, de namen zijn gelijk. Op die twee getalletjes moet ik letten.
+
+00:04:12.000 --> 00:04:20.000
+Gids · Controleer beide regels en kies Connect. Aether test beide verbindingen vóór het opslaan.
+
+00:04:20.000 --> 00:04:28.000
+Gids · Loop je vast? Welke knop is grijs en op wiens pagina zit je?
+
+00:04:28.000 --> 00:04:36.000
+Gids · Kijk naar Toms formulier. Zijn naam staat er. Wat ontbreekt?
+
+00:04:36.000 --> 00:04:44.000
+Gids · Het mailadres en het appwachtwoord zijn nog leeg.
+
+00:04:44.000 --> 00:04:52.000
+Gids · Stel dat je op de site van je provider geen appwachtwoord kunt maken.
+
+00:04:52.000 --> 00:05:00.000
+Gids · Kun je daar mail lezen? Zo nee, los dat eerst met hen op.
+
+00:05:00.000 --> 00:05:08.000
+Gids · Zo ja, zoek in de hulp naar ‘mailapps van derden’. Dat zijn programma’s zoals dit.
+
+00:05:08.000 --> 00:05:16.000
+Gids · Soms moet je de app op de site goedkeuren. Andere providers geven een apart wachtwoord.
+
+00:05:16.000 --> 00:05:24.000
+Gids · Ontbreekt de optie, kijk dan of tweestapsverificatie verplicht is. Dat is een extra identiteitscontrole.
+
+00:05:24.000 --> 00:05:32.000
+Gids · Nieuw account? Vraag of er een wachttijd is. Iedere provider heeft eigen regels.
+
+00:05:32.000 --> 00:05:40.000
+Gids · Yahoo raadt een browser aan waarin je al enkele dagen inlogt.
+
+00:05:40.000 --> 00:05:48.000
+Gids · Op werk of school moet de beheerder misschien eerst mailapps toestaan.
+
+00:05:48.000 --> 00:05:56.000
+Gids · Ik zou vragen of ik mijn adres met een andere app mag gebruiken en hoe ik dan inlog.
+
+00:05:56.000 --> 00:06:04.000
+Gids · Vertel welke optie ontbreekt. Houd wachtwoorden en controlecodes voor jezelf.
+
+00:06:04.000 --> 00:06:12.000
+Gids · Vraag na het koppelen een vriend je te mailen. Antwoord en vraag of het aankwam.
+
+00:06:12.000 --> 00:06:20.000
+Gids · Komt alleen zijn brief aan, controleer dan de uitgaande instellingen. Laat de inkomende met rust.
+
+00:06:20.000 --> 00:06:28.000
+Gids · Kun je alleen verzenden, vergelijk dan de inkomende instellingen met de instructies.
+
+00:06:28.000 --> 00:06:35.600
+Gids · Voeg onder Compose nog een account toe. Kies een adres om van postvak te wisselen.
+
+00:06:35.600 --> 00:06:42.000
+Gids · Dit is Mina’s postvak. Zoek Toms mail met als onderwerp The Bandstand.
+
+00:06:42.000 --> 00:06:47.120
+Gids · Mina is uit New York op bezoek bij haar vriend Tom op Vancouver Island.
+
+00:06:47.120 --> 00:06:52.360
+Gids · Dit is June, Toms kleindochter van negen. Haar moeder bracht haar naar de zaal.
+
+00:06:52.360 --> 00:06:56.680
+Gids · Ze repeteert met Mina voor het concert van zondag. June speelt piano.
+
+00:06:56.680 --> 00:07:02.600
+Gids · Thuis vond Tom in de pianokruk een ansichtkaart. Hij mailde Mina erover.
+
+00:07:02.600 --> 00:07:06.380
+June · O, luister eens. Opa heeft je gemaild.
+
+00:07:06.380 --> 00:07:10.720
+June · ‘Zal ik hem scannen voor je album?’ Ach, opa.
+
+00:07:10.720 --> 00:07:14.730
+June · Die kaart was mijn bladwijzer in mijn allereerste pianoboek.
+
+00:07:14.730 --> 00:07:17.330
+Mina · Wanneer heb je dat boek voor het laatst geopend?
+
+00:07:17.330 --> 00:07:20.620
+June · Ik kon niet bij de pedalen.
+
+00:07:20.620 --> 00:07:25.000
+Mina · Daar is het rode vlaggetje! Wil je me het plaatje sturen?
+
+00:07:25.000 --> 00:07:31.000
+Gids · Open een bericht om het te lezen. Hier is nog een brief van Tom over de repetitie.
+
+00:07:31.000 --> 00:07:38.000
+Gids · Met de eerste blauwe pijl rechtsboven antwoord je de afzender.
+
+00:07:38.000 --> 00:07:45.000
+Gids · Controleer voor verzending het adres bij To. Hier komt het in een nieuwe mail.
+
+00:07:45.000 --> 00:07:51.000
+Gids · Tom ziet Mina’s antwoord in Yahoo. Ja, alleen de kant met het plaatje.
+
+00:07:51.000 --> 00:07:57.000
+Mina · Laat de randen eraan, hè? Ik hou van die afgesleten hoekjes.
+
+00:07:57.000 --> 00:08:01.160
+June · Zondag speel ik piano. Zullen we het aftellen nog eens oefenen?
+
+00:08:01.160 --> 00:08:03.520
+Mina · Hoe ver kwam ik de vorige keer?
+
+00:08:03.520 --> 00:08:07.640
+June · Ik viel al in toen je ademhaalde om te beginnen.
+
+00:08:13.000 --> 00:08:19.000
+Gids · Kies in Mail linksboven Compose.
+
+00:08:19.000 --> 00:08:26.000
+Gids · New message toont adressen, onderwerp en tekstveld bij elkaar.
+
+00:08:26.000 --> 00:08:33.000
+Gids · Controleer eerst From. Mina begint het onderwerp met Bandstand rehearsal.
+
+00:08:33.000 --> 00:08:40.000
+Gids · Schrijf een paar woorden. Een concept is ook handig zonder ontvanger.
+
+00:08:40.000 --> 00:08:46.000
+Gids · Sluit dit halve briefje met het kruisje rechtsboven.
+
+00:08:46.000 --> 00:08:52.000
+Gids · Open Drafts. Eén bericht wacht.
+
+00:08:52.000 --> 00:08:59.000
+Gids · Kies het aftellen aan de hand van het onderwerp. Zoek je eerste regel.
+
+00:08:59.000 --> 00:09:06.000
+Gids · Het briefje staat weer in Compose. Voor verzending ontbreekt Toms adres nog.
+
+00:09:06.000 --> 00:09:13.000
+Gids · Het microfoontje achter To opent Audio email.
+
+00:09:13.000 --> 00:09:20.000
+Gids · Je ziet live camerabeeld. We hebben het afgedekt voor de privacy.
+
+00:09:20.000 --> 00:09:27.000
+Gids · Attach geeft tien seconden. Hier is Stream audio gekozen, goed voor een minuut.
+
+00:09:27.000 --> 00:09:34.000
+Gids · Bij streaming moet je BBS bij ontvangst online zijn. Kies voor kort aftellen Attach.
+
+00:09:34.000 --> 00:09:42.000
+Gids · Druk op Record als je klaar bent. Wacht een tel voordat je begint.
+
+00:09:42.000 --> 00:09:49.000
+Mina · Eén… twee… drie. Heerlijk! Ik kwam helemaal tot drie.
+
+00:09:49.000 --> 00:09:57.000
+Gids · Luister terug en controleer To voor je verstuurt. Toms adres ontbreekt nog in Mina’s concept.
+
+00:09:57.000 --> 00:10:05.000
+Gids · Dit is nog een concept. Er is geen geluidsbijlage om in Aether of Yahoo af te spelen.
+
+00:10:05.000 --> 00:10:11.000
+Mina · Wacht even. We hebben publiek op de vensterbank.
+
+00:10:11.000 --> 00:10:18.000
+Gids · Naast de microfoon staat de camera. Klik erop voor Video email.
+
+00:10:18.000 --> 00:10:24.000
+Gids · Het voorbeeld staat boven Record. Daaronder staan de twee verzendopties.
+
+00:10:24.000 --> 00:10:31.000
+Gids · Met Attach voeg je een filmpje van maximaal tien seconden toe.
+
+00:10:31.000 --> 00:10:38.000
+Gids · Hier is Stream video gekozen. Mina heeft tot zestig seconden.
+
+00:10:38.000 --> 00:10:46.000
+Gids · Lees de melding. Je BBS moet online zijn als de ander de mail krijgt.
+
+00:10:46.000 --> 00:10:52.000
+Gids · Het beeld is in scène gezet. Kijk naar de tak voor Mina’s raam.
+
+00:10:52.000 --> 00:10:58.010
+[Een mees roept en vliegt weg.]
+
+00:10:58.010 --> 00:11:00.080
+June · Maakte hij nou een buiging?
+
+00:11:00.080 --> 00:11:04.000
+Mina · Ja. De toegift doet hij in de heg.
+
+00:11:07.000 --> 00:11:14.000
+Gids · Stop je opname en kijk terug. Kies voor bevestiging het plaatje voor de kaart.
+
+00:11:14.000 --> 00:11:21.000
+Gids · Nu volgen we een ander voorbeeld tot in Mina’s postvak.
+
+00:11:21.000 --> 00:11:28.000
+Gids · Een gewone MP4-bijlage. Zoek het videovak onder de mail.
+
+00:11:28.000 --> 00:11:35.000
+Gids · Tom staat bij To. Mina heeft zichzelf bij Bcc gezet voor een kopie.
+
+00:11:35.000 --> 00:11:41.000
+Gids · Het groene papieren vliegtuigje verstuurt de mail. Kijk nu bij de ontvanger.
+
+00:11:41.000 --> 00:11:48.000
+Gids · Dit is Mina’s kopie. Zoek het kleine videobeeld onder de mail.
+
+00:11:48.000 --> 00:11:55.000
+Gids · Klik erop. Aether opent de MP4 en toont de vlucht van de mees.
+
+00:11:55.000 --> 00:12:03.000
+Gids · Mina kreeg een bestand. Zoek in webmail bij hetzelfde onderwerp een speler, download of link.
+
+00:12:03.000 --> 00:12:10.000
+Gids · De bijlage speelt in Aether. Yahoo en streaming moeten nog apart getest worden.
+
+00:12:10.000 --> 00:12:17.000
+Gids · Nu de beeldzijde. Mina stuurt Tom de scan en houdt een kopie.
+
+00:12:17.000 --> 00:12:23.000
+Gids · Met de paperclip bij To voeg je een gewoon bestand toe.
+
+00:12:23.000 --> 00:12:30.000
+Gids · Controleer het voorbeeld en de bestandsnaam onder de brief voor je op Send klikt.
+
+00:12:30.000 --> 00:12:37.000
+Gids · In Outbox wacht de kaart op verzending.
+
+00:12:37.000 --> 00:12:44.000
+Gids · Kijk daarna in Sent. Controleer de map en het onderwerp.
+
+00:12:44.000 --> 00:12:50.000
+Gids · Bij ontvangst opent Mina haar kopie in Aether.
+
+00:12:50.000 --> 00:12:57.000
+Gids · Je ziet de foto in de brief en een miniatuur in de bijlagenbalk.
+
+00:12:57.000 --> 00:13:01.440
+Gids · Rechtsklik op de miniatuur voor bekijken, opslaan of afdrukken.
+
+00:13:01.440 --> 00:13:03.160
+[De kaart vult het scherm.]
+
+00:13:03.160 --> 00:13:04.000
+[Een eend kwaakt.]
+
+00:13:04.000 --> 00:13:10.000
+Mina · Die komt in mijn album, naast de zondagsprogramma’s.
+
+00:13:10.000 --> 00:13:17.000
+Gids · De boeken onderaan openen de bibliotheek. Ook met een bewaarde Echo kun je beelden versturen.
+
+00:13:17.000 --> 00:13:24.000
+Gids · Begin met een beeld en een titel. We noemen de kaart Willowbank Park.
+
+00:13:24.000 --> 00:13:26.000
+Gids · Hier staan de categorieën.
+
+00:13:26.000 --> 00:13:28.000
+[Open Print en dan Documents.]
+
+00:13:28.000 --> 00:13:31.000
+[Ga naar boven. De spiraal is ‘Create Echo’.]
+
+00:13:31.000 --> 00:13:38.000
+Gids · Klik in het concept naast de paperclip op de spiraal voor een bewaarde kaart.
+
+00:13:38.000 --> 00:13:45.000
+Gids · Kies in Attach Echo from Library links de map en rechts een kaart.
+
+00:13:45.000 --> 00:13:52.000
+Gids · Attach is grijs zonder geselecteerde kaart. Controleer map en kaart voor verzending.
+
+00:13:52.000 --> 00:13:59.000
+Gids · Ga voor inkomend materiaal in de bibliotheek naar Incoming Feeds en kies Email.
+
+00:13:59.000 --> 00:14:06.000
+Gids · Kies het ontvangende account en zoek de ontvangstdatum.
+
+00:14:06.000 --> 00:14:13.000
+Gids · Let op de nul naast Mina’s adres. Haar JPEG zit in Mail, maar hier is geen kaart op datum te bergen.
+
+00:14:13.000 --> 00:14:20.000
+Gids · Hier staan beide bestemmingen. Zoek Move to permanent Library om een kaart te bewaren.
+
+00:14:20.000 --> 00:14:27.000
+Gids · Mina wil haar kopie in Private Library. Public Library is om te delen.
+
+00:14:27.000 --> 00:14:34.000
+Gids · Open na het verplaatsen de doelmap en controleer het beeld. Het origineel blijft in Mail.
+
+00:14:34.000 --> 00:14:38.680
+Mina · Over programma’s gesproken… waar is dat van zondag?
+
+00:14:38.680 --> 00:14:42.020
+June · ‘Hier is het programma voor zondag.’ Waar dan, opa?
+
+00:14:42.020 --> 00:14:43.330
+Mina · Weet je wat?
+
+00:14:43.330 --> 00:14:46.120
+Mina · Stuur me een plattegrond naar het vorige.
+
+00:14:54.000 --> 00:14:59.000
+[Hoofdstuk 2 · Je postvak ordenen]
+
+00:14:59.000 --> 00:15:05.000
+Gids · Terug via de envelop. We weten nu dat de brief ergens hier is.
+
+00:15:05.000 --> 00:15:12.000
+Gids · Dezelfde post. De picknick, de repetitie en de kaart zijn drie aparte berichten.
+
+00:15:12.000 --> 00:15:18.000
+Mina · Laten we uitzoeken wanneer de eerste wals begint.
+
+00:15:18.000 --> 00:15:25.000
+Gids · Geef nieuwsbrieven een eigen plek. Hier is een abonnement van een zaadhandel.
+
+00:15:25.000 --> 00:15:31.000
+Gids · Zoek rechts op de afzenderregel het blauwe hekje.
+
+00:15:31.000 --> 00:15:38.000
+Gids · Edit hashtags opent. Een label houdt mail van één afzender bij elkaar.
+
+00:15:38.000 --> 00:15:45.000
+Gids · Typ linksboven Newsletters. Klik naast de naam op Add.
+
+00:15:45.000 --> 00:15:52.000
+Gids · Rechts staat het nieuwe label. De pijl omlaag betekent Filed, opgeborgen.
+
+00:15:52.000 --> 00:15:59.000
+Gids · De envelop kiest Inbox, de pijl Filed. Kijk vóór wijzigingen wie het label delen.
+
+00:15:59.000 --> 00:16:06.000
+Gids · Pas op met de rode prullenbak. Die kan alle afzenders met dit label raken.
+
+00:16:06.000 --> 00:16:12.000
+Gids · Open boven de berichten het opbergmenu. We lopen de vijf weergaven langs.
+
+00:16:12.000 --> 00:16:19.000
+Gids · All Excluding Filed is voor dagelijks gebruik zonder opgeborgen post.
+
+00:16:19.000 --> 00:16:25.000
+Gids · In Filed vind je de apart gelegde post.
+
+00:16:25.000 --> 00:16:32.000
+Gids · Daar is hij. Filed is gekozen en eronder staat de nieuwsbrief.
+
+00:16:32.000 --> 00:16:38.000
+Gids · Priority Filed is leeg. De nieuwsbrief staat in Filed, maar niet hier.
+
+00:16:38.000 --> 00:16:45.000
+Gids · All Including Filed toont gewone en opgeborgen post samen.
+
+00:16:45.000 --> 00:16:53.000
+Gids · All Including Priority Filed voegt prioriteitspost toe. In dit postvak is die er niet.
+
+00:16:53.000 --> 00:16:59.000
+Gids · Voor één label kijk je wat lager. Daar staat Newsletters.
+
+00:16:59.000 --> 00:17:05.000
+Mina · Kan ik de hele band tegelijk schrijven?
+
+00:17:05.000 --> 00:17:12.000
+Gids · De paarse figuren bij het hekje openen Mailing lists.
+
+00:17:12.000 --> 00:17:19.000
+Gids · Geef de lijst een naam die je bij het schrijven herkent.
+
+00:17:19.000 --> 00:17:25.000
+Gids · Hier Bandstand rehearsal. Klik naast de naam op Add.
+
+00:17:25.000 --> 00:17:32.000
+Gids · Kies iemand onder Suggestions. De pijl naar rechts voegt die toe.
+
+00:17:32.000 --> 00:17:39.000
+Gids · Rechts staan nu twee mensen. De linkerpijl verwijdert een gekozen lid.
+
+00:17:39.000 --> 00:17:46.000
+Gids · Klik op OK. Controleer in Compose voor verzending de adressen van de lijst.
+
+00:17:46.000 --> 00:17:49.320
+June · Ho eens. Wie speelt er piccolo?
+
+00:17:49.320 --> 00:17:50.780
+Mina · Wie ben ik vergeten?
+
+00:17:50.780 --> 00:17:54.540
+June · Mijn vriendje van de vensterbank? Hij deed auditie.
+
+00:17:54.540 --> 00:18:00.160
+Mina · O, die staat op een andere lijst. Vooral gepelde zonnebloempitten.
+
+00:18:06.000 --> 00:18:13.000
+Gids · Een verzendlijst is voor uitgaande post. Orden antwoorden met een afzenderlabel.
+
+00:18:13.000 --> 00:18:20.000
+Gids · Geef de repetitiegroep een eigen label met Filed. Laat Newsletters zoals het is.
+
+00:18:20.000 --> 00:18:27.000
+Gids · De envelop hoort bij deze afzender. Controleer label en aantal afzenders vóór je de prioriteit wijzigt.
+
+00:18:27.000 --> 00:18:34.000
+Gids · Kijk in Priority Filed. We hebben de prioriteit van de groep niet veranderd.
+
+00:18:34.000 --> 00:18:41.000
+Gids · Gooi één bericht weg met de rode prullenbak op zijn regel.
+
+00:18:41.000 --> 00:18:48.000
+Gids · Kijk links in Trash. Toms brieven hebben we nog nodig.
+
+00:18:48.000 --> 00:18:54.000
+Gids · Boven in het postvak staat twee keer From.
+
+00:18:54.000 --> 00:19:01.000
+Gids · Het eerste is een datum. Kies begin en einde van de periode.
+
+00:19:01.000 --> 00:19:08.000
+Gids · All time verruimt de periode. Let bij de afzenderkeuze op de datums.
+
+00:19:08.000 --> 00:19:15.000
+Gids · Het tweede From is de afzender. Open Anyone en kies Toms adres.
+
+00:19:15.000 --> 00:19:22.000
+Gids · Drie brieven van Tom. Links is Search Results onderstreept en All time aangevinkt.
+
+00:19:22.000 --> 00:19:29.000
+Gids · Vink Attachment aan. Alleen Bandstand rehearsal blijft, die met het programma.
+
+00:19:29.000 --> 00:19:36.000
+Gids · Vink het uit. Alle drie zijn terug. Typ rehearsal naast Search.
+
+00:19:36.000 --> 00:19:43.000
+Gids · Klik op Search. Eén brief in Search Results. Klik op Inbox voor het origineel.
+
+00:19:43.000 --> 00:19:49.000
+Gids · Hier staat Bandstand rehearsal in de oorspronkelijke lijst. Onthoud het onderwerp.
+
+00:19:49.000 --> 00:19:55.100
+Gids · Weet je nog, dat programma? Klik op de gouden sleutel onder de weblinks.
+
+00:19:55.100 --> 00:20:02.000
+Gids · Vink bij elk mogelijk adres Received aan. Eén zoekopdracht doorzoekt al die postvakken.
+
+00:20:02.000 --> 00:20:09.000
+Gids · Laat alleen Mina’s Received aan. Typ bandstand in Must have.
+
+00:20:09.000 --> 00:20:15.000
+Gids · Klik onderaan op Search. Kijk naar het aantal voor je de regel wijzigt.
+
+00:20:15.000 --> 00:20:22.000
+Gids · Drie resultaten. Dat is ons beginaantal voor dit postvak.
+
+00:20:22.000 --> 00:20:29.000
+Gids · Lees de drie onderwerpen. bandstand, Bandstand postcard en Bandstand rehearsal.
+
+00:20:29.000 --> 00:20:36.000
+Gids · Laat bandstand staan. Typ in het midden bij May have het woord picnic.
+
+00:20:36.000 --> 00:20:43.000
+Gids · May have geeft voorkeur. Treffer met picnic eerst, maar alle drie met bandstand blijven.
+
+00:20:43.000 --> 00:20:50.000
+Gids · Vervang picnic door waltz en klik op Search om het verschil te zien.
+
+00:20:50.000 --> 00:20:56.000
+Gids · De repetitie staat bovenaan. Wis nu het middelste vak.
+
+00:20:56.000 --> 00:21:03.000
+Gids · Zet waltz in Must not have. De repetitie valt weg en de andere twee blijven.
+
+00:21:03.000 --> 00:21:09.000
+Gids · Kies Reset Filter om opnieuw te beginnen. Controleer of alle drie vakken leeg zijn.
+
+00:21:09.000 --> 00:21:15.000
+Mina · De band mag het programma hebben. Mijn potloodkrabbels zijn voor mij.
+
+00:21:15.000 --> 00:21:22.000
+Gids · Kies wie het mag zien. Mina zoekt haar kopie in Private Library.
+
+00:21:22.000 --> 00:21:30.000
+Gids · Controleer bij grote bestanden wie de gedeelde kopie kan openen. Test de ontvanger apart.
+
+00:21:30.000 --> 00:21:37.000
+Gids · Open de vaste kopie en controleer of die compleet is voor je iets uit de feed haalt.
+
+00:21:37.000 --> 00:21:44.000
+Gids · Controleer het origineel apart bij de provider. Lokaal zie je niet wat daar blijft.
+
+00:21:44.000 --> 00:21:51.000
+Gids · Mina bewaart de originele kaart. We hebben niets gedeeld of verwijderd.
+
+00:21:51.000 --> 00:21:58.000
+Gids · Terug naar Bandstand rehearsal. Tom vraagt naar de eerste wals en de soundcheck.
+
+00:21:58.000 --> 00:22:05.000
+Gids · Zoek het document onder de brief. Open in Search Results de Attachments.
+
+00:22:05.000 --> 00:22:13.000
+Gids · Optische tekenherkenning, OCR, maakt van woorden in een scan tekst.
+
+00:22:13.000 --> 00:22:21.000
+Gids · Zoek op ‘waltz’, plak de tekst in een editor of vertaal hem.
+
+00:22:21.000 --> 00:22:29.000
+Gids · Alleen de tekst opslaan geeft meestal een veel kleiner bestand.
+
+00:22:29.000 --> 00:22:36.000
+Gids · Kies de pdf bij Bandstand rehearsal. Onder File name staat ‘(no file name)’.
+
+00:22:36.000 --> 00:22:43.000
+Gids · Klik op View. Aether kan de lokale pdf niet openen en vraagt of de download klaar is.
+
+00:22:43.000 --> 00:22:50.000
+Gids · In Attachments staat onderaan dat de bijlage lokaal niet beschikbaar is.
+
+00:22:50.000 --> 00:22:57.000
+Gids · Create OCR is grijs. Zolang de scan niet opent, blijft de begintijd van de wals een raadsel.
+
+00:22:57.000 --> 00:22:59.320
+June · Ik draag mijn gelukslaarzen.
+
+00:22:59.320 --> 00:23:02.330
+Mina · Ik weet wel wanneer we je horen aankomen.
+
+00:23:02.330 --> 00:23:06.000
+Mina · Een minuut of tien vóór die laarzen hier zijn.
+
+00:23:08.000 --> 00:23:15.000
+Gids · Wis de tekstregels. We gebruiken twee brieven uit een eerdere reeks van acht.
+
+00:23:15.000 --> 00:23:21.000
+Gids · De eerste is al gekozen.
+
+00:23:21.000 --> 00:23:28.000
+Gids · Controleer het onderwerp. Sunday picnic gaat over de thermoskan en de deken.
+
+00:23:28.000 --> 00:23:35.000
+Gids · Selecteer ook Bandstand rehearsal. Beide regels moeten blauw blijven.
+
+00:23:35.000 --> 00:23:42.000
+Gids · Onderaan staat twee van acht gekozen. Controleer dat voor het samenvoegen.
+
+00:23:42.000 --> 00:23:48.000
+Gids · Klik op Combine now en let op de status onderaan.
+
+00:23:48.000 --> 00:23:54.000
+Gids · Bij honderd procent wordt het PDF ready.
+
+00:23:54.000 --> 00:24:01.000
+Gids · Kies Save combined PDF, kies een map en open het opgeslagen document.
+
+00:24:01.000 --> 00:24:09.000
+Gids · Blad één, Sunday picnic. Tom heeft de kan. Mina neemt de deken mee.
+
+00:24:09.000 --> 00:24:17.000
+Gids · Blad twee, Bandstand rehearsal. De brief stelt een vraag. Het programma is apart.
+
+00:24:17.000 --> 00:24:22.140
+June · ‘Ik beloof deze keer ruimte in de mand te laten voor de broodjes.’
+
+00:24:22.140 --> 00:24:26.020
+June · Ach, opa. Vorig jaar dronken we thee uit het deksel.
+
+00:24:26.020 --> 00:24:28.550
+Mina · Twee kopjes zou mooi zijn.
+
+00:24:28.550 --> 00:24:32.470
+June · Wacht eens. Heb ik die uitnodiging niet eerder gezien?
+
+00:24:32.470 --> 00:24:37.340
+Mina · Draai de kaart om. Ja, vorig jaar.
+
+00:24:37.340 --> 00:24:41.180
+Mina · Nu samen op drie. Klaar?
+
+00:24:41.180 --> 00:24:43.030
+Mina · En één…
+
+00:24:43.030 --> 00:24:44.770
+[De mees tjilpt vóór ‘twee’.]
+
+00:24:44.770 --> 00:24:46.630
+June · Hij was me voor!
+
+00:24:46.630 --> 00:24:49.440
+Mina · Bijna tot twee.
+
+00:24:54.000 --> 00:25:00.000
+[Willowbank Park]
+

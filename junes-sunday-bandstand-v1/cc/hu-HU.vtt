@@ -1,0 +1,494 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.720
+Kalauz · Régen úgy lehetett elérni egy elektronikus hirdetőtáblát,
+
+00:00:03.720 --> 00:00:07.360
+Kalauz · hogy telefonon felhívtál egy másik számítógépet.
+
+00:00:07.360 --> 00:00:12.800
+[Egy modem betárcsáz.]
+
+00:00:12.800 --> 00:00:14.240
+June · Elromlott?
+
+00:00:14.240 --> 00:00:17.200
+Mina · Nem, drágám. Épp kapcsolódik.
+
+00:00:17.200 --> 00:00:18.520
+June · Fáj neki?
+
+00:00:18.520 --> 00:00:22.760
+Mina · Csak ha valaki lent felveszi a telefont.
+
+00:00:22.760 --> 00:00:24.800
+June · Meghallgathatjuk még egyszer?
+
+00:00:24.800 --> 00:00:25.920
+Mina · Miért?
+
+00:00:25.920 --> 00:00:28.000
+June · Szerintem veszekednek.
+
+00:00:28.000 --> 00:00:30.600
+[A modemek újra próbálkoznak.]
+
+00:00:30.760 --> 00:00:34.640
+Kalauz · Innen a név. BBS.
+
+00:00:34.640 --> 00:00:37.000
+Kalauz · Bulletin Board System, azaz elektronikus hirdetőtábla.
+
+00:00:37.000 --> 00:00:42.120
+Kalauz · Ma az Aether BBS-e a saját gépeden futó webszerver.
+
+00:00:42.120 --> 00:00:45.960
+Kalauz · Amíg a géped be van kapcsolva és a táblád online van,
+
+00:00:45.960 --> 00:00:48.800
+Kalauz · a barátaid böngészőből meglátogathatják.
+
+00:00:48.800 --> 00:00:52.320
+Mina · Vacsora után bekapcsoljuk a miénket?
+
+00:00:52.320 --> 00:00:54.800
+June · A hangot megtarthatjuk?
+
+00:00:55.020 --> 00:01:00.240
+Tom · Ő az unokám. Családi árat kapok. Két keksz meg egy szék.
+
+00:01:00.820 --> 00:01:06.840
+Kalauz · Ő Tom. Az unokájának, June-nak segít feltenni az első koncertjét a netre.
+
+00:01:07.420 --> 00:01:13.640
+Kalauz · Kattints alul a piros rajzszögre. Ez a BBS szerkesztője.
+
+00:01:14.220 --> 00:01:20.240
+Kalauz · A bal oldali lista, az alatta lévő eszközök és a cellakeretek neked szólnak.
+
+00:01:20.820 --> 00:01:26.340
+Kalauz · A látogatók mindebből semmit sem látnak. Nézzük meg a különbséget a diavetítésen.
+
+00:01:26.920 --> 00:01:32.840
+Kalauz · Kattints a nevére. Jobbra látod, hová kerül a cím és a képek.
+
+00:01:33.420 --> 00:01:39.640
+Tom · Látod az oldal melletti kis szemet? Kattints rá! Na, ezt kerestem.
+
+00:01:40.320 --> 00:01:45.740
+Kalauz · Kattints ismét ugyanarra a gombra, és visszakapod a szerkesztőeszközöket.
+
+00:01:46.320 --> 00:01:52.240
+Kalauz · Alattuk a nagy zöld gomb a kifelé mutató nyíllal a View site.
+
+00:01:52.820 --> 00:01:58.640
+Kalauz · Ez nyitja a bejárati ajtót. Először az aranycsillagos oldalt látják.
+
+00:01:59.220 --> 00:02:04.440
+Kalauz · Ismét kattints a rajzszögre. Visszaértünk a munkaasztalhoz. Készítsünk egy oldalt!
+
+00:02:04.950 --> 00:02:09.900
+Kalauz · A BBS-ben nyisd meg a Site settings részt. Adj címet a webhelynek,
+
+00:02:10.050 --> 00:02:14.850
+Kalauz · válassz megjelenítési nevet, írj rövid leírást, majd kattints az Apply gombra.
+
+00:02:15.420 --> 00:02:21.340
+Kalauz · Nulláról építjük fel a koncertoldalt. Keresd a Site feliratot a bal oldali lista tetején.
+
+00:02:21.920 --> 00:02:27.440
+Kalauz · Kattints a pluszjeles lapra. A Page name mezőbe írd be, hogy Sunday concert.
+
+00:02:28.020 --> 00:02:34.240
+Kalauz · Két sor és két oszlop. Kattints az Apply gombra. Most négy helyünk van.
+
+00:02:34.820 --> 00:02:41.340
+Kalauz · Ez a sáv a négy cellától független fejléc. Tegyük felülre June nevét!
+
+00:02:41.920 --> 00:02:48.140
+Kalauz · Kattints a sáv közepére. Ez a fejlécszerkesztő. A példában kép, cím és linkek vannak.
+
+00:02:48.720 --> 00:02:54.440
+Kalauz · Nyisd le a panel bal felső listáját. Válaszd a New header lehetőséget, így megmarad a példa.
+
+00:02:55.020 --> 00:03:01.040
+Kalauz · Nevezd el Willowbanknek. Így keressük majd a listán. A közönség nem látja ezt a nevet.
+
+00:03:01.620 --> 00:03:07.740
+Kalauz · A képernyő 15 százalékát hagyjuk meg neki. Az Apply létrehozza az üres sávot.
+
+00:03:08.320 --> 00:03:14.940
+Kalauz · Kattints bele, és írd be, hogy June’s Sunday Bandstand. Ezt látja majd a közönség.
+
+00:03:15.520 --> 00:03:21.640
+Kalauz · Jelöld ki a szöveget. Nyisd meg fent a betűtípusok menüjét. A 24 pontos Georgia betűt választom, majd OK.
+
+00:03:22.220 --> 00:03:28.240
+Kalauz · Kattints a cím alatti Apply gombra. Az oldalon a sávban most Current Header, Willowbank áll.
+
+00:03:28.820 --> 00:03:34.940
+Kalauz · A cím a webhely megnyitásakor látszik majd. Alatta még mind a négy cella megvan.
+
+00:03:35.520 --> 00:03:41.540
+Kalauz · Kattints a bal felső cellára. A kék keret pontosan mutatja, melyik cellát módosítod.
+
+00:03:42.120 --> 00:03:48.240
+Kalauz · Válaszd a kis tájképet az eszköztárból. Egy tavat használunk a képtárból.
+
+00:03:48.820 --> 00:03:54.940
+Kalauz · A programhoz kattints a jobb oldali üres cellára. Nézd meg, követte-e a keret.
+
+00:03:55.520 --> 00:04:01.540
+Kalauz · Az üres cella a T jelű szövegeszközzel indul. Írd be a helyszínt, majd soronként egy időpontot.
+
+00:04:02.120 --> 00:04:08.240
+Kalauz · Hangpróba háromnegyed kettőkor. June kettőkor játszik. A piknik fél háromkor kezdődik.
+
+00:04:08.820 --> 00:04:15.040
+Kalauz · Befejezésül kattints a következő cellába. A kép balra, a program jobbra marad.
+
+00:04:15.620 --> 00:04:21.740
+Kalauz · Most balra lent. June üzent a vendégeknek. Tavaly osztoznunk kellett a fedőn.
+
+00:04:22.320 --> 00:04:28.640
+Kalauz · Tegyünk másik fotót az üzenettel szembe! Kattints a jobb alsó üres cellára.
+
+00:04:29.220 --> 00:04:36.040
+Kalauz · Kattints a képeszközre. Nyisd meg fent a képlistát, és válaszd a Forest sunlight képet.
+
+00:04:36.620 --> 00:04:42.740
+Kalauz · Ellenőrizzük! Kattints a Sunday concert melletti szemre. Mind a négy cella teszi a dolgát.
+
+00:04:43.320 --> 00:04:50.040
+Kalauz · Ebben a verzióban az előnézet üresen hagyta a cím helyét. Nézzük meg magát a webhelyet is!
+
+00:04:50.620 --> 00:04:56.840
+Kalauz · Szerkesztéshez kattints a szemre, majd a Sunday concert melletti csillagra. Az aranycsillag jelzi a kezdőlapot.
+
+00:04:57.420 --> 00:05:03.640
+Kalauz · Válaszd a View site gombot. Ott a cím a két sor fölött. Az eszközök eltűntek.
+
+00:05:04.220 --> 00:05:09.940
+Kalauz · A rajzszöghöz visszatérve bármelyik cellát módosíthatod a fejléc újraépítése nélkül.
+
+00:05:10.520 --> 00:05:16.740
+Kalauz · Az oldalkeret csak a szerkesztőben látszik. Megosztáshoz nézz a jobb felső sarokba.
+
+00:05:17.320 --> 00:05:23.440
+Kalauz · Az áthúzott mikrofon jelzi, hogy a tábla nem elérhető. Ez a webhely kapcsolója.
+
+00:05:24.020 --> 00:05:29.840
+Kalauz · Egy kattintás indítja az adást. Várd meg a piros mikrofont. Adásban vagyunk.
+
+00:05:30.420 --> 00:05:36.240
+Kalauz · Hagyd bekapcsolva a gépet, fusson rajta az Aether. Itt vannak az oldalak.
+
+00:05:36.820 --> 00:05:43.140
+Kalauz · Kattints a View site gombra. Nézd meg az ablak alján a hosszú címmezőt.
+
+00:05:43.720 --> 00:05:49.640
+Kalauz · A felvételhez eltakartuk a címünket. A tiéd ott lesz, készen a másolásra.
+
+00:05:50.220 --> 00:05:55.840
+Kalauz · Egy trükk. A bal kattintás kiüríti a mezőt egy új címhez.
+
+00:05:56.420 --> 00:06:02.740
+Kalauz · Amíg látod a címet, kattints rá jobb gombbal. A menüből válaszd a Select All parancsot.
+
+00:06:03.320 --> 00:06:08.740
+Kalauz · Ha a teljes címet kijelölted, tartsd lenyomva a Ctrl-t, és nyomj C-t. Ez a linked.
+
+00:06:09.320 --> 00:06:16.040
+Kalauz · Nyisd meg a Chrome-ot vagy más böngészőt. Illeszd be a címsorba Ctrl+V-vel, majd nyomj Entert.
+
+00:06:16.620 --> 00:06:22.640
+Kalauz · A barátaid telefonon is megnyithatják a linket az Aether telepítése nélkül.
+
+00:06:23.220 --> 00:06:29.340
+Kalauz · Az ingyenes webhely egyedi címet kap. A véletlenszerűnek tűnő jelek azonosítják a kiszolgáló gépet.
+
+00:06:29.920 --> 00:06:36.640
+Kalauz · A cím részei. Megosztáskor hagyd meg őket. A webhely átnevezése nem változtatja meg a linket.
+
+00:06:37.220 --> 00:06:43.440
+Kalauz · Premiummal könnyen megjegyezhető szabad nevet választhatsz. June ingyenes címe így is működik.
+
+00:06:44.020 --> 00:06:50.340
+Kalauz · Leállításhoz térj vissza a szerkesztőbe, kattints a piros mikrofonra, majd az Apply gombra.
+
+00:06:50.920 --> 00:06:57.040
+Kalauz · A nyitvatartás alatt üzenetet hagyhatsz. Az újranyitáshoz kattints az áthúzott mikrofonra.
+
+00:06:57.620 --> 00:07:03.440
+Kalauz · Balra válaszd a Slideshows lehetőséget. Kattints a fotóra a rácsban.
+
+00:07:04.020 --> 00:07:10.040
+Kalauz · Adj neki címet. A Seconds per photo határozza meg, meddig látható egy-egy kép.
+
+00:07:10.620 --> 00:07:16.240
+Kalauz · Válaszd a listán a Coastal sunset képet. Fölötte a kép, a cím és egy sor a tengerpartról.
+
+00:07:16.820 --> 00:07:23.640
+Kalauz · Újabb képhez válaszd az Add item gombot, keress egy képet, és adj hozzá képaláírást.
+
+00:07:24.220 --> 00:07:30.440
+Kalauz · Rendezd a diákat a Move up és Move down gombbal. Az Apply menti a módosításokat.
+
+00:07:31.020 --> 00:07:37.340
+Kalauz · Megszakítom, hogy megmaradjon a példa. Kattints a szemre, majd a képen a Play gombra.
+
+00:07:37.920 --> 00:07:43.740
+Kalauz · Teljes képernyőn nyílik meg. Visszatéréshez kattints a jobb felső keresztre.
+
+00:07:44.320 --> 00:07:50.240
+Kalauz · June szeretné, ha a közönség beleszólna a folytatásba. Nyisd meg az Interactive stories részt.
+
+00:07:50.820 --> 00:07:56.540
+Kalauz · Kattints a szövegre a rácsban. Minden résznek van neve. Itt a Start.
+
+00:07:57.120 --> 00:08:03.440
+Kalauz · Adjunk hozzá egy ötletet June-tól! Kattints az Add item gombra. A rész neve Bandstand lesz.
+
+00:08:04.020 --> 00:08:10.640
+Kalauz · A szövegben June dallamot hall a tó felől. Egy kacsánál van nagypapa trianguluma.
+
+00:08:11.220 --> 00:08:17.040
+Kalauz · Írj két nyitó szögletes zárójelet, majd az olvasónak szánt szöveget.
+
+00:08:17.620 --> 00:08:23.540
+Kalauz · Follow the music, kövesd a zenét. Utána kötőjel, nagyobb jel és a cél neve.
+
+00:08:24.120 --> 00:08:30.140
+Kalauz · A Song már a listán van, használjuk ezt. Zárd le két szögletes zárójellel. Ez egy lehetőség.
+
+00:08:30.720 --> 00:08:37.240
+Kalauz · Egy korábbi részbe is tegyél linket a Bandstand részhez. Különben hogy jutna oda bárki?
+
+00:08:37.820 --> 00:08:43.940
+Kalauz · Az Apply menti a munkát. Elvetem a vázlatot, és megmutatom az eredeti történetet.
+
+00:08:44.520 --> 00:08:50.540
+Kalauz · Kattints a szemre. Látod a két aláhúzott lehetőséget? Keressünk nyomot! Már kint is vagyunk.
+
+00:08:51.120 --> 00:08:57.340
+Kalauz · Válaszd a FAQ elemet. A jobb oldali kérdésekre kattintva megnyílik a teljes lista.
+
+00:08:57.920 --> 00:09:03.540
+Kalauz · Válassz kérdést a válaszhoz. Új párhoz kattints az Add item gombra.
+
+00:09:04.120 --> 00:09:10.340
+Kalauz · Felülre, hol találkozunk June koncertjére? Alá, a fűzfánál.
+
+00:09:10.920 --> 00:09:17.140
+Kalauz · Kattints az Apply gombra, majd a szemre. Görgess le, nyisd meg az új kérdést. Itt a válasz.
+
+00:09:17.720 --> 00:09:23.740
+Kalauz · A News más. Talán hetente feljegyeznéd, mi történt. Ez a blog.
+
+00:09:24.320 --> 00:09:30.240
+Kalauz · A felső ceruza nyitja a szerkesztőt. Privát vázlathoz válaszd a New lehetőséget.
+
+00:09:30.820 --> 00:09:36.740
+Kalauz · Ellenőrizd a dátumot és időt. Adj rövid címet a bejegyzésnek. June címe The Piccolo Arrived Early.
+
+00:09:37.320 --> 00:09:43.940
+Kalauz · Írj a lenti nagy mezőbe. A fölötte lévő gombokkal képet, videót vagy hangot adhatsz hozzá.
+
+00:09:44.520 --> 00:09:50.140
+Kalauz · Csoportosítsd a bejegyzéseket címkékkel. A lemez menti a vázlatot. Keresd a Draft saved feliratot.
+
+00:09:50.720 --> 00:09:56.640
+Kalauz · A Publish külön lépés. Csak akkor használd, ha már mindenki olvashatja a bejegyzést.
+
+00:09:57.220 --> 00:10:03.140
+Kalauz · Próbálkozzunk számokkal! Keresd a Charts elemet a lista elején. Kattints az első nagy cellára.
+
+00:10:03.720 --> 00:10:09.740
+Kalauz · Ha üresnek látszik is, egy kattintás megnyitja a Chart view options ablakot.
+
+00:10:10.320 --> 00:10:16.340
+Kalauz · Válassz egy CSV-t, azaz számsorokat tartalmazó fájlt. A Monthly visitors példát használjuk.
+
+00:10:16.920 --> 00:10:22.940
+Kalauz · Nyisd meg a Chart type listát. Oszlopdiagramon könnyű összevetni a hónapokat.
+
+00:10:23.520 --> 00:10:29.040
+Kalauz · A Show values a számokat az oszlopok mellé teszi. A Show legend megmagyarázza a színeket.
+
+00:10:29.620 --> 00:10:35.340
+Kalauz · Válaszd az Apply gombot, majd a szemet. Ugyanazok a számok fent oszlopok, lent körcikkek.
+
+00:10:35.950 --> 00:10:39.610
+Kalauz · Tom már készített egy kis weboldalt.
+
+00:10:39.810 --> 00:10:44.610
+Kalauz · Itt a képeslap. És végre a keringő időpontja.
+
+00:10:45.400 --> 00:10:48.560
+Kalauz · Mina még a próbát is feltette.
+
+00:10:49.560 --> 00:10:53.340
+Mina · Most együtt háromra. Készen állsz?
+
+00:10:53.400 --> 00:10:55.130
+Mina · És egy…
+
+00:10:55.150 --> 00:10:56.850
+[Egy cinege szól.]
+
+00:10:57.010 --> 00:10:58.570
+June · Megelőzött!
+
+00:10:58.760 --> 00:11:01.110
+Mina · Majdnem eljutottunk kettőig.
+
+00:11:01.900 --> 00:11:04.790
+Kalauz · A pikolós külön meghallgatást tart.
+
+00:11:05.490 --> 00:11:09.240
+[Egy cinege szól, majd elrepül.]
+
+00:11:09.750 --> 00:11:11.860
+Kalauz · Nagypapa térképet is rajzolt.
+
+00:11:12.440 --> 00:11:17.490
+Kalauz · June listát írt. Tavaly senki sem hozott poharat.
+
+00:11:18.240 --> 00:11:23.540
+Kalauz · Tom Premium-fiókja a sajátjával együtt legfeljebb öt gépre jó.
+
+00:11:24.190 --> 00:11:29.390
+Kalauz · Így négy barátnak marad hely. Mina felár nélkül csatlakozhat.
+
+00:11:30.290 --> 00:11:34.890
+Kalauz · Nyisd meg a Settings menüt. Válaszd a Manage Registration, majd a Manage computers elemet.
+
+00:11:35.540 --> 00:11:39.740
+Kalauz · Minden sor egy gép. Tom az elsőt használja.
+
+00:11:40.190 --> 00:11:44.740
+Kalauz · Mina megadja neki az Aether-azonosítóját vagy a regisztrációkor használt e-mail-címét.
+
+00:11:45.190 --> 00:11:50.640
+Kalauz · Tom ide beírja, kiválasztja a Find computers gombot, majd ellenőrzi a gép nevét.
+
+00:11:51.090 --> 00:11:56.440
+Kalauz · Jelöld ki az elérhető gép sorát, és válaszd az Add selected gombot.
+
+00:11:57.040 --> 00:12:01.690
+Kalauz · Mina megtartja a gépét. Tom a számlát.
+
+00:12:02.580 --> 00:12:07.800
+Tom · Jó. Poharak, székek, triangulum. Mit felejtettem el?
+
+00:12:08.380 --> 00:12:12.600
+Tom · Ja! Az unokámat. June! El fogunk késni!
+
+00:12:13.670 --> 00:12:17.040
+Kalauz · Végül odaértek a parkba. Megnézzük, milyen volt a koncert?
+
+00:12:17.620 --> 00:12:23.140
+Kalauz · Most June webhelyére látogatunk. Nézz a lap aljára, középre.
+
+00:12:23.720 --> 00:12:28.740
+Kalauz · A kis füzetre kattintva megnyílik a blog. A legújabb bejegyzés az A Day in the Park.
+
+00:12:29.320 --> 00:12:35.040
+Kalauz · Régebbi történethez írj néhány szót a keresőbe, vagy szűkítsd az időszakot.
+
+00:12:35.620 --> 00:12:41.340
+Kalauz · Látod a park szót előtte kettős kereszttel? Kattints a #park címkére a hasonló témájú történetekhez.
+
+00:12:41.920 --> 00:12:47.240
+Kalauz · Egyelőre csak egy van. Látod a címet, a dátumot és egy kis ízelítőt.
+
+00:12:47.820 --> 00:12:53.340
+Kalauz · Kattints a címre a teljes történetért. Hagyok időt elolvasni, mit gondolt June a közönségről.
+
+00:13:07.920 --> 00:13:12.240
+Kalauz · Hat kacsa. És nagypapa biztos benne, hogy a triangulum miatt jöttek.
+
+00:13:12.820 --> 00:13:17.640
+Kalauz · A listához kattints June neve alatt a Blog gombra.
+
+00:13:18.220 --> 00:13:23.740
+Kalauz · Tegyük fel, hogy tetszik, ahogy June mesél. Ő mit szeret olvasni?
+
+00:13:24.320 --> 00:13:30.140
+Kalauz · Alul, a füzettől balra kattints a könyvsorra. Ez a Library.
+
+00:13:30.720 --> 00:13:36.840
+Kalauz · A tábla tulajdonosa által megosztott gyűjteményt böngészed. Próbáld ki másik táblán is.
+
+00:13:37.420 --> 00:13:42.840
+Kalauz · Talán valaki régi rádióműsorokat gyűjt, vagy épp annyira szeret kertészkedni, mint te.
+
+00:13:43.420 --> 00:13:48.340
+Kalauz · Keressünk könyvet! Válaszd a Print elemet. Most itt a Books és a News.
+
+00:13:48.920 --> 00:13:54.540
+Kalauz · Nyisd meg a Books részt. Minden kártya kis ízelítőt ad. Próbáld ki az A Flower Book címűt.
+
+00:13:55.120 --> 00:14:01.240
+Kalauz · Itt a leírás. Másik könyvhöz lépj vissza. Az újrakezdéshez kattints fent a Library gombra.
+
+00:14:01.820 --> 00:14:06.840
+Kalauz · Hogyan találod meg az általa ajánlott webhelyeket? Keresd a jobb oldali szalagot.
+
+00:14:07.420 --> 00:14:13.340
+Kalauz · Ez nyitja a Reviews részt. A linkek tevékenység szerint vannak csoportosítva. Itt a Build és a Create.
+
+00:14:13.920 --> 00:14:19.640
+Kalauz · Görgess a Read részhez. Egy link ingyenes könyvgyűjteményre mutat, alatta rövid megjegyzés.
+
+00:14:20.220 --> 00:14:24.740
+Kalauz · A névre kattintva eljutsz a webhelyre. Így egész könyvtárat fedezhetsz fel.
+
+00:14:25.320 --> 00:14:31.040
+Kalauz · És a szövegbuborék a szalag mellett? Az a Chat. Így ismerte meg Mina Tomot.
+
+00:14:31.620 --> 00:14:37.440
+Kalauz · Böngészőben olvashatsz. A részvételhez nyisd meg a táblát az Aetherben, és jelentkezz be.
+
+00:14:38.020 --> 00:14:43.540
+Kalauz · Játsszuk újra az első beszélgetésüket mintatáblákon, így senki sem kap üzenetet.
+
+00:14:44.120 --> 00:14:50.040
+Kalauz · June a nagyapjával Mina tábláján járt. Kérdezni szeretett volna egy zenésztől.
+
+00:14:50.620 --> 00:14:55.940
+Kalauz · Hogy lehet rávenni egy cinegét, hogy várjon háromig? Nagypapa kétszer próbálta elmagyarázni.
+
+00:14:56.520 --> 00:15:02.540
+Kalauz · A kérdés felett a Posted on jelzi, hol írták. June Mina táblájára írta.
+
+00:15:03.120 --> 00:15:09.140
+Kalauz · Most Mina vagyunk. Elolvastuk a kérdést, és nagypapától kérdeznénk valamit a saját tábláján.
+
+00:15:09.720 --> 00:15:15.440
+Kalauz · June üzenete alatt nyisd meg a Choose a board to continue on listát. Ezek a táblák részei a beszélgetésnek.
+
+00:15:16.020 --> 00:15:21.340
+Kalauz · Válaszd Tom tábláját, majd kattints a Reply gombra. Tom csevegéséhez jutunk.
+
+00:15:21.920 --> 00:15:27.540
+Kalauz · A Message mezőbe írd a választ. Küldés előtt olvasd el a gombot. Post on Tom áll rajta.
+
+00:15:28.120 --> 00:15:34.040
+Kalauz · Mina megkérdezi, tud-e a madár kottát olvasni. Most Tom olvas, aztán írhat is.
+
+00:15:34.620 --> 00:15:40.640
+Kalauz · Az üzenet alatt Mina tábláját választja, a Reply gombra kattint, és oda küldi a választ.
+
+00:15:41.220 --> 00:15:46.840
+Kalauz · Csak a szünetes részeket. Egyébként Tom vagyok. June nagyapja.
+
+00:15:47.420 --> 00:15:53.340
+Kalauz · Látod a linket a válasza alatt? Visszavisz a kérdéshez Tom tábláján.
+
+00:15:53.920 --> 00:15:59.740
+Kalauz · Így jár a beszélgetés a két szoba között. Bármelyik olvasó lehet a következő író.
+
+00:16:00.320 --> 00:16:05.440
+Kalauz · June szerint ő hozta össze őket. A cinege még mindig magának tulajdonít minden érdemet.
+

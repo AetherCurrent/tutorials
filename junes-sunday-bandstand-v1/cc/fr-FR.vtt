@@ -1,0 +1,494 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.720
+Guide · Autrefois, pour consulter un tableau d’affichage électronique,
+
+00:00:03.720 --> 00:00:07.360
+Guide · on appelait un autre ordinateur par téléphone.
+
+00:00:07.360 --> 00:00:12.800
+[Un modem se connecte par téléphone.]
+
+00:00:12.800 --> 00:00:14.240
+June · C’est cassé ?
+
+00:00:14.240 --> 00:00:17.200
+Mina · Non, ma chérie. Ça se connecte.
+
+00:00:17.200 --> 00:00:18.520
+June · Ça fait mal ?
+
+00:00:18.520 --> 00:00:22.760
+Mina · Seulement si quelqu’un décroche en bas.
+
+00:00:22.760 --> 00:00:24.800
+June · On peut réécouter ?
+
+00:00:24.800 --> 00:00:25.920
+Mina · Pourquoi ?
+
+00:00:25.920 --> 00:00:28.000
+June · Je crois qu’ils se disputent.
+
+00:00:28.000 --> 00:00:30.600
+[Les modems font une nouvelle tentative.]
+
+00:00:30.760 --> 00:00:34.640
+Guide · C’est de là que vient le nom BBS.
+
+00:00:34.640 --> 00:00:37.000
+Guide · Bulletin Board System, un tableau d’affichage.
+
+00:00:37.000 --> 00:00:42.120
+Guide · Aujourd’hui, le BBS d’Aether est un serveur web sur votre ordinateur.
+
+00:00:42.120 --> 00:00:45.960
+Guide · Tant que l’ordinateur est allumé et le BBS en ligne,
+
+00:00:45.960 --> 00:00:48.800
+Guide · vos amis peuvent y accéder avec un navigateur.
+
+00:00:48.800 --> 00:00:52.320
+Mina · On met le nôtre en ligne après le dîner ?
+
+00:00:52.320 --> 00:00:54.800
+June · On peut garder le bruit ?
+
+00:00:55.020 --> 00:01:00.240
+Tom · C’est ma petite-fille. J’ai le tarif famille. Deux biscuits et une chaise.
+
+00:01:00.820 --> 00:01:06.840
+Guide · Voici Tom. Il aide sa petite-fille June à mettre son premier concert en ligne.
+
+00:01:07.420 --> 00:01:13.640
+Guide · Cliquez sur la punaise rouge en bas. Voici l’atelier du BBS.
+
+00:01:14.220 --> 00:01:20.240
+Guide · La liste à gauche, les outils en dessous et les contours des cellules sont pour vous.
+
+00:01:20.820 --> 00:01:26.340
+Guide · Les visiteurs ne verront rien de tout ça. Comparons les vues du diaporama.
+
+00:01:26.920 --> 00:01:32.840
+Guide · Cliquez sur son nom. À droite, on voit où iront le titre et les images.
+
+00:01:33.420 --> 00:01:39.640
+Tom · Tu vois le petit œil près de la page ? Clique dessus. Voilà ce que je cherchais.
+
+00:01:40.320 --> 00:01:45.740
+Guide · Cliquez de nouveau sur ce bouton pour retrouver les outils d’édition.
+
+00:01:46.320 --> 00:01:52.240
+Guide · Sous les outils, le gros bouton vert à flèche sortante s’appelle View site.
+
+00:01:52.820 --> 00:01:58.640
+Guide · C’est la porte d’entrée. On voit d’abord la page marquée d’une étoile dorée.
+
+00:01:59.220 --> 00:02:04.440
+Guide · Un clic sur la punaise, et nous revoilà à l’atelier. Créons une page.
+
+00:02:04.950 --> 00:02:09.900
+Guide · Dans le BBS, ouvrez Site settings. Donnez un titre au site,
+
+00:02:10.050 --> 00:02:14.850
+Guide · choisissez un nom à afficher et rédigez une courte description. Cliquez sur Apply.
+
+00:02:15.420 --> 00:02:21.340
+Guide · Créons la page du concert de zéro. Repérez Site en haut de la liste de gauche.
+
+00:02:21.920 --> 00:02:27.440
+Guide · Cliquez sur la petite page avec un plus. Sous Page name, tapez Sunday concert.
+
+00:02:28.020 --> 00:02:34.240
+Guide · Deux lignes, deux colonnes. Cliquez sur Apply. Voilà quatre emplacements.
+
+00:02:34.820 --> 00:02:41.340
+Guide · Ce bandeau, c’est l’en-tête. Il est séparé des quatre cellules. Mettons-y le nom de June.
+
+00:02:41.920 --> 00:02:48.140
+Guide · Cliquez au milieu du bandeau. Voici l’éditeur d’en-tête, avec une image, un titre et des liens.
+
+00:02:48.720 --> 00:02:54.440
+Guide · Ouvrez la liste en haut à gauche du volet. Choisissez New header pour garder l’exemple intact.
+
+00:02:55.020 --> 00:03:01.040
+Guide · Appelez-le Willowbank. C’est son nom dans la liste. Le public ne le verra pas.
+
+00:03:01.620 --> 00:03:07.740
+Guide · Réservons-lui 15 % de l’écran. Cliquez sur Apply pour créer le bandeau vide.
+
+00:03:08.320 --> 00:03:14.940
+Guide · Cliquez dedans et tapez June’s Sunday Bandstand. C’est ce que le public lira.
+
+00:03:15.520 --> 00:03:21.640
+Guide · Sélectionnez le texte. Ouvrez le menu des polices en haut. Je choisis Georgia, 24 points, puis OK.
+
+00:03:22.220 --> 00:03:28.240
+Guide · Cliquez sur Apply sous le titre. Sur la page, le bandeau indique Current Header, Willowbank.
+
+00:03:28.820 --> 00:03:34.940
+Guide · Le titre apparaîtra à l’ouverture du site. En dessous, les quatre cellules sont toujours là.
+
+00:03:35.520 --> 00:03:41.540
+Guide · Cliquez sur la cellule en haut à gauche. Le cadre bleu indique quelle cellule vous modifiez.
+
+00:03:42.120 --> 00:03:48.240
+Guide · Dans les outils, cliquez sur le petit paysage. Prenons un lac dans la photothèque.
+
+00:03:48.820 --> 00:03:54.940
+Guide · Pour le programme, cliquez sur la cellule vide à droite. Vérifiez que le cadre a suivi.
+
+00:03:55.520 --> 00:04:01.540
+Guide · Une cellule vide s’ouvre en mode texte, le T. Tapez le lieu, puis un horaire par ligne.
+
+00:04:02.120 --> 00:04:08.240
+Guide · Essai du son à 13 h 45. June joue à 14 h. Pique-nique à 14 h 30.
+
+00:04:08.820 --> 00:04:15.040
+Guide · Cliquez dans la cellule suivante pour finir. L’image reste à gauche et le programme à droite.
+
+00:04:15.620 --> 00:04:21.740
+Guide · En bas à gauche, June a un mot pour ses invités. L’an dernier, on a dû partager le couvercle.
+
+00:04:22.320 --> 00:04:28.640
+Guide · Mettons une autre photo en face de son mot. Cliquez d’abord dans la case vide en bas à droite.
+
+00:04:29.220 --> 00:04:36.040
+Guide · Cliquez sur l’outil image. Ouvrez la liste en haut de la fenêtre et choisissez Forest sunlight.
+
+00:04:36.620 --> 00:04:42.740
+Guide · Vérifions. Cliquez sur l’œil à côté de Sunday concert. Les quatre cellules font leur travail.
+
+00:04:43.320 --> 00:04:50.040
+Guide · Dans cette version, l’aperçu laisse un vide à la place du titre. Vérifions aussi le site.
+
+00:04:50.620 --> 00:04:56.840
+Guide · Recliquez sur l’œil pour modifier, puis sur l’étoile près de Sunday concert. L’or signale l’accueil.
+
+00:04:57.420 --> 00:05:03.640
+Guide · Choisissez View site. Le titre est au-dessus des deux lignes. Les outils ont disparu.
+
+00:05:04.220 --> 00:05:09.940
+Guide · Revenez à la punaise pour modifier une des quatre cellules sans refaire l’en-tête.
+
+00:05:10.520 --> 00:05:16.740
+Guide · Le contour de la page appartient à l’éditeur. Pour partager le site, regardez en haut à droite.
+
+00:05:17.320 --> 00:05:23.440
+Guide · Un micro barré signifie que le BBS est hors ligne. C’est l’interrupteur du site.
+
+00:05:24.020 --> 00:05:29.840
+Guide · Cliquez une fois pour lancer la diffusion. Attendez le micro rouge. On est en ligne.
+
+00:05:30.420 --> 00:05:36.240
+Guide · Laissez l’ordinateur allumé et Aether ouvert. Les pages sont hébergées chez vous.
+
+00:05:36.820 --> 00:05:43.140
+Guide · Cliquez sur View site. Regardez la longue barre d’adresse en bas de la fenêtre.
+
+00:05:43.720 --> 00:05:49.640
+Guide · On a masqué notre adresse pour la vidéo. La vôtre sera là, prête à copier.
+
+00:05:50.220 --> 00:05:55.840
+Guide · Petite astuce. Un clic gauche vide le champ pour une nouvelle adresse.
+
+00:05:56.420 --> 00:06:02.740
+Guide · Tant que l’adresse est visible, faites donc un clic droit et choisissez Select All.
+
+00:06:03.320 --> 00:06:08.740
+Guide · Une fois toute l’adresse sélectionnée, appuyez sur Ctrl+C. Voilà votre lien.
+
+00:06:09.320 --> 00:06:16.040
+Guide · Ouvrez Chrome ou un autre navigateur. Collez le lien avec Ctrl+V dans la barre d’adresse et tapez Entrée.
+
+00:06:16.620 --> 00:06:22.640
+Guide · Vos amis peuvent ouvrir ce lien sur leur téléphone sans installer Aether.
+
+00:06:23.220 --> 00:06:29.340
+Guide · Chaque site gratuit a une adresse unique. Ces caractères apparemment aléatoires identifient l’ordinateur hôte.
+
+00:06:29.920 --> 00:06:36.640
+Guide · Gardez-les quand vous partagez l’adresse. Changer le titre du site ne change pas le lien.
+
+00:06:37.220 --> 00:06:43.440
+Guide · Premium permet de choisir un nom libre plus facile à retenir. L’adresse gratuite de June fonctionne telle quelle.
+
+00:06:44.020 --> 00:06:50.340
+Guide · Pour passer hors ligne, revenez à l’éditeur, cliquez sur le micro rouge, puis sur Apply.
+
+00:06:50.920 --> 00:06:57.040
+Guide · Vous pouvez laisser un mot sous vos horaires. Pour rouvrir, cliquez sur le micro barré.
+
+00:06:57.620 --> 00:07:03.440
+Guide · À gauche, choisissez Slideshows. Cliquez sur la photo dans la grille.
+
+00:07:04.020 --> 00:07:10.040
+Guide · Donnez-lui un titre. Seconds per photo indique la durée d’affichage de chaque image.
+
+00:07:10.620 --> 00:07:16.240
+Guide · Choisissez Coastal sunset. Au-dessus, voici la photo, son titre et une phrase sur la côte.
+
+00:07:16.820 --> 00:07:23.640
+Guide · Pour en ajouter une, choisissez Add item, puis une photo et rédigez sa légende.
+
+00:07:24.220 --> 00:07:30.440
+Guide · Ordonnez les photos avec Move up et Move down. Cliquez sur Apply pour enregistrer.
+
+00:07:31.020 --> 00:07:37.340
+Guide · J’annule pour préserver l’exemple. Cliquez sur l’œil, puis sur le bouton Play de la photo.
+
+00:07:37.920 --> 00:07:43.740
+Guide · Le diaporama passe en plein écran. Pour revenir, cliquez sur la croix en haut à droite.
+
+00:07:44.320 --> 00:07:50.240
+Guide · June veut que le public décide de la suite. Ouvrez Interactive stories.
+
+00:07:50.820 --> 00:07:56.540
+Guide · Cliquez sur le texte dans la grille. Chaque passage porte un nom. Voici Start.
+
+00:07:57.120 --> 00:08:03.440
+Guide · Ajoutons une idée de June. Cliquez sur Add item. Appelons ce passage Bandstand.
+
+00:08:04.020 --> 00:08:10.640
+Guide · Dans le texte, June entend un air venir de l’étang. Un canard a le triangle de Papi.
+
+00:08:11.220 --> 00:08:17.040
+Guide · Tapez deux crochets ouvrants, puis les mots à montrer au lecteur.
+
+00:08:17.620 --> 00:08:23.540
+Guide · Follow the music, suivez la musique. Puis un tiret, le signe « supérieur à » et le nom de la destination.
+
+00:08:24.120 --> 00:08:30.140
+Guide · Prenons Song, déjà dans la liste. Fermez avec deux crochets. Voilà un choix.
+
+00:08:30.720 --> 00:08:37.240
+Guide · Pensez à mettre un lien vers Bandstand dans un passage précédent. Sinon, comment y arriver ?
+
+00:08:37.820 --> 00:08:43.940
+Guide · Apply enregistre votre travail. J’annule le brouillon pour vous montrer l’histoire d’origine.
+
+00:08:44.520 --> 00:08:50.540
+Guide · Cliquez sur l’œil. Vous voyez les deux choix soulignés ? Cherchons un indice. Nous voilà dehors.
+
+00:08:51.120 --> 00:08:57.340
+Guide · Choisissez FAQ. Cliquez dans le groupe de questions à droite pour ouvrir toute la liste.
+
+00:08:57.920 --> 00:09:03.540
+Guide · Sélectionnez une question pour voir la réponse. Pour créer une nouvelle paire, cliquez sur Add item.
+
+00:09:04.120 --> 00:09:10.340
+Guide · En haut, où se retrouve-t-on pour le concert de June ? En dessous, rendez-vous près du saule.
+
+00:09:10.920 --> 00:09:17.140
+Guide · Choisissez Apply. Cliquez sur l’œil, descendez tout en bas et ouvrez la nouvelle question. Voilà la réponse.
+
+00:09:17.720 --> 00:09:23.740
+Guide · News, c’est différent. Pour raconter chaque semaine ce qui s’est passé, on tient un blog.
+
+00:09:24.320 --> 00:09:30.240
+Guide · Le crayon en haut ouvre l’éditeur. Choisissez New dans la liste pour créer un brouillon privé.
+
+00:09:30.820 --> 00:09:36.740
+Guide · Vérifiez la date et l’heure. Donnez un titre court au billet. Celui de June, c’est The Piccolo Arrived Early.
+
+00:09:37.320 --> 00:09:43.940
+Guide · Écrivez dans le grand espace en dessous. Les boutons du haut ajoutent une image, une vidéo ou du son.
+
+00:09:44.520 --> 00:09:50.140
+Guide · Regroupez les billets par hashtag. La disquette enregistre le brouillon. Vérifiez que Draft saved apparaît.
+
+00:09:50.720 --> 00:09:56.640
+Guide · Publish est une étape à part. Cliquez seulement quand tout le monde peut lire le billet.
+
+00:09:57.220 --> 00:10:03.140
+Guide · Passons aux chiffres. Repérez Charts vers le haut de la liste. Cliquez sur la première grande cellule.
+
+00:10:03.720 --> 00:10:09.740
+Guide · Même si elle semble vide dans l’éditeur, un clic ouvre Chart view options.
+
+00:10:10.320 --> 00:10:16.340
+Guide · Choisissez un CSV, un fichier de lignes de chiffres. Prenons l’exemple Monthly visitors.
+
+00:10:16.920 --> 00:10:22.940
+Guide · Ouvrez Chart type. Un graphique à barres permet de comparer facilement les mois.
+
+00:10:23.520 --> 00:10:29.040
+Guide · Show values affiche les chiffres près des barres. Show legend explique les couleurs.
+
+00:10:29.620 --> 00:10:35.340
+Guide · Choisissez Apply, puis cliquez sur l’œil. Les mêmes chiffres s’affichent en barres et, dessous, en secteurs.
+
+00:10:35.950 --> 00:10:39.610
+Guide · Tom a déjà créé une petite page web.
+
+00:10:39.810 --> 00:10:44.610
+Guide · Voilà la carte postale. Et enfin, l’heure de la valse.
+
+00:10:45.400 --> 00:10:48.560
+Guide · Mina a même mis la répétition en ligne.
+
+00:10:49.560 --> 00:10:53.340
+Mina · Maintenant, ensemble à trois. Prête ?
+
+00:10:53.400 --> 00:10:55.130
+Mina · Et un…
+
+00:10:55.150 --> 00:10:56.850
+[Une mésange chante.]
+
+00:10:57.010 --> 00:10:58.570
+June · Elle m’a devancée !
+
+00:10:58.760 --> 00:11:01.110
+Mina · On a presque atteint deux.
+
+00:11:01.900 --> 00:11:04.790
+Guide · Le joueur de piccolo passe sa propre audition.
+
+00:11:05.490 --> 00:11:09.240
+[Une mésange chante et s’envole.]
+
+00:11:09.750 --> 00:11:11.860
+Guide · Et Papi a dessiné un plan.
+
+00:11:12.440 --> 00:11:17.490
+Guide · June a ajouté une liste. L’an dernier, personne n’avait apporté les gobelets.
+
+00:11:18.240 --> 00:11:23.540
+Guide · L’abonnement Premium de Tom couvre jusqu’à cinq ordinateurs, le sien compris.
+
+00:11:24.190 --> 00:11:29.390
+Guide · Il reste donc de la place pour quatre amis. Mina peut en profiter sans frais.
+
+00:11:30.290 --> 00:11:34.890
+Guide · Ouvrez Settings. Choisissez Manage Registration, puis Manage computers.
+
+00:11:35.540 --> 00:11:39.740
+Guide · Chaque ligne correspond à un ordinateur. Tom utilise le premier.
+
+00:11:40.190 --> 00:11:44.740
+Guide · Mina lui donne son identifiant Aether ou l’adresse e-mail utilisée à l’inscription.
+
+00:11:45.190 --> 00:11:50.640
+Guide · Tom le saisit ici, choisit Find computers et vérifie le nom de l’ordinateur.
+
+00:11:51.090 --> 00:11:56.440
+Guide · Pour un ordinateur disponible, sélectionnez la bonne ligne et choisissez Add selected.
+
+00:11:57.040 --> 00:12:01.690
+Guide · Mina garde son ordinateur. Tom garde la facture.
+
+00:12:02.580 --> 00:12:07.800
+Tom · Bon. Les gobelets, les chaises et le triangle. Qu’est-ce que j’oublie ?
+
+00:12:08.380 --> 00:12:12.600
+Tom · Ah ! Ma petite-fille. June ! On va être en retard !
+
+00:12:13.670 --> 00:12:17.040
+Guide · Ils sont arrivés au parc. On regarde comment s’est passé le concert ?
+
+00:12:17.620 --> 00:12:23.140
+Guide · Cette fois, nous visitons le site de June. Regardez tout en bas de la page, au milieu.
+
+00:12:23.720 --> 00:12:28.740
+Guide · Cliquez sur le petit carnet pour ouvrir le blog. Voici son dernier billet, A Day in the Park.
+
+00:12:29.320 --> 00:12:35.040
+Guide · Pour trouver un ancien billet, tapez quelques mots dans la recherche ou précisez les dates.
+
+00:12:35.620 --> 00:12:41.340
+Guide · Vous voyez le mot park précédé d’un croisillon ? Cliquez sur #park pour trouver les billets sur ce thème.
+
+00:12:41.920 --> 00:12:47.240
+Guide · Il n’y en a qu’un pour l’instant. Voici le titre, la date et un aperçu.
+
+00:12:47.820 --> 00:12:53.340
+Guide · Cliquez sur le titre pour tout lire. Je vous laisse découvrir ce que June a pensé du public.
+
+00:13:07.920 --> 00:13:12.240
+Guide · Six canards. Et Papi est persuadé qu’ils sont venus pour le triangle.
+
+00:13:12.820 --> 00:13:17.640
+Guide · Cliquez sur Blog, sous le nom de June, pour revenir à la liste.
+
+00:13:18.220 --> 00:13:23.740
+Guide · Vous aimez les histoires de June ? Voyons ce qu’elle aime lire.
+
+00:13:24.320 --> 00:13:30.140
+Guide · En bas, à gauche du carnet, cliquez sur la rangée de livres. C’est Library.
+
+00:13:30.720 --> 00:13:36.840
+Guide · Vous explorez la collection partagée par l’hôte de ce BBS. Essayez ce bouton sur un autre BBS.
+
+00:13:37.420 --> 00:13:42.840
+Guide · Vous pourriez rencontrer un collectionneur d’émissions de radio anciennes ou un passionné de jardinage comme vous.
+
+00:13:43.420 --> 00:13:48.340
+Guide · Cherchons un livre. Choisissez Print. Voici Books et News.
+
+00:13:48.920 --> 00:13:54.540
+Guide · Ouvrez Books. Chaque fiche donne un avant-goût du contenu. Essayez A Flower Book.
+
+00:13:55.120 --> 00:14:01.240
+Guide · Voici la description. Revenez en arrière pour changer de livre. Pour recommencer, cliquez sur Library en haut.
+
+00:14:01.820 --> 00:14:06.840
+Guide · Comment trouver les sites recommandés par cette personne ? Cherchez le ruban à droite.
+
+00:14:07.420 --> 00:14:13.340
+Guide · Il ouvre Reviews. Les liens sont classés par activité. Voici Build et Create.
+
+00:14:13.920 --> 00:14:19.640
+Guide · Descendez jusqu’à Read. Voici un lien vers une collection de livres gratuits, avec un petit mot dessous.
+
+00:14:20.220 --> 00:14:24.740
+Guide · Cliquez sur le nom pour visiter le site. On peut découvrir ainsi toute une bibliothèque.
+
+00:14:25.320 --> 00:14:31.040
+Guide · Et la bulle près du ruban ? C’est Chat. C’est aussi là que Mina a rencontré Tom.
+
+00:14:31.620 --> 00:14:37.440
+Guide · On peut lire les échanges dans un navigateur. Pour participer, ouvrez le BBS dans Aether et connectez-vous.
+
+00:14:38.020 --> 00:14:43.540
+Guide · Rejouons leur premier échange sur des BBS d’exemple. Personne ne recevra de message.
+
+00:14:44.120 --> 00:14:50.040
+Guide · June visitait le BBS de Mina avec son grand-père. Elle avait une question pour une musicienne.
+
+00:14:50.620 --> 00:14:55.940
+Guide · Comment faire attendre une mésange jusqu’à trois ? Papi a déjà essayé de lui expliquer deux fois.
+
+00:14:56.520 --> 00:15:02.540
+Guide · Au-dessus de la question, Posted on indique où elle a été écrite. June l’a posée sur le BBS de Mina.
+
+00:15:03.120 --> 00:15:09.140
+Guide · Dans la peau de Mina, on a lu la question et on aimerait en poser une à Papi sur son BBS.
+
+00:15:09.720 --> 00:15:15.440
+Guide · Sous le message de June, ouvrez Choose a board to continue on. Ces BBS font partie de l’échange.
+
+00:15:16.020 --> 00:15:21.340
+Guide · Choisissez le BBS de Tom et cliquez sur Reply. Nous voilà dans la discussion de Tom.
+
+00:15:21.920 --> 00:15:27.540
+Guide · Écrivez votre réponse dans Message. Avant l’envoi, lisez le bouton. Il indique Post on Tom.
+
+00:15:28.120 --> 00:15:34.040
+Guide · Mina demande si l’oiseau sait lire la musique. À Tom de lire, puis d’écrire à son tour.
+
+00:15:34.620 --> 00:15:40.640
+Guide · Sous son message, il choisit le BBS de Mina, clique sur Reply et y envoie sa réponse.
+
+00:15:41.220 --> 00:15:46.840
+Guide · Seulement les passages avec des silences. Au fait, moi, c’est Tom. Le grand-père de June.
+
+00:15:47.420 --> 00:15:53.340
+Guide · Vous voyez le lien sous sa réponse ? Il ramène à la question sur le BBS de Tom.
+
+00:15:53.920 --> 00:15:59.740
+Guide · Voilà comment la discussion passe d’un salon à l’autre. Chaque lecteur peut prendre la plume.
+
+00:16:00.320 --> 00:16:05.440
+Guide · June dit qu’elle les a présentés. La mésange, elle, s’en attribue tout le mérite.
+

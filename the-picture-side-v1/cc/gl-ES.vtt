@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Guía · Onde está o programa do concerto do domingo? Mandároncho por correo, pero a que enderezo?
+
+00:00:06.600 --> 00:00:13.900
+Guía · Na familia tedes Gmail, Yahoo, Hotmail e o enderezo do provedor de internet.
+
+00:00:13.900 --> 00:00:19.700
+Guía · Abaixo na páxina de inicio de Aether Current, xusto tras a bolboreta, preme no sobre azul.
+
+00:00:19.700 --> 00:00:25.400
+Guía · Este é o panel do correo. Ao principio é unha sala grande e baleira.
+
+00:00:25.400 --> 00:00:31.100
+Guía · Conserva os enderezos. Conecta unha a unha as contas que teñas permiso para usar.
+
+00:00:31.100 --> 00:00:36.900
+Guía · Así buscas o programa en varias caixas á vez. Vexamos como.
+
+00:00:36.900 --> 00:00:42.800
+Guía · Os atallos de cores abren sitios web. Para a primeira conta busca a caixa baleira baixo Compose.
+
+00:00:42.800 --> 00:00:48.600
+Guía · Preme na frecha da dereita. Escolle Add or reconnect email.
+
+00:00:48.600 --> 00:00:54.300
+Guía · Na ventá preme en Choose provider. Busca o teu servizo de correo.
+
+00:00:54.300 --> 00:01:01.100
+Guía · Se falta, escolle Other provider / ISP. Verémolo axiña con Mina.
+
+00:01:01.100 --> 00:01:08.000
+Guía · Segue só o exemplo da túa conta. Comecemos co noso amigo Tom.
+
+00:01:08.000 --> 00:01:15.000
+Guía · Tom escolle o seu servizo Yahoo Mail. Logo veremos os que non aparecen.
+
+00:01:15.000 --> 00:01:21.000
+Guía · Tom precisa dúas cousas. O enderezo completo indica a Yahoo a caixa correcta.
+
+00:01:21.000 --> 00:01:28.000
+Guía · O contrasinal de aplicación dálle acceso a Aether. Na web Tom entra como sempre.
+
+00:01:28.000 --> 00:01:35.000
+Guía · En Email address escribe todo o enderezo, tamén o que vai tras a arroba.
+
+00:01:35.000 --> 00:01:42.000
+Guía · Reply name é o nome que verán os demais. Tom pon Tom Mercer.
+
+00:01:42.000 --> 00:01:49.000
+Guía · É só unha etiqueta. Cambiala non cambia a caixa que abres.
+
+00:01:49.000 --> 00:01:57.000
+Guía · O contrasinal de aplicación dá acceso á caixa. Escolle Create app password.
+
+00:01:57.000 --> 00:02:05.000
+Guía · Entra na web de Yahoo cos datos habituais. Verifica a identidade en privado.
+
+00:02:05.000 --> 00:02:12.000
+Guía · Se cambiaron os menús, busca «contrasinais de aplicación» na axuda. Comproba a conta.
+
+00:02:12.000 --> 00:02:20.000
+Guía · En Account Security busca External connections e escolle Create app password.
+
+00:02:20.000 --> 00:02:27.000
+Guía · Chámalle Aether para recoñecela. Preme en Generate password. Garda o contrasinal en segredo.
+
+00:02:27.000 --> 00:02:35.000
+Guía · Aquí pega o contrasinal de Yahoo en App password for Aether Current.
+
+00:02:35.000 --> 00:02:42.000
+Guía · No teu PC decide se Windows debe lembralo. Preme en Connect.
+
+00:02:42.000 --> 00:02:49.000
+Guía · Connect está gris porque os campos privados están baleiros. Non conectamos a conta de Tom en pantalla.
+
+00:02:49.000 --> 00:02:54.000
+Mina · Precisarei outro enderezo para Mailo?
+
+00:02:54.000 --> 00:02:59.000
+Guía · Podes conservar o teu, Mina. Volvamos á lista.
+
+00:02:59.000 --> 00:03:05.000
+Guía · Se o servizo non aparece, escolle Other provider / ISP.
+
+00:03:05.000 --> 00:03:13.000
+Guía · Este é o formulario de Mina. Precisa tamén os axustes de entrada e saída do provedor.
+
+00:03:13.000 --> 00:03:20.000
+Guía · Usa o enderezo completo e o nome que queiras amosar ao responder.
+
+00:03:20.000 --> 00:03:28.000
+Guía · Email or app password significa que o provedor decide que contrasinal precisa a aplicación.
+
+00:03:28.000 --> 00:03:35.000
+Guía · En Mailo vai a Opcións e Seguridade. Para crear un contrasinal de aplicación fai falta verificación en dous pasos.
+
+00:03:35.000 --> 00:03:42.000
+Guía · Busca Sincronización nas opcións do correo web de Mailo para ver os servidores actuais.
+
+00:03:42.000 --> 00:03:49.000
+Guía · Compara servidores, portos e seguridade coas instrucións actuais do provedor.
+
+00:03:49.000 --> 00:03:57.000
+Guía · IMAP recibe correo. Mina usa mail.mailo.com, porto 993, con SSL/TLS.
+
+00:03:57.000 --> 00:04:05.000
+Guía · SMTP envíao. Mina usa outra vez mail.mailo.com, agora porto 465 con SSL/TLS.
+
+00:04:05.000 --> 00:04:12.000
+Mina · Ah, os nomes coinciden. Teño que fixarme neses dous numeriños.
+
+00:04:12.000 --> 00:04:20.000
+Guía · Comproba as dúas filas e preme en Connect. Aether proba ambas conexións antes de gardar a conta.
+
+00:04:20.000 --> 00:04:28.000
+Guía · Se non avanzas, que botón está gris e de quen é a páxina?
+
+00:04:28.000 --> 00:04:36.000
+Guía · Mira o formulario de Tom. Puxo o nome. Que falta?
+
+00:04:36.000 --> 00:04:44.000
+Guía · O enderezo e o contrasinal de aplicación seguen en branco.
+
+00:04:44.000 --> 00:04:52.000
+Guía · E se a web do provedor non che deixa crear un contrasinal de aplicación?
+
+00:04:52.000 --> 00:05:00.000
+Guía · Podes ler alí o correo? Se non, arranxa iso primeiro con eles.
+
+00:05:00.000 --> 00:05:08.000
+Guía · Se podes, busca «aplicacións de correo de terceiros» na axuda. Son programas coma este.
+
+00:05:08.000 --> 00:05:16.000
+Guía · Algúns piden autorizar a aplicación na web. Outros dan un contrasinal á parte.
+
+00:05:16.000 --> 00:05:24.000
+Guía · Se falta a opción, mira se esixen verificación en dous pasos, outra proba de identidade.
+
+00:05:24.000 --> 00:05:32.000
+Guía · É nova a conta? Pregunta se hai que agardar. Cada provedor ten as súas normas.
+
+00:05:32.000 --> 00:05:40.000
+Guía · Yahoo recomenda un navegador co que leves varios días entrando.
+
+00:05:40.000 --> 00:05:48.000
+Guía · No traballo ou na escola quizais o administrador deba permitir as aplicacións de correo.
+
+00:05:48.000 --> 00:05:56.000
+Guía · Eu preguntaría se podo usar o enderezo noutra aplicación e como iniciar sesión.
+
+00:05:56.000 --> 00:06:04.000
+Guía · Indica que opción falta. Non compartas contrasinais nin códigos de verificación.
+
+00:06:04.000 --> 00:06:12.000
+Guía · Ao conectar pide a un amigo que escriba. Responde e confirma que lle chegou.
+
+00:06:12.000 --> 00:06:20.000
+Guía · Se só chega a súa carta, revisa a saída. Non toques a entrada.
+
+00:06:20.000 --> 00:06:28.000
+Guía · Se só podes enviar, compara a entrada coas instrucións do provedor.
+
+00:06:28.000 --> 00:06:35.600
+Guía · Engade outra conta no mesmo menú baixo Compose. Escolle o enderezo para cambiar de caixa.
+
+00:06:35.600 --> 00:06:42.000
+Guía · Esta é a entrada de Mina. Busca a mensaxe de Tom co asunto The Bandstand.
+
+00:06:42.000 --> 00:06:47.120
+Guía · Mina veu de Nova York visitar o seu amigo Tom na illa de Vancouver.
+
+00:06:47.120 --> 00:06:52.360
+Guía · Esta é June, a neta de Tom de nove anos. A nai tróuxoa á sala.
+
+00:06:52.360 --> 00:06:56.680
+Guía · Ensaia con Mina para o concerto do domingo. June toca o piano.
+
+00:06:56.680 --> 00:07:02.600
+Guía · Tom atopou unha postal no banco do piano na casa e escribiulle a Mina.
+
+00:07:02.600 --> 00:07:06.380
+June · Escoita isto. Escribiuche o avó.
+
+00:07:06.380 --> 00:07:10.720
+June · «Escanéoa para o teu álbum?» Ai, avó.
+
+00:07:10.720 --> 00:07:14.730
+June · Esa postal era o meu marcapáxinas no primeiro libro de piano.
+
+00:07:14.730 --> 00:07:17.330
+Mina · Cando abriches ese libro por última vez?
+
+00:07:17.330 --> 00:07:20.620
+June · Non chegaba aos pedais.
+
+00:07:20.620 --> 00:07:25.000
+Mina · Aí está a bandeiriña vermella! Mándasme a imaxe?
+
+00:07:25.000 --> 00:07:31.000
+Guía · Abre unha mensaxe para lela. Outra carta de Tom sobre o ensaio.
+
+00:07:31.000 --> 00:07:38.000
+Guía · A primeira frecha azul arriba á dereita responde ao remitente.
+
+00:07:38.000 --> 00:07:45.000
+Guía · Antes de enviar comproba o enderezo en To. Aquí vai nunha mensaxe nova.
+
+00:07:45.000 --> 00:07:51.000
+Guía · En Yahoo Tom ve a resposta de Mina. Si, só a cara da imaxe.
+
+00:07:51.000 --> 00:07:57.000
+Mina · Deixa os bordos, vale? Gústanme as esquinas gastadas.
+
+00:07:57.000 --> 00:08:01.160
+June · O domingo toco o piano. Practicamos outra vez a entrada?
+
+00:08:01.160 --> 00:08:03.520
+Mina · Ata canto cheguei a última vez?
+
+00:08:03.520 --> 00:08:07.640
+June · Entrei cando colliches aire antes de empezar.
+
+00:08:13.000 --> 00:08:19.000
+Guía · En Correo escolle Compose arriba á esquerda.
+
+00:08:19.000 --> 00:08:26.000
+Guía · New message reúne enderezos, asunto e texto.
+
+00:08:26.000 --> 00:08:33.000
+Guía · Comproba primeiro From. Mina comeza o asunto con Bandstand rehearsal.
+
+00:08:33.000 --> 00:08:40.000
+Guía · Escribe unhas palabras. O borrador serve mesmo sen destinatario.
+
+00:08:40.000 --> 00:08:46.000
+Guía · Pecha a nota sen rematar coa cruz de arriba á dereita.
+
+00:08:46.000 --> 00:08:52.000
+Guía · Abre Drafts. Hai unha mensaxe agardando.
+
+00:08:52.000 --> 00:08:59.000
+Guía · Escolle polo asunto a nota sobre a entrada. Busca a primeira liña.
+
+00:08:59.000 --> 00:09:06.000
+Guía · A nota volve a Compose. Aínda falta o enderezo de Tom para enviala.
+
+00:09:06.000 --> 00:09:13.000
+Guía · Ao final de To o micrófono abre Audio email.
+
+00:09:13.000 --> 00:09:20.000
+Guía · Vese a cámara en directo. Tapamos a imaxe por privacidade.
+
+00:09:20.000 --> 00:09:27.000
+Guía · Attach permite dez segundos. Aquí está seleccionado Stream audio, que permite un minuto.
+
+00:09:27.000 --> 00:09:34.000
+Guía · Para transmitir, o BBS debe estar en liña ao chegar o correo. Para contar escolle Attach.
+
+00:09:34.000 --> 00:09:42.000
+Guía · Preme en Record cando queiras. Deixa pasar un tempo antes de contar.
+
+00:09:42.000 --> 00:09:49.000
+Mina · Un… dous… tres. Que ben! Cheguei ata tres.
+
+00:09:49.000 --> 00:09:57.000
+Guía · Antes de enviar escoita e revisa To. Ao borrador de Mina fáltalle o enderezo de Tom.
+
+00:09:57.000 --> 00:10:05.000
+Guía · Aínda é un borrador. Non hai audio anexo que reproducir en Aether nin en Yahoo.
+
+00:10:05.000 --> 00:10:11.000
+Mina · Agarda. Temos público no peitoril.
+
+00:10:11.000 --> 00:10:18.000
+Guía · A carón do micrófono está a cámara. Prémea para abrir Video email.
+
+00:10:18.000 --> 00:10:24.000
+Guía · A vista previa está sobre Record. Debaixo están as dúas formas de envío.
+
+00:10:24.000 --> 00:10:31.000
+Guía · Attach permite anexar un vídeo curto de dez segundos.
+
+00:10:31.000 --> 00:10:38.000
+Guía · Aquí escolleuse Stream video. Mina ten ata sesenta segundos.
+
+00:10:38.000 --> 00:10:46.000
+Guía · Le o aviso. O BBS debe estar en liña cando a outra persoa reciba o correo.
+
+00:10:46.000 --> 00:10:52.000
+Guía · A escena está preparada. Mira a póla xunto á ventá de Mina.
+
+00:10:52.000 --> 00:10:58.010
+[Un ferreiriño canta e bota a voar.]
+
+00:10:58.010 --> 00:11:00.080
+June · Acaba de facer unha reverencia?
+
+00:11:00.080 --> 00:11:04.000
+Mina · Si. Fai un bis na sebe.
+
+00:11:07.000 --> 00:11:14.000
+Guía · Para e revisa o vídeo. Escolle a imaxe da tarxeta antes de aceptar.
+
+00:11:14.000 --> 00:11:21.000
+Guía · Sigamos outro exemplo ata a caixa de Mina.
+
+00:11:21.000 --> 00:11:28.000
+Guía · É un anexo MP4 normal. Busca o cadro de vídeo baixo a mensaxe.
+
+00:11:28.000 --> 00:11:35.000
+Guía · Tom está en To. Mina engadiuse en copia oculta, Bcc, para recibir unha tamén.
+
+00:11:35.000 --> 00:11:41.000
+Guía · O avión de papel verde envía a mensaxe. Comproba a caixa de destino.
+
+00:11:41.000 --> 00:11:48.000
+Guía · Esta é a copia de Mina. Busca a miniatura baixo a mensaxe.
+
+00:11:48.000 --> 00:11:55.000
+Guía · Prémea. Aether abre o MP4 e amosa o voo do ferreiriño.
+
+00:11:55.000 --> 00:12:03.000
+Guía · Mina recibiu un ficheiro. Na web busca no mesmo asunto un reprodutor, descarga ou ligazón.
+
+00:12:03.000 --> 00:12:10.000
+Guía · O anexo reprodúcese en Aether. Falta probar Yahoo e a transmisión por separado.
+
+00:12:10.000 --> 00:12:17.000
+Guía · Agora a cara da imaxe. Mina envía a dixitalización a Tom e garda unha copia.
+
+00:12:17.000 --> 00:12:23.000
+Guía · Usa o clip xunto a To para anexar un ficheiro normal.
+
+00:12:23.000 --> 00:12:30.000
+Guía · Revisa miniatura e nome do ficheiro baixo a carta antes de premer Send.
+
+00:12:30.000 --> 00:12:37.000
+Guía · A postal espera o envío en Outbox.
+
+00:12:37.000 --> 00:12:44.000
+Guía · Despois mira en Sent. Comproba o cartafol e o asunto.
+
+00:12:44.000 --> 00:12:50.000
+Guía · No outro extremo Mina abre a copia en Aether.
+
+00:12:50.000 --> 00:12:57.000
+Guía · A foto vese na carta e a miniatura na tira de anexos.
+
+00:12:57.000 --> 00:13:01.440
+Guía · Preme co botón dereito na miniatura para ver, gardar ou imprimir.
+
+00:13:01.440 --> 00:13:03.160
+[A postal enche a pantalla.]
+
+00:13:03.160 --> 00:13:04.000
+[Cuac dun pato.]
+
+00:13:04.000 --> 00:13:10.000
+Mina · Irá no meu álbum xunto aos programas do domingo.
+
+00:13:10.000 --> 00:13:17.000
+Guía · Os libros de abaixo abren a biblioteca. Un Echo gardado tamén permite enviar imaxes.
+
+00:13:17.000 --> 00:13:24.000
+Guía · Comeza cunha imaxe e un título. Chamémoslle Willowbank Park.
+
+00:13:24.000 --> 00:13:26.000
+Guía · Aquí están as categorías.
+
+00:13:26.000 --> 00:13:28.000
+[Abre Print e logo Documents.]
+
+00:13:28.000 --> 00:13:31.000
+[Vai arriba de todo. A espiral é «Create Echo».]
+
+00:13:31.000 --> 00:13:38.000
+Guía · No borrador preme na espiral xunto ao clip para buscar unha tarxeta gardada.
+
+00:13:38.000 --> 00:13:45.000
+Guía · En Attach Echo from Library escolle cartafol á esquerda e tarxeta á dereita.
+
+00:13:45.000 --> 00:13:52.000
+Guía · Attach está gris porque non hai tarxeta seleccionada. Revisa ambos antes de enviar.
+
+00:13:52.000 --> 00:13:59.000
+Guía · Para ver o recibido na biblioteca abre Incoming Feeds e escolle Email.
+
+00:13:59.000 --> 00:14:06.000
+Guía · Usa a conta que recibiu a mensaxe. Busca a data de chegada.
+
+00:14:06.000 --> 00:14:13.000
+Guía · Fíxate no cero xunto a Mina. O JPEG está en Correo, pero aquí non hai tarxeta para arquivar por data.
+
+00:14:13.000 --> 00:14:20.000
+Guía · Estes son os dous destinos. Para gardar unha tarxeta busca Move to permanent Library.
+
+00:14:20.000 --> 00:14:27.000
+Guía · Mina quere a copia en Private Library. Public Library é para compartir.
+
+00:14:27.000 --> 00:14:34.000
+Guía · Despois de mover abre o cartafol de destino e comproba a imaxe. O orixinal segue en Correo.
+
+00:14:34.000 --> 00:14:38.680
+Mina · Falando de programas… onde está o deste domingo?
+
+00:14:38.680 --> 00:14:42.020
+June · «Aquí tes o programa do domingo.» Onde, avó?
+
+00:14:42.020 --> 00:14:43.330
+Mina · Sabes que?
+
+00:14:43.330 --> 00:14:46.120
+Mina · Mándame un mapa para atopar o anterior.
+
+00:14:54.000 --> 00:14:59.000
+[Capítulo 2 · Organizar a caixa de entrada]
+
+00:14:59.000 --> 00:15:05.000
+Guía · Volvamos polo sobre. Agora sabemos que a carta está aí.
+
+00:15:05.000 --> 00:15:12.000
+Guía · A mesma correspondencia. O pícnic, o ensaio e a postal son tres mensaxes distintas.
+
+00:15:12.000 --> 00:15:18.000
+Mina · Vexamos cando comeza o primeiro valse.
+
+00:15:18.000 --> 00:15:25.000
+Guía · Reservemos un lugar para os boletíns. Este é dunha empresa de sementes.
+
+00:15:25.000 --> 00:15:31.000
+Guía · Busca o cancelo azul á dereita da fila do remitente.
+
+00:15:31.000 --> 00:15:38.000
+Guía · Ábrese Edit hashtags. Unha etiqueta agrupa cartas do mesmo remitente.
+
+00:15:38.000 --> 00:15:45.000
+Guía · Escribe Newsletters arriba á esquerda. Preme en Add xunto ao nome.
+
+00:15:45.000 --> 00:15:52.000
+Guía · A nova etiqueta está á dereita. A frecha abaixo significa Filed, arquivado.
+
+00:15:52.000 --> 00:15:59.000
+Guía · O sobre indica Inbox, a frecha Filed. Comproba quen comparte a etiqueta antes de cambiala.
+
+00:15:59.000 --> 00:16:06.000
+Guía · Coidado coa papeleira vermella. Pode afectar a todos os remitentes da etiqueta.
+
+00:16:06.000 --> 00:16:12.000
+Guía · Abre o menú de arquivo sobre as mensaxes. Vexamos as cinco vistas por orde.
+
+00:16:12.000 --> 00:16:19.000
+Guía · All Excluding Filed é a vista diaria. Omite o correo arquivado.
+
+00:16:19.000 --> 00:16:25.000
+Guía · En Filed atoparás o correo apartado.
+
+00:16:25.000 --> 00:16:32.000
+Guía · Aí está. Escolleuse Filed e embaixo aparece o boletín de sementes.
+
+00:16:32.000 --> 00:16:38.000
+Guía · Priority Filed está baleiro. O boletín aparece en Filed pero aquí non.
+
+00:16:38.000 --> 00:16:45.000
+Guía · All Including Filed reúne a entrada normal e as mensaxes arquivadas.
+
+00:16:45.000 --> 00:16:53.000
+Guía · All Including Priority Filed engade o correo prioritario. Nesta caixa non hai ningún.
+
+00:16:53.000 --> 00:16:59.000
+Guía · Para unha soa etiqueta baixa un pouco. Aí está Newsletters.
+
+00:16:59.000 --> 00:17:05.000
+Mina · Podo escribir a toda a banda dunha vez?
+
+00:17:05.000 --> 00:17:12.000
+Guía · As figuras moradas xunto ao cancelo abren Mailing lists.
+
+00:17:12.000 --> 00:17:19.000
+Guía · Dálle á lista un nome que recoñezas ao escribir.
+
+00:17:19.000 --> 00:17:25.000
+Guía · Aquí é Bandstand rehearsal. Preme en Add xunto ao nome.
+
+00:17:25.000 --> 00:17:32.000
+Guía · Escolle alguén en Suggestions e engádeo coa frecha dereita.
+
+00:17:32.000 --> 00:17:39.000
+Guía · Xa hai dúas persoas á dereita. A frecha esquerda retira o membro seleccionado.
+
+00:17:39.000 --> 00:17:46.000
+Guía · Preme en OK. Ao usar a lista en Compose revisa os enderezos antes de enviar.
+
+00:17:46.000 --> 00:17:49.320
+June · Un momento. Quen vai tocar o frautín?
+
+00:17:49.320 --> 00:17:50.780
+Mina · A quen esquecín?
+
+00:17:50.780 --> 00:17:54.540
+June · O meu amiguiño da ventá? Fixo a proba.
+
+00:17:54.540 --> 00:18:00.160
+Mina · Ah, está noutra lista. Sobre todo pipas de xirasol peladas.
+
+00:18:06.000 --> 00:18:13.000
+Guía · A lista serve para enviar. Para organizar respostas usa unha etiqueta de remitente.
+
+00:18:13.000 --> 00:18:20.000
+Guía · Crea outra etiqueta para o grupo do ensaio con Filed. Deixa Newsletters como está.
+
+00:18:20.000 --> 00:18:27.000
+Guía · O sobre é deste remitente. Comproba a etiqueta e cantos remitentes ten antes de cambiar a prioridade.
+
+00:18:27.000 --> 00:18:34.000
+Guía · Mira o resultado en Priority Filed. Non mudamos a prioridade do grupo.
+
+00:18:34.000 --> 00:18:41.000
+Guía · Para borrar unha mensaxe usa a papeleira vermella da súa fila.
+
+00:18:41.000 --> 00:18:48.000
+Guía · Mira Trash á esquerda. Gardemos as cartas de Tom para o seguinte paso.
+
+00:18:48.000 --> 00:18:54.000
+Guía · Arriba na entrada hai dous controis From.
+
+00:18:54.000 --> 00:19:01.000
+Guía · O primeiro é unha data. Fixa o inicio e o final do período.
+
+00:19:01.000 --> 00:19:08.000
+Guía · All time amplía o intervalo. Mira as datas cando escollamos remitente.
+
+00:19:08.000 --> 00:19:15.000
+Guía · O segundo From é o remitente. Abre Anyone e escolle o enderezo de Tom.
+
+00:19:15.000 --> 00:19:22.000
+Guía · Tres cartas de Tom. Search Results está subliñado á esquerda e All time marcado.
+
+00:19:22.000 --> 00:19:29.000
+Guía · Marca Attachment. Só queda Bandstand rehearsal, a do programa.
+
+00:19:29.000 --> 00:19:36.000
+Guía · Desmarca Attachment. Volven as tres. Escribe rehearsal xunto a Search.
+
+00:19:36.000 --> 00:19:43.000
+Guía · Preme en Search. Hai unha carta en Search Results. Preme en Inbox para ver o orixinal.
+
+00:19:43.000 --> 00:19:49.000
+Guía · Aquí está Bandstand rehearsal na lista orixinal. Lembra o asunto.
+
+00:19:49.000 --> 00:19:55.100
+Guía · Lembras o programa perdido? Preme na chave dourada baixo os atallos web.
+
+00:19:55.100 --> 00:20:02.000
+Guía · Marca Received baixo cada posible enderezo. Unha busca abrangue todas esas caixas.
+
+00:20:02.000 --> 00:20:09.000
+Guía · Aquí deixa marcado só Received de Mina. Escribe bandstand en Must have.
+
+00:20:09.000 --> 00:20:15.000
+Guía · Preme en Search abaixo. Mira a cifra antes de cambiar a regra.
+
+00:20:15.000 --> 00:20:22.000
+Guía · Tres resultados. É a cifra inicial desta caixa.
+
+00:20:22.000 --> 00:20:29.000
+Guía · Le os tres asuntos. Son bandstand, Bandstand postcard e Bandstand rehearsal.
+
+00:20:29.000 --> 00:20:36.000
+Guía · Deixa bandstand onde está. En May have, no centro, escribe picnic.
+
+00:20:36.000 --> 00:20:43.000
+Guía · May have indica preferencia. Os de picnic van primeiro, pero quedan os tres de bandstand.
+
+00:20:43.000 --> 00:20:50.000
+Guía · Para ver o cambio substitúe picnic por waltz e preme en Search.
+
+00:20:50.000 --> 00:20:56.000
+Guía · O ensaio pasa ao primeiro posto. Baleira o campo central.
+
+00:20:56.000 --> 00:21:03.000
+Guía · Pon waltz en Must not have. Desaparece o ensaio e quedan os outros dous.
+
+00:21:03.000 --> 00:21:09.000
+Guía · Para comezar de novo escolle Reset Filter. Comproba que os tres campos estean baleiros.
+
+00:21:09.000 --> 00:21:15.000
+Mina · A banda pode ter o programa. As notas a lapis son só para min.
+
+00:21:15.000 --> 00:21:22.000
+Guía · Escolle quen verá o elemento. Mina busca a copia en Private Library.
+
+00:21:22.000 --> 00:21:30.000
+Guía · Se é grande, comproba quen pode abrir a copia compartida. Proba á parte o acceso do destinatario.
+
+00:21:30.000 --> 00:21:37.000
+Guía · Antes de quitar un elemento da fonte, abre a copia permanente e confirma que está completa.
+
+00:21:37.000 --> 00:21:44.000
+Guía · Comproba o orixinal no provedor. A vista local non indica que queda alí.
+
+00:21:44.000 --> 00:21:51.000
+Guía · Mina conserva a postal orixinal. Non compartimos nin borramos nada.
+
+00:21:51.000 --> 00:21:58.000
+Guía · Volvamos a Bandstand rehearsal. Tom pregunta polo primeiro valse e a proba de son.
+
+00:21:58.000 --> 00:22:05.000
+Guía · Busca o documento baixo a carta. En Search Results abre Attachments.
+
+00:22:05.000 --> 00:22:13.000
+Guía · O recoñecemento óptico de caracteres, OCR, converte as palabras dunha imaxe dixitalizada en texto.
+
+00:22:13.000 --> 00:22:21.000
+Guía · Podes buscar «waltz», pegar o texto nun editor ou traducilo.
+
+00:22:21.000 --> 00:22:29.000
+Guía · Se gardas só o texto adoita ocupar moito menos que a dixitalización.
+
+00:22:29.000 --> 00:22:36.000
+Guía · Escolle o PDF co asunto Bandstand rehearsal. En File name di «(no file name)».
+
+00:22:36.000 --> 00:22:43.000
+Guía · Preme en View. Aether non pode abrir o PDF local e pide comprobar se rematou a descarga.
+
+00:22:43.000 --> 00:22:50.000
+Guía · En Attachments o estado de abaixo indica que o anexo non está dispoñible localmente.
+
+00:22:50.000 --> 00:22:57.000
+Guía · Create OCR está gris. Sen abrir o documento, a hora do primeiro valse segue a ser un misterio.
+
+00:22:57.000 --> 00:22:59.320
+June · Levo as botas da sorte.
+
+00:22:59.320 --> 00:23:02.330
+Mina · Eu si sei cando te oiremos chegar.
+
+00:23:02.330 --> 00:23:06.000
+Mina · Uns dez minutos antes de que cheguen esas botas.
+
+00:23:08.000 --> 00:23:15.000
+Guía · Borra as regras de texto. Usaremos dúas cartas dun grupo anterior de oito.
+
+00:23:15.000 --> 00:23:21.000
+Guía · A primeira xa está seleccionada.
+
+00:23:21.000 --> 00:23:28.000
+Guía · Comproba o asunto. Sunday picnic fala do termo e da manta.
+
+00:23:28.000 --> 00:23:35.000
+Guía · Engade Bandstand rehearsal á selección. As dúas filas deben quedar azuis.
+
+00:23:35.000 --> 00:23:42.000
+Guía · Abaixo di dúas de oito seleccionadas. Compróbao antes de combinalas.
+
+00:23:42.000 --> 00:23:48.000
+Guía · Preme en Combine now e observa o estado abaixo.
+
+00:23:48.000 --> 00:23:54.000
+Guía · Ao cen por cento cambia a PDF ready.
+
+00:23:54.000 --> 00:24:01.000
+Guía · Usa Save combined PDF, escolle un cartafol e abre o documento gardado.
+
+00:24:01.000 --> 00:24:09.000
+Guía · Primeira páxina, Sunday picnic. Tom ten o termo e Mina leva a manta.
+
+00:24:09.000 --> 00:24:17.000
+Guía · Segunda páxina, Bandstand rehearsal. A carta fai unha pregunta. O programa vai á parte.
+
+00:24:17.000 --> 00:24:22.140
+June · «Esta vez prometo deixar sitio na cesta para os bocadillos.»
+
+00:24:22.140 --> 00:24:26.020
+June · Ai, avó. O ano pasado bebemos té na tapa.
+
+00:24:26.020 --> 00:24:28.550
+Mina · Dúas cuncas serían un detalle.
+
+00:24:28.550 --> 00:24:32.470
+June · Agarda. Non vin antes esta invitación?
+
+00:24:32.470 --> 00:24:37.340
+Mina · Dálle a volta á postal. Si, o ano pasado.
+
+00:24:37.340 --> 00:24:41.180
+Mina · Agora xuntas á de tres. Lista?
+
+00:24:41.180 --> 00:24:43.030
+Mina · E un…
+
+00:24:43.030 --> 00:24:44.770
+[O ferreiriño chía antes do «dous».]
+
+00:24:44.770 --> 00:24:46.630
+June · Adiantóuseme!
+
+00:24:46.630 --> 00:24:49.440
+Mina · Case chegamos ao dous.
+
+00:24:54.000 --> 00:25:00.000
+[Willowbank Park]
+

@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Vodnik · Kje je program nedeljskega koncerta? Prišel je po e-pošti, a na kateri naslov?
+
+00:00:06.600 --> 00:00:13.900
+Vodnik · V družini imate Gmail, Yahoo, Hotmail in naslov ponudnika interneta.
+
+00:00:13.900 --> 00:00:19.700
+Vodnik · Na dnu domače strani Aether Current takoj za metuljem kliknite modro ovojnico.
+
+00:00:19.700 --> 00:00:25.400
+Vodnik · To je plošča za pošto. Sprva je velika prazna soba.
+
+00:00:25.400 --> 00:00:31.100
+Vodnik · Obdržite naslove. Po vrsti povežite račune, ki jih smete uporabljati.
+
+00:00:31.100 --> 00:00:36.900
+Vodnik · Program lahko nato iščete v več predalih naenkrat. Pokazal vam bom, kako.
+
+00:00:36.900 --> 00:00:42.800
+Vodnik · Barvne bližnjice odpirajo spletna mesta. Za prvi račun poiščite prazno polje pod Compose.
+
+00:00:42.800 --> 00:00:48.600
+Vodnik · Kliknite puščico na desni. Izberite Add or reconnect email.
+
+00:00:48.600 --> 00:00:54.300
+Vodnik · V oknu kliknite Choose provider. Poiščite svojo poštno storitev.
+
+00:00:54.300 --> 00:01:01.100
+Vodnik · Če je ni, izberite Other provider / ISP. To bomo kmalu pokazali z Mino.
+
+00:01:01.100 --> 00:01:08.000
+Vodnik · Sledite le primeru za svoj račun. Začnimo s prijateljem Tomom.
+
+00:01:08.000 --> 00:01:15.000
+Vodnik · Tom izbere svojo storitev Yahoo Mail. Nato bomo pogledali, kaj če vaše ni.
+
+00:01:15.000 --> 00:01:21.000
+Vodnik · Tom potrebuje dvoje. Polni naslov pove Yahooju, kateri predal želi.
+
+00:01:21.000 --> 00:01:28.000
+Vodnik · Geslo aplikacije omogoči dostop programu Aether. Na spletu se Tom prijavi kot običajno.
+
+00:01:28.000 --> 00:01:35.000
+Vodnik · V Email address vnesite celoten naslov, tudi del za afno.
+
+00:01:35.000 --> 00:01:42.000
+Vodnik · Reply name je ime, ki ga vidijo drugi. Tom vpiše Tom Mercer.
+
+00:01:42.000 --> 00:01:49.000
+Vodnik · Ime je le oznaka. Če ga spremenite, predal ostane isti.
+
+00:01:49.000 --> 00:01:57.000
+Vodnik · Geslo aplikacije omogoča dostop do predala. Izberite Create app password.
+
+00:01:57.000 --> 00:02:05.000
+Vodnik · Prijavite se na Yahoo kot običajno. Zasebno potrdite identiteto.
+
+00:02:05.000 --> 00:02:12.000
+Vodnik · Če so se meniji premaknili, v pomoči poiščite gesla aplikacij. Preverite račun.
+
+00:02:12.000 --> 00:02:20.000
+Vodnik · Pod Account Security poiščite External connections in izberite Create app password.
+
+00:02:20.000 --> 00:02:27.000
+Vodnik · Aplikacijo poimenujte Aether, da jo prepoznate. Izberite Generate password. Gesla ne razkrijte.
+
+00:02:27.000 --> 00:02:35.000
+Vodnik · Prilepite geslo iz Yahooja v App password for Aether Current.
+
+00:02:35.000 --> 00:02:42.000
+Vodnik · Na svojem računalniku odločite, ali naj si ga Windows zapomni. Izberite Connect.
+
+00:02:42.000 --> 00:02:49.000
+Vodnik · Connect je siv, ker so zasebna polja prazna. Tomovega računa na zaslonu nismo povezali.
+
+00:02:49.000 --> 00:02:54.000
+Mina · Ali za Mailo potrebujem drug naslov?
+
+00:02:54.000 --> 00:02:59.000
+Vodnik · Obdrži svojega, Mina. Nazaj na seznam.
+
+00:02:59.000 --> 00:03:05.000
+Vodnik · Za storitev, ki je ni, izberite Other provider / ISP.
+
+00:03:05.000 --> 00:03:13.000
+Vodnik · Tu je Minin obrazec. Potrebuje tudi nastavitve prejete in odhodne pošte pri ponudniku.
+
+00:03:13.000 --> 00:03:20.000
+Vodnik · Vnesite polni naslov in ime, ki ga bodo bralci videli ob odgovoru.
+
+00:03:20.000 --> 00:03:28.000
+Vodnik · Pri Email or app password ponudnik določi, katero geslo potrebuje aplikacija.
+
+00:03:28.000 --> 00:03:35.000
+Vodnik · Pri Mailu so gesla aplikacij v varnostnih nastavitvah. Za ustvarjanje je potrebno dvostopenjsko preverjanje.
+
+00:03:35.000 --> 00:03:42.000
+Vodnik · Trenutne strežnike Mailo poiščite pod sinhronizacijo v možnostih spletne pošte.
+
+00:03:42.000 --> 00:03:49.000
+Vodnik · Primerjajte strežnike, vrata in varnost z najnovejšimi navodili ponudnika.
+
+00:03:49.000 --> 00:03:57.000
+Vodnik · IMAP prejema pošto. Mina uporablja mail.mailo.com, vrata 993, s SSL/TLS.
+
+00:03:57.000 --> 00:04:05.000
+Vodnik · SMTP pošilja. Spet mail.mailo.com, tokrat vrata 465 in SSL/TLS.
+
+00:04:05.000 --> 00:04:12.000
+Mina · Aha, imeni sta enaki. Paziti moram na ti dve številki.
+
+00:04:12.000 --> 00:04:20.000
+Vodnik · Preverite obe vrstici in izberite Connect. Aether pred shranjevanjem preizkusi obe povezavi.
+
+00:04:20.000 --> 00:04:28.000
+Vodnik · Se je zataknilo? Kateri gumb je siv in na čigavi strani ste?
+
+00:04:28.000 --> 00:04:36.000
+Vodnik · Poglejte Tomov obrazec. Ime je vpisal. Kaj manjka?
+
+00:04:36.000 --> 00:04:44.000
+Vodnik · Naslov in geslo aplikacije sta še prazna.
+
+00:04:44.000 --> 00:04:52.000
+Vodnik · Kaj če ponudnikova stran ne dovoli ustvariti gesla aplikacije?
+
+00:04:52.000 --> 00:05:00.000
+Vodnik · Lahko tam berete pošto? Če ne, najprej rešite to z njimi.
+
+00:05:00.000 --> 00:05:08.000
+Vodnik · Če lahko, v pomoči poiščite poštne aplikacije drugih ponudnikov. To so programi kot ta.
+
+00:05:08.000 --> 00:05:16.000
+Vodnik · Nekateri zahtevajo odobritev aplikacije na spletu. Drugi izdajo ločeno geslo.
+
+00:05:16.000 --> 00:05:24.000
+Vodnik · Če možnosti ni, preverite, ali zahtevajo dvostopenjsko potrditev identitete.
+
+00:05:24.000 --> 00:05:32.000
+Vodnik · Nov račun? Vprašajte, ali je treba počakati. Vsak ponudnik ima svoja pravila.
+
+00:05:32.000 --> 00:05:40.000
+Vodnik · Yahoo priporoča brskalnik, s katerim se prijavljate že več dni.
+
+00:05:40.000 --> 00:05:48.000
+Vodnik · V službi ali šoli bo morda moral poštne aplikacije dovoliti skrbnik.
+
+00:05:48.000 --> 00:05:56.000
+Vodnik · Vprašajte, ali lahko svoj naslov uporabljate v drugi aplikaciji in kako se prijavite.
+
+00:05:56.000 --> 00:06:04.000
+Vodnik · Povejte, katera možnost manjka. Gesla in potrditvene kode zadržite zase.
+
+00:06:04.000 --> 00:06:12.000
+Vodnik · Po povezavi prosite prijatelja, naj vam piše. Odgovorite in preverite, ali je odgovor dobil.
+
+00:06:12.000 --> 00:06:20.000
+Vodnik · Če pride le njegovo pismo, preverite odhodno pošto. Dohodne ne spreminjajte.
+
+00:06:20.000 --> 00:06:28.000
+Vodnik · Če lahko le pošiljate, primerjajte dohodne nastavitve z navodili ponudnika.
+
+00:06:28.000 --> 00:06:35.600
+Vodnik · Dodajte račun v istem meniju pod Compose. Z izbiro naslova zamenjate predal.
+
+00:06:35.600 --> 00:06:42.000
+Vodnik · To je Minin predal. Poiščite Tomovo pismo z zadevo The Bandstand.
+
+00:06:42.000 --> 00:06:47.120
+Vodnik · Mina je iz New Yorka prišla k prijatelju Tomu na otok Vancouver.
+
+00:06:47.120 --> 00:06:52.360
+Vodnik · To je June, Tomova devetletna vnukinja. Mama jo je pripeljala v dvorano.
+
+00:06:52.360 --> 00:06:56.680
+Vodnik · Z Mino vadi za nedeljski koncert. June igra klavir.
+
+00:06:56.680 --> 00:07:02.600
+Vodnik · Tom je doma v klavirski klopi našel razglednico in o njej pisal Mini.
+
+00:07:02.600 --> 00:07:06.380
+June · Poslušaj. Dedek ti je pisal.
+
+00:07:06.380 --> 00:07:10.720
+June · »Naj ti jo skeniram za album?« Ah, dedek.
+
+00:07:10.720 --> 00:07:14.730
+June · To razglednico sem imela za kazalo v prvem učbeniku za klavir.
+
+00:07:14.730 --> 00:07:17.330
+Mina · Kdaj si ga nazadnje odprla?
+
+00:07:17.330 --> 00:07:20.620
+June · Nisem dosegla pedalov.
+
+00:07:20.620 --> 00:07:25.000
+Mina · Tam je rdeča zastavica! Mi pošlješ sliko?
+
+00:07:25.000 --> 00:07:31.000
+Vodnik · Odprite sporočilo za branje. Tu je še eno Tomovo pismo o vaji.
+
+00:07:31.000 --> 00:07:38.000
+Vodnik · Prva modra puščica zgoraj desno odgovori pošiljatelju.
+
+00:07:38.000 --> 00:07:45.000
+Vodnik · Pred pošiljanjem preverite naslov v To. Sem spada v novem sporočilu.
+
+00:07:45.000 --> 00:07:51.000
+Vodnik · Tom na Yahooju vidi Minin odgovor. Da, samo stran s sliko.
+
+00:07:51.000 --> 00:07:57.000
+Mina · Pusti robove, prosim. Všeč so mi obrabljeni vogali.
+
+00:07:57.000 --> 00:08:01.160
+June · V nedeljo igram klavir. Še enkrat vadiva štetje?
+
+00:08:01.160 --> 00:08:03.520
+Mina · Do kod sem prišla zadnjič?
+
+00:08:03.520 --> 00:08:07.640
+June · Začela sem igrati, ko si pred štetjem zajela sapo.
+
+00:08:13.000 --> 00:08:19.000
+Vodnik · V pošti izberite Compose zgoraj levo.
+
+00:08:19.000 --> 00:08:26.000
+Vodnik · New message združuje naslove, zadevo in prostor za pisanje.
+
+00:08:26.000 --> 00:08:33.000
+Vodnik · Najprej preverite From. Mina začne zadevo z Bandstand rehearsal.
+
+00:08:33.000 --> 00:08:40.000
+Vodnik · Napišite nekaj besed. Osnutek je koristen tudi brez prejemnika.
+
+00:08:40.000 --> 00:08:46.000
+Vodnik · Zaprite nedokončano sporočilo s križcem zgoraj desno.
+
+00:08:46.000 --> 00:08:52.000
+Vodnik · Odprite Drafts. Čaka eno sporočilo.
+
+00:08:52.000 --> 00:08:59.000
+Vodnik · Izberite štetje po zadevi. Poiščite prvo napisano vrstico.
+
+00:08:59.000 --> 00:09:06.000
+Vodnik · Besedilo je spet v Compose. Za pošiljanje manjka Tomov naslov.
+
+00:09:06.000 --> 00:09:13.000
+Vodnik · Mikrofon na koncu To odpre Audio email.
+
+00:09:13.000 --> 00:09:20.000
+Vodnik · Vidite sliko kamere v živo. Zaradi zasebnosti smo jo zakrili.
+
+00:09:20.000 --> 00:09:27.000
+Vodnik · Attach dovoljuje deset sekund. Tu je izbran Stream audio za minuto.
+
+00:09:27.000 --> 00:09:34.000
+Vodnik · Pri pretakanju mora biti BBS ob prejemu na spletu. Za kratko štetje izberite Attach.
+
+00:09:34.000 --> 00:09:42.000
+Vodnik · Ko ste pripravljeni, pritisnite Record. Pred štetjem počakajte eno dobo.
+
+00:09:42.000 --> 00:09:49.000
+Mina · Ena… dve… tri. Krasno! Prišla sem do tri.
+
+00:09:49.000 --> 00:09:57.000
+Vodnik · Pred pošiljanjem poslušajte posnetek in preverite To. V Mininem osnutku še manjka Tomov naslov.
+
+00:09:57.000 --> 00:10:05.000
+Vodnik · To je še osnutek. Ni zvočne priloge za predvajanje v Aetherju ali Yahooju.
+
+00:10:05.000 --> 00:10:11.000
+Mina · Počakaj. Na polici imamo občinstvo.
+
+00:10:11.000 --> 00:10:18.000
+Vodnik · Ob mikrofonu kliknite kamero za Video email.
+
+00:10:18.000 --> 00:10:24.000
+Vodnik · Predogled je nad Record. Pod gumbom sta dva načina pošiljanja.
+
+00:10:24.000 --> 00:10:31.000
+Vodnik · Attach omogoča priložiti desetsekundni posnetek.
+
+00:10:31.000 --> 00:10:38.000
+Vodnik · Izbran je Stream video. Mina ima do šestdeset sekund.
+
+00:10:38.000 --> 00:10:46.000
+Vodnik · Preberite obvestilo. BBS mora biti na spletu, ko druga oseba prejme pošto.
+
+00:10:46.000 --> 00:10:52.000
+Vodnik · Prizor je zaigran. Opazujte vejo pred Mininim oknom.
+
+00:10:52.000 --> 00:10:58.010
+[Sinica se oglasi in odleti.]
+
+00:10:58.010 --> 00:11:00.080
+June · Se je pravkar priklonil?
+
+00:11:00.080 --> 00:11:04.000
+Mina · Da. Dodatek igra v živi meji.
+
+00:11:07.000 --> 00:11:14.000
+Vodnik · Ustavite snemanje in si oglejte posnetek. Pred potrditvijo izberite sliko za kartico.
+
+00:11:14.000 --> 00:11:21.000
+Vodnik · Sledimo drugemu primeru do Mininega predala.
+
+00:11:21.000 --> 00:11:28.000
+Vodnik · Navadna priloga MP4. Pod sporočilom poiščite video ploščico.
+
+00:11:28.000 --> 00:11:35.000
+Vodnik · Tom je v To. Mina se je dodala v Bcc za skrito kopijo.
+
+00:11:35.000 --> 00:11:41.000
+Vodnik · Zeleno papirnato letalo pošlje sporočilo. Preverite prejemnikov predal.
+
+00:11:41.000 --> 00:11:48.000
+Vodnik · Tu je Minina kopija. Pod sporočilom poiščite sličico videa.
+
+00:11:48.000 --> 00:11:55.000
+Vodnik · Kliknite jo. Aether odpre MP4 in pokaže let sinice.
+
+00:11:55.000 --> 00:12:03.000
+Vodnik · Mina je dobila datoteko. Na spletu pri isti zadevi poiščite predvajalnik, prenos ali povezavo.
+
+00:12:03.000 --> 00:12:10.000
+Vodnik · Aether prilogo predvaja. Yahoo in pretakanje moramo preizkusiti ločeno.
+
+00:12:10.000 --> 00:12:17.000
+Vodnik · Zdaj stran s sliko. Mina pošlje sken Tomu in obdrži kopijo.
+
+00:12:17.000 --> 00:12:23.000
+Vodnik · S sponko pri To priložite navadno datoteko.
+
+00:12:23.000 --> 00:12:30.000
+Vodnik · Pred klikom na Send preverite sličico in ime datoteke pod pismom.
+
+00:12:30.000 --> 00:12:37.000
+Vodnik · V Outbox razglednica čaka na pošiljanje.
+
+00:12:37.000 --> 00:12:44.000
+Vodnik · Nato poglejte v Sent. Preverite mapo in zadevo.
+
+00:12:44.000 --> 00:12:50.000
+Vodnik · Na drugi strani Mina odpre kopijo v Aetherju.
+
+00:12:50.000 --> 00:12:57.000
+Vodnik · Fotografija je v pismu, sličica med prilogami.
+
+00:12:57.000 --> 00:13:01.440
+Vodnik · Desni klik na sličico za predogled, shranjevanje ali tiskanje.
+
+00:13:01.440 --> 00:13:03.160
+[Razglednica zapolni zaslon.]
+
+00:13:03.160 --> 00:13:04.000
+[Raca zagaga.]
+
+00:13:04.000 --> 00:13:10.000
+Mina · Šla bo v album poleg nedeljskih programov.
+
+00:13:10.000 --> 00:13:17.000
+Vodnik · Knjige spodaj odprejo knjižnico. Sliko lahko pošljete tudi s shranjenim Echo.
+
+00:13:17.000 --> 00:13:24.000
+Vodnik · Začnite s sliko in naslovom. Kartico bomo imenovali Willowbank Park.
+
+00:13:24.000 --> 00:13:26.000
+Vodnik · Tu so kategorije.
+
+00:13:26.000 --> 00:13:28.000
+[Odprite Print, nato Documents.]
+
+00:13:28.000 --> 00:13:31.000
+[Pojdite na vrh. Spirala je »Create Echo«.]
+
+00:13:31.000 --> 00:13:38.000
+Vodnik · V osnutku kliknite spiralo ob sponki, da najdete shranjeno kartico.
+
+00:13:38.000 --> 00:13:45.000
+Vodnik · V Attach Echo from Library izberite levo mapo in desno kartico.
+
+00:13:45.000 --> 00:13:52.000
+Vodnik · Brez izbrane kartice je Attach siv. Pred pošiljanjem preverite mapo in kartico.
+
+00:13:52.000 --> 00:13:59.000
+Vodnik · Za prejeto gradivo v knjižnici odprite Incoming Feeds in izberite Email.
+
+00:13:59.000 --> 00:14:06.000
+Vodnik · Uporabite račun prejemnika in poiščite datum prejema.
+
+00:14:06.000 --> 00:14:13.000
+Vodnik · Opazite ničlo pri Mini. JPEG je v pošti, a tu ni kartice za razvrstitev po datumu.
+
+00:14:13.000 --> 00:14:20.000
+Vodnik · Tu sta oba cilja. Za shranitev kartice poiščite Move to permanent Library.
+
+00:14:20.000 --> 00:14:27.000
+Vodnik · Mina želi kopijo v Private Library. Public Library je za skupno rabo.
+
+00:14:27.000 --> 00:14:34.000
+Vodnik · Po premiku odprite ciljno mapo in preverite sliko. Izvirnik ostaja v pošti.
+
+00:14:34.000 --> 00:14:38.680
+Mina · Ko smo pri programih… kje je ta za nedeljo?
+
+00:14:38.680 --> 00:14:42.020
+June · »Tu je nedeljski program.« Kje, dedek?
+
+00:14:42.020 --> 00:14:43.330
+Mina · Veš kaj?
+
+00:14:43.330 --> 00:14:46.120
+Mina · Pošlji mi zemljevid do prejšnjega.
+
+00:14:54.000 --> 00:14:59.000
+[2. poglavje · Uredite prejeto pošto]
+
+00:14:59.000 --> 00:15:05.000
+Vodnik · Nazaj skozi ovojnico. Zdaj vemo, da je pismo nekje tam.
+
+00:15:05.000 --> 00:15:12.000
+Vodnik · Ista pošta. Piknik, vaja in razglednica so tri različna sporočila.
+
+00:15:12.000 --> 00:15:18.000
+Mina · Ugotovimo, kdaj se začne prvi valček.
+
+00:15:18.000 --> 00:15:25.000
+Vodnik · Dajmo novicam svoj prostor. Tu je naročnina pri prodajalcu semen.
+
+00:15:25.000 --> 00:15:31.000
+Vodnik · Desno v vrstici pošiljatelja poiščite modro lojtro.
+
+00:15:31.000 --> 00:15:38.000
+Vodnik · Odpre se Edit hashtags. Oznaka združi pisma istega pošiljatelja.
+
+00:15:38.000 --> 00:15:45.000
+Vodnik · Zgoraj levo vpišite Newsletters. Ob imenu kliknite Add.
+
+00:15:45.000 --> 00:15:52.000
+Vodnik · Nova oznaka je desno. Puščica navzdol pomeni Filed, arhivirano.
+
+00:15:52.000 --> 00:15:59.000
+Vodnik · Ovojnica izbere Inbox, puščica Filed. Pred spremembo preverite, kdo uporablja oznako.
+
+00:15:59.000 --> 00:16:06.000
+Vodnik · Pazite na rdeči koš. Lahko vpliva na vse pošiljatelje z oznako.
+
+00:16:06.000 --> 00:16:12.000
+Vodnik · Nad sporočili odprite meni razvrščanja. Poglejmo vseh pet pogledov po vrsti.
+
+00:16:12.000 --> 00:16:19.000
+Vodnik · All Excluding Filed je običajen pogled brez arhivirane pošte.
+
+00:16:19.000 --> 00:16:25.000
+Vodnik · V Filed najdete odložene novice.
+
+00:16:25.000 --> 00:16:32.000
+Vodnik · Tu so. Izbran je Filed in spodaj vidite novice o semenih.
+
+00:16:32.000 --> 00:16:38.000
+Vodnik · Priority Filed je prazen. Novice so v Filed, ne pa tu.
+
+00:16:38.000 --> 00:16:45.000
+Vodnik · All Including Filed združuje običajno in arhivirano pošto.
+
+00:16:45.000 --> 00:16:53.000
+Vodnik · All Including Priority Filed doda prednostno pošto. Tu je ni.
+
+00:16:53.000 --> 00:16:59.000
+Vodnik · Za posamezno oznako poglejte nižje. Tu je Newsletters.
+
+00:16:59.000 --> 00:17:05.000
+Mina · Lahko pišem vsej godbi hkrati?
+
+00:17:05.000 --> 00:17:12.000
+Vodnik · Vijolične figure ob lojtri odprejo Mailing lists.
+
+00:17:12.000 --> 00:17:19.000
+Vodnik · Dajte seznamu ime, ki ga boste pri pisanju prepoznali.
+
+00:17:19.000 --> 00:17:25.000
+Vodnik · Tu Bandstand rehearsal. Ob imenu kliknite Add.
+
+00:17:25.000 --> 00:17:32.000
+Vodnik · Izberite nekoga v Suggestions in ga dodajte z desno puščico.
+
+00:17:32.000 --> 00:17:39.000
+Vodnik · Desno sta dva. Leva puščica odstrani izbranega člana.
+
+00:17:39.000 --> 00:17:46.000
+Vodnik · Kliknite OK. V Compose pred pošiljanjem preverite naslove seznama.
+
+00:17:46.000 --> 00:17:49.320
+June · Počakaj. Kdo bo igral pikolo?
+
+00:17:49.320 --> 00:17:50.780
+Mina · Koga sem pozabila?
+
+00:17:50.780 --> 00:17:54.540
+June · Mojega prijatelja z okenske police? Bil je na avdiciji.
+
+00:17:54.540 --> 00:18:00.160
+Mina · Ta je na drugem seznamu. Predvsem olupljene sončnice.
+
+00:18:06.000 --> 00:18:13.000
+Vodnik · Seznam je za pošiljanje. Odgovore uredite z oznako pošiljatelja.
+
+00:18:13.000 --> 00:18:20.000
+Vodnik · Skupini za vaje dajte svojo oznako s Filed. Newsletters pustite pri miru.
+
+00:18:20.000 --> 00:18:27.000
+Vodnik · Ovojnica pripada temu pošiljatelju. Pred spremembo prednosti preverite oznako in število pošiljateljev.
+
+00:18:27.000 --> 00:18:34.000
+Vodnik · Preverite rezultat v Priority Filed. Prednosti skupine nismo spremenili.
+
+00:18:34.000 --> 00:18:41.000
+Vodnik · Eno sporočilo zavržete z rdečim košem v njegovi vrstici.
+
+00:18:41.000 --> 00:18:48.000
+Vodnik · Preverite Trash levo. Tomova pisma še potrebujemo.
+
+00:18:48.000 --> 00:18:54.000
+Vodnik · Na vrhu prejete pošte sta dve polji From.
+
+00:18:54.000 --> 00:19:01.000
+Vodnik · Prvo je datum. Nastavite začetek in konec obdobja.
+
+00:19:01.000 --> 00:19:08.000
+Vodnik · All time razširi obdobje. Pri izbiri pošiljatelja opazujte datume.
+
+00:19:08.000 --> 00:19:15.000
+Vodnik · Drugi From je pošiljatelj. Odprite Anyone in izberite Tomov naslov.
+
+00:19:15.000 --> 00:19:22.000
+Vodnik · Tri pisma od Toma. Levo je podčrtano Search Results in označeno All time.
+
+00:19:22.000 --> 00:19:29.000
+Vodnik · Označite Attachment. Ostane samo Bandstand rehearsal s programom.
+
+00:19:29.000 --> 00:19:36.000
+Vodnik · Odstranite kljukico. Vsa tri so nazaj. Ob Search napišite rehearsal.
+
+00:19:36.000 --> 00:19:43.000
+Vodnik · Kliknite Search. Eno pismo v Search Results. Prek Inbox preverite izvirnik.
+
+00:19:43.000 --> 00:19:49.000
+Vodnik · Tu je Bandstand rehearsal na prvotnem seznamu. Zapomnite si zadevo.
+
+00:19:49.000 --> 00:19:55.100
+Vodnik · Se spomnite programa? Kliknite zlati ključ pod spletnimi bližnjicami.
+
+00:19:55.100 --> 00:20:02.000
+Vodnik · Pod vsakim možnim naslovom označite Received. Eno iskanje pregleda vse predale.
+
+00:20:02.000 --> 00:20:09.000
+Vodnik · Tu pustite le Minin Received. V Must have napišite bandstand.
+
+00:20:09.000 --> 00:20:15.000
+Vodnik · Spodaj kliknite Search. Pred spremembo pravila preverite število.
+
+00:20:15.000 --> 00:20:22.000
+Vodnik · Trije rezultati. To je začetno število za ta predal.
+
+00:20:22.000 --> 00:20:29.000
+Vodnik · Preberite tri zadeve. bandstand, Bandstand postcard in Bandstand rehearsal.
+
+00:20:29.000 --> 00:20:36.000
+Vodnik · Pustite bandstand na mestu. V srednje polje May have napišite picnic.
+
+00:20:36.000 --> 00:20:43.000
+Vodnik · May have daje prednost. Najprej zadetki s picnic, a ostanejo vsi trije z bandstand.
+
+00:20:43.000 --> 00:20:50.000
+Vodnik · Za vidno spremembo zamenjajte picnic z waltz in kliknite Search.
+
+00:20:50.000 --> 00:20:56.000
+Vodnik · Vaja je prva. Zdaj izpraznite srednje polje.
+
+00:20:56.000 --> 00:21:03.000
+Vodnik · V Must not have vpišite waltz. Vaja izgine, druga dva ostaneta.
+
+00:21:03.000 --> 00:21:09.000
+Vodnik · Za nov začetek izberite Reset Filter. Preverite, da so vsa tri polja prazna.
+
+00:21:09.000 --> 00:21:15.000
+Mina · Godba lahko dobi program. Opombe s svinčnikom so le zame.
+
+00:21:15.000 --> 00:21:22.000
+Vodnik · Izberite, kdo bo videl predmet. Mina išče kopijo v Private Library.
+
+00:21:22.000 --> 00:21:30.000
+Vodnik · Pri veliki datoteki preverite, kdo lahko odpre skupno kopijo. Dostop prejemnika preizkusite posebej.
+
+00:21:30.000 --> 00:21:37.000
+Vodnik · Pred odstranitvijo iz vira odprite trajno kopijo in preverite, ali je cela.
+
+00:21:37.000 --> 00:21:44.000
+Vodnik · Posebej preverite izvirnik pri ponudniku. Lokalni pogled ne pokaže, kaj je ostalo tam.
+
+00:21:44.000 --> 00:21:51.000
+Vodnik · Mina obdrži izvirnik. Ničesar nismo delili ali brisali.
+
+00:21:51.000 --> 00:21:58.000
+Vodnik · Nazaj k Bandstand rehearsal. Tom sprašuje o prvem valčku in tonski vaji.
+
+00:21:58.000 --> 00:22:05.000
+Vodnik · Pod pismom poiščite dokument. V Search Results odprite Attachments.
+
+00:22:05.000 --> 00:22:13.000
+Vodnik · Optično prepoznavanje znakov, OCR, spremeni besede na skenu v besedilo.
+
+00:22:13.000 --> 00:22:21.000
+Vodnik · Lahko iščete »waltz«, prilepite besedilo v urejevalnik ali ga prevedete.
+
+00:22:21.000 --> 00:22:29.000
+Vodnik · Samo besedilo običajno zavzame precej manj prostora kot sken.
+
+00:22:29.000 --> 00:22:36.000
+Vodnik · Izberite PDF z zadevo Bandstand rehearsal. Pod File name je »(no file name)«.
+
+00:22:36.000 --> 00:22:43.000
+Vodnik · Kliknite View. Aether ne more odpreti lokalnega PDF-ja in prosi, da preverite dokončanje prenosa.
+
+00:22:43.000 --> 00:22:50.000
+Vodnik · V Attachments stanje spodaj sporoča, da priloga ni dostopna lokalno.
+
+00:22:50.000 --> 00:22:57.000
+Vodnik · Create OCR je siv. Brez skena ostaja čas prvega valčka uganka.
+
+00:22:57.000 --> 00:22:59.320
+June · Nosim svoje srečne škornje.
+
+00:22:59.320 --> 00:23:02.330
+Mina · Jaz vem, kdaj te bomo slišali prihajati.
+
+00:23:02.330 --> 00:23:06.000
+Mina · Deset minut preden pridejo škornji.
+
+00:23:08.000 --> 00:23:15.000
+Vodnik · Počistite pravila za besedilo. Vzemimo dve pismi iz prejšnje osmerice.
+
+00:23:15.000 --> 00:23:21.000
+Vodnik · Prvo je že izbrano.
+
+00:23:21.000 --> 00:23:28.000
+Vodnik · Preverite zadevo. Sunday picnic govori o termovki in odeji.
+
+00:23:28.000 --> 00:23:35.000
+Vodnik · Dodajte Bandstand rehearsal v izbor. Obe vrstici morata biti modri.
+
+00:23:35.000 --> 00:23:42.000
+Vodnik · Spodaj sta izbrani dve od osmih. Preverite pred združitvijo.
+
+00:23:42.000 --> 00:23:48.000
+Vodnik · Kliknite Combine now in opazujte stanje spodaj.
+
+00:23:48.000 --> 00:23:54.000
+Vodnik · Pri sto odstotkih se spremeni v PDF ready.
+
+00:23:54.000 --> 00:24:01.000
+Vodnik · Uporabite Save combined PDF, izberite mapo in odprite shranjeni dokument.
+
+00:24:01.000 --> 00:24:09.000
+Vodnik · Prva stran, Sunday picnic. Tom ima termovko. Mina prinese odejo.
+
+00:24:09.000 --> 00:24:17.000
+Vodnik · Druga stran, Bandstand rehearsal. Pismo vsebuje vprašanje. Program je posebej.
+
+00:24:17.000 --> 00:24:22.140
+June · »Obljubim, da tokrat v košari pustim prostor za sendviče.«
+
+00:24:22.140 --> 00:24:26.020
+June · Ah, dedek. Lani smo pili čaj iz pokrova.
+
+00:24:26.020 --> 00:24:28.550
+Mina · Dve skodelici bi bili lepi.
+
+00:24:28.550 --> 00:24:32.470
+June · Čakaj. Nisem že videla tega vabila?
+
+00:24:32.470 --> 00:24:37.340
+Mina · Obrni razglednico. Ja, lani.
+
+00:24:37.340 --> 00:24:41.180
+Mina · Zdaj skupaj na tri. Pripravljena?
+
+00:24:41.180 --> 00:24:43.030
+Mina · In ena…
+
+00:24:43.030 --> 00:24:44.770
+[Sinica zapiska pred »dve«.]
+
+00:24:44.770 --> 00:24:46.630
+June · Prehitel me je!
+
+00:24:46.630 --> 00:24:49.440
+Mina · Skoraj do dve.
+
+00:24:54.000 --> 00:25:00.000
+[Willowbank Park]
+

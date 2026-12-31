@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Giya · Asa ang programa sa konsiyerto sa Domingo? Naay nag-email, pero sa unsang adres?
+
+00:00:06.600 --> 00:00:13.900
+Giya · Ang inyong pamilya may Gmail, Yahoo, Hotmail ug adres sa inyong internet provider.
+
+00:00:13.900 --> 00:00:19.700
+Giya · Sa ubos sa home page sa Aether Current, i-klik ang asul nga sobre sunod sa alibangbang.
+
+00:00:19.700 --> 00:00:25.400
+Giya · Kini ang dashboard sa sulat. Sa unang abli mura kinig dakong lawak nga walay sulod.
+
+00:00:25.400 --> 00:00:31.100
+Giya · Padayon sa inyong mga adres. Tagsa-tagsa ikonektar ang mga account nga gitugotan nimong gamiton.
+
+00:00:31.100 --> 00:00:36.900
+Giya · Dayon mapangita ang programa sa daghang inbox sa makausa. Ipakita nako.
+
+00:00:36.900 --> 00:00:42.800
+Giya · Ang dekolor nga mga shortcut moabli og website. Pangitaa ang blangkong kahon ubos sa Compose.
+
+00:00:42.800 --> 00:00:48.600
+Giya · I-klik ang gamayng pana sa tuo. Pilia ang Add or reconnect email.
+
+00:00:48.600 --> 00:00:54.300
+Giya · Sa bag-ong bintana, i-klik ang Choose provider. Pangitaa ang tig-alagad sa imong email.
+
+00:00:54.300 --> 00:01:01.100
+Giya · Kon wala, pilia ang Other provider / ISP. Atong sulayan uban ni Mina unya.
+
+00:01:01.100 --> 00:01:08.000
+Giya · Sunda lang ang pananglitan nga haum sa imong account. Unahon nato si Tom.
+
+00:01:08.000 --> 00:01:15.000
+Giya · Yahoo ang kang Tom, busa Yahoo Mail ang iyang gipili. Sunod ang wala sa listahan.
+
+00:01:15.000 --> 00:01:21.000
+Giya · Duha ang gikinahanglan ni Tom. Ang tibuok adres nagpaila sa Yahoo kon unsang mailbox.
+
+00:01:21.000 --> 00:01:28.000
+Giya · Ang app password nagtugot sa Aether sa paggamit niini. Sama gihapon ang pagsulod ni Tom sa Yahoo sa web.
+
+00:01:28.000 --> 00:01:35.000
+Giya · Sa Email address, isulod ang tibuok adres, apil ang human sa @.
+
+00:01:35.000 --> 00:01:42.000
+Giya · Ang Reply name mao ang ngalan nga makita sa makadawat. Tom Mercer ang gamit ni Tom.
+
+00:01:42.000 --> 00:01:49.000
+Giya · Tatak ra kini. Bisan usbon, mao gihapon ang mailbox nga maablihan.
+
+00:01:49.000 --> 00:01:57.000
+Giya · Aron magamit sa Aether kini nga mailbox, pilia ang Create app password.
+
+00:01:57.000 --> 00:02:05.000
+Giya · Sulod sa kaugalingong account sa Yahoo sama sa naandan. Pribadoha ang pagpanghimatuod sa kinsa ka.
+
+00:02:05.000 --> 00:02:12.000
+Giya · Kon nabalhin ang menu, pangitaa ang “app passwords” sa Yahoo Help. Siguroa nga hustong account.
+
+00:02:12.000 --> 00:02:20.000
+Giya · Sa Account Security pangitaa ang External connections ug pilia ang Create app password.
+
+00:02:20.000 --> 00:02:27.000
+Giya · Nganli og Aether aron mailhan unya. Pilia ang Generate password ug isekreto ang resulta.
+
+00:02:27.000 --> 00:02:35.000
+Giya · Balik dinhi ug ipapilit ang password nga gihimo sa Yahoo sa App password for Aether Current.
+
+00:02:35.000 --> 00:02:42.000
+Giya · Sa imong PC, hukmi kon ipahinumdom ba kini sa Windows. Dayon pilia ang Connect.
+
+00:02:42.000 --> 00:02:49.000
+Giya · Abohon ang Connect kay blangko ang pribadong mga kahon. Wala namo gikonektar dinhi ang account ni Tom.
+
+00:02:49.000 --> 00:02:54.000
+Mina · Kinahanglan ba kog laing adres sa Mailo?
+
+00:02:54.000 --> 00:02:59.000
+Giya · Magamit ra ang imo, Mina. Balik ta sa listahan.
+
+00:02:59.000 --> 00:03:05.000
+Giya · Kon wala sa listahan, pilia ang Other provider / ISP.
+
+00:03:05.000 --> 00:03:13.000
+Giya · Kini ang tibuok porma ni Mina. Kinahanglan usab ang mga takda sa pagsulod ug paggawas sa sulat.
+
+00:03:13.000 --> 00:03:20.000
+Giya · Isulat ang tibuok adres ug ang ngalan nga gusto nimong makita nila sa imong tubag.
+
+00:03:20.000 --> 00:03:28.000
+Giya · Ang provider maoy magbuot kon password sa email o sa app ang gikinahanglan.
+
+00:03:28.000 --> 00:03:35.000
+Giya · Sa Mailo, adto sa Options ug Security. Kinahanglag duha ka lakang sa pagpamatuod aron makahimo og app password.
+
+00:03:35.000 --> 00:03:42.000
+Giya · Para sa kasamtangang server sa Mailo, ablihi ang Options sa webmail ug pangitaa ang Synchronization.
+
+00:03:42.000 --> 00:03:49.000
+Giya · Itandi ang matag ngalan sa server, port ug seguridad sa labing bag-ong giya sa provider.
+
+00:03:49.000 --> 00:03:57.000
+Giya · IMAP ang modawat. Si Mina naggamit sa mail.mailo.com, port 993, SSL/TLS.
+
+00:03:57.000 --> 00:04:05.000
+Giya · SMTP ang mopadala. Mao gihapong mail.mailo.com, port 465, SSL/TLS.
+
+00:04:05.000 --> 00:04:12.000
+Mina · Ah, pareho ang ngalan. Kanang duha ka gagmayng numero ang bantayan nako.
+
+00:04:12.000 --> 00:04:20.000
+Giya · Susihon ang duha ka linya ug pilia ang Connect. Sulayan sa Aether ang duha sa dili pa itipig ang account.
+
+00:04:20.000 --> 00:04:28.000
+Giya · Kon masangit, unsang butona ang abohon ug kang kinsang panid ang imong gitan-aw?
+
+00:04:28.000 --> 00:04:36.000
+Giya · Tan-awa ang porma ni Tom. Nakasulat na ang ngalan. Unsay kulang?
+
+00:04:36.000 --> 00:04:44.000
+Giya · Blangko pa ang email ug app password.
+
+00:04:44.000 --> 00:04:52.000
+Giya · Unsa man kon ang website sa provider dili motugot pagmugna og app password?
+
+00:04:52.000 --> 00:05:00.000
+Giya · Makabasa ka ba og sulat didto? Kon dili, ipasulbad una nila.
+
+00:05:00.000 --> 00:05:08.000
+Giya · Kon oo, pangitaa ang “third-party mail apps” sa Help Centre. Mga programa sama niini.
+
+00:05:08.000 --> 00:05:16.000
+Giya · Ang uban nangayog pagtugot sa website. Ang uban mohatag og lahing password.
+
+00:05:16.000 --> 00:05:24.000
+Giya · Kon walay kapilian, susiha kon kinahanglan ang ikaduhang pagpamatuod nga ikaw gayod.
+
+00:05:24.000 --> 00:05:32.000
+Giya · Bag-o ang account? Pangutan-a kon kinahanglan maghulat. Lahi-lahi ang mga lagda.
+
+00:05:32.000 --> 00:05:40.000
+Giya · Sugyot sa Yahoo ang browser nga pila na ka adlaw nimong gigamit sa pagsulod.
+
+00:05:40.000 --> 00:05:48.000
+Giya · Sa trabaho o eskuylahan, basig kinahanglan tugotan sa tig-atiman sa account ang mga app.
+
+00:05:48.000 --> 00:05:56.000
+Giya · Ingon ani akong ipangutana. Magamit ba nako ang adres sa laing app? Unsay paagi sa pagsulod?
+
+00:05:56.000 --> 00:06:04.000
+Giya · Isulti unsay nawala nga kapilian. Ayaw ihatag ang password o kodigo sa pagpamatuod.
+
+00:06:04.000 --> 00:06:12.000
+Giya · Kon konektado na, pasulati ang higala. Tubaga ug susiha kon nadawat ba niya.
+
+00:06:12.000 --> 00:06:20.000
+Giya · Kon niabot ang sulat apan wala ang tubag, susiha ang paggawas lang. Pasagdi ang pagsulod.
+
+00:06:20.000 --> 00:06:28.000
+Giya · Kon makapadala apan dili makadawat, itandi ang takda sa pagsulod sa giya sa provider.
+
+00:06:28.000 --> 00:06:35.600
+Giya · Idugang ang account sa mao rang menu ubos sa Compose. Pagpili og adres aron mobalhin og inbox.
+
+00:06:35.600 --> 00:06:42.000
+Giya · Kini ang inbox ni Mina. Pangitaa ang sulat ni Tom nga The Bandstand ang ulohan.
+
+00:06:42.000 --> 00:06:47.120
+Giya · Gikan sa New York si Mina aron mobisita sa higala niyang si Tom sa Vancouver Island.
+
+00:06:47.120 --> 00:06:52.360
+Giya · Kini si June, siyam ka tuig nga apo ni Tom. Gihatud siya sa iyang inahan sa hawanan.
+
+00:06:52.360 --> 00:06:56.680
+Giya · Nag-ensayo sila ni Mina para sa konsiyerto sa Domingo. Si June ang mopiyano.
+
+00:06:56.680 --> 00:07:02.600
+Giya · Sa balay, nakakita si Tom og postcard sa bangko sa piyano ug ni-email kang Mina.
+
+00:07:02.600 --> 00:07:06.380
+June · Paminawa ni. Gi-emailan ka ni Lolo.
+
+00:07:06.380 --> 00:07:10.720
+June · “Akong i-scan para sa imong album?” Agoy, Lolo.
+
+00:07:10.720 --> 00:07:14.730
+June · Kana nga postcard maoy timaan sa akong unang libro sa piyano.
+
+00:07:14.730 --> 00:07:17.330
+Mina · Kanus-a nimo kataposang giablihan?
+
+00:07:17.330 --> 00:07:20.620
+June · Wala pa maabot sa akong tiil ang mga pedal.
+
+00:07:20.620 --> 00:07:25.000
+Mina · Naa ang gamayng pulang bandila! Mahimo bang ipadala ang hulagway?
+
+00:07:25.000 --> 00:07:31.000
+Giya · Ablihi ug basaha ang sulat. Kini usa pa ka sulat ni Tom bahin sa ensayo.
+
+00:07:31.000 --> 00:07:38.000
+Giya · Ang unang asul nga pana sa taas sa tuo para sa pagtubag sa nagpadala.
+
+00:07:38.000 --> 00:07:45.000
+Giya · Sa dili pa ipadala, susiha ang adres sa To. Dinhi kini sa bag-ong sulat.
+
+00:07:45.000 --> 00:07:51.000
+Giya · Sa Yahoo ni Tom makita ang tubag ni Mina. Oo kuno, ang bahin lang nga may hulagway.
+
+00:07:51.000 --> 00:07:57.000
+Mina · Ayaw putla ang daplin, ha? Ganahan ko sa mga nasudlayng eskina.
+
+00:07:57.000 --> 00:08:01.160
+June · Ako ang mopiyano sa Domingo. Magpraktis ta pag-usab sa ihap?
+
+00:08:01.160 --> 00:08:03.520
+Mina · Hangtod pila ang naihap nako sa miagi?
+
+00:08:03.520 --> 00:08:07.640
+June · Nisugod ko pagtugtog sa imong pagginhawa pa lang sa wala ka pa moihap.
+
+00:08:13.000 --> 00:08:19.000
+Giya · Balik sa Mail ug pilia ang Compose sa taas sa wala.
+
+00:08:19.000 --> 00:08:26.000
+Giya · Ang New message adunay adres, ulohan ug kasulatan.
+
+00:08:26.000 --> 00:08:33.000
+Giya · Susihon una ang From. Gisulat ni Mina ang Bandstand rehearsal sa ulohan.
+
+00:08:33.000 --> 00:08:40.000
+Giya · Pagsulat og pipila ka pulong. Mapuslan ang draft bisag wala pay gipiling makadawat.
+
+00:08:40.000 --> 00:08:46.000
+Giya · Isira sa ekis sa taas sa tuo ang wala mahuman nga sulat.
+
+00:08:46.000 --> 00:08:52.000
+Giya · Ablihi ang Drafts. Naay usa nga naghulat.
+
+00:08:52.000 --> 00:08:59.000
+Giya · Pilia pinaagi sa ulohan ang sulat sa pag-ihap. Pangitaa ang unang linya nga imong gisulat.
+
+00:08:59.000 --> 00:09:06.000
+Giya · Naa na usab sa Compose ang sulat. Kulang pa ang adres ni Tom.
+
+00:09:06.000 --> 00:09:13.000
+Giya · Ang mikropono sa tumoy sa To moabli sa Audio email.
+
+00:09:13.000 --> 00:09:20.000
+Giya · Makita ang kuha sa kamera karon. Gitabonan namo alang sa pribasiya.
+
+00:09:20.000 --> 00:09:27.000
+Giya · Napulo ka segundo ang Attach. Stream audio ang gipili dinhi, hangtod usa ka minuto.
+
+00:09:27.000 --> 00:09:34.000
+Giya · Sa streaming, kinahanglan online ang imong BBS pag-abot sa sulat. Sa mubo nga ihap, pilia ang Attach.
+
+00:09:34.000 --> 00:09:42.000
+Giya · Pindota ang Record kon andam na. Paghulat og usa ka kumpas una moihap.
+
+00:09:42.000 --> 00:09:49.000
+Mina · Usa… duha… tulo. Pagkanindot, nakaabot kog tulo.
+
+00:09:49.000 --> 00:09:57.000
+Giya · Paminawa pag-usab ug susiha ang To una ipadala. Kulang pa ang draft ni Mina sa adres ni Tom.
+
+00:09:57.000 --> 00:10:05.000
+Giya · Draft pa kini. Walay tingog nga gilakip aron patukaron sa Aether o Yahoo.
+
+00:10:05.000 --> 00:10:11.000
+Mina · Kadiyot. Naa tay tumatan-aw sa pasimano.
+
+00:10:11.000 --> 00:10:18.000
+Giya · Tupad sa mikropono ang kamera. I-klik aron maablihan ang Video email.
+
+00:10:18.000 --> 00:10:24.000
+Giya · Sa ibabaw sa Record ang hulagway. Sa ubos sa buton ang duha ka paagi sa pagpadala.
+
+00:10:24.000 --> 00:10:31.000
+Giya · Ang Attach hangtod napulo ka segundo para sa mubo nga video uban sa sulat.
+
+00:10:31.000 --> 00:10:38.000
+Giya · Stream video ang gipili. Hangtod kan-uman ka segundo si Mina.
+
+00:10:38.000 --> 00:10:46.000
+Giya · Basaha ang pahibalo sa ubos. Kinahanglan online ang imong BBS sa pagdawat nila.
+
+00:10:46.000 --> 00:10:52.000
+Giya · Gipasundayag lang ang hulagway sa kamera. Bantayi ang sanga sa gawas sa bintana ni Mina.
+
+00:10:52.000 --> 00:10:58.010
+[Mihuni ang chickadee ug milupad.]
+
+00:10:58.010 --> 00:11:00.080
+June · Miyukbo ba siya?
+
+00:11:00.080 --> 00:11:04.000
+Mina · Oo. Nagpasundayag pa pag-usab sa koral nga tanom.
+
+00:11:07.000 --> 00:11:14.000
+Giya · Kon ikaw morekord, hunonga ug tan-awa balik. Pilia ang hulagway sa kard una dawata.
+
+00:11:14.000 --> 00:11:21.000
+Giya · Kini laing pananglitan nga masundan hangtod sa inbox ni Mina.
+
+00:11:21.000 --> 00:11:28.000
+Giya · Kasagarang MP4 nga gilakip. Pangitaa ang kahon sa video ubos sa sulat.
+
+00:11:28.000 --> 00:11:35.000
+Giya · Si Tom sa To. Gibutang ni Mina ang kaugalingon sa Bcc aron makadawat usab og kopya.
+
+00:11:35.000 --> 00:11:41.000
+Giya · Ang berdeng eroplano nga papel mopadala. Susihon na ang mailbox sa makadawat.
+
+00:11:41.000 --> 00:11:48.000
+Giya · Kini ang kopya ni Mina. Pangitaa ang gamayng hulagway sa video sa ubos.
+
+00:11:48.000 --> 00:11:55.000
+Giya · I-klik kini. Ablihan sa Aether ang MP4 ug ipakita ang paglupad sa langgam.
+
+00:11:55.000 --> 00:12:03.000
+Giya · File ang nadawat ni Mina. Sa webmail, pangitaa sa mao rang ulohan ang player, download o link.
+
+00:12:03.000 --> 00:12:10.000
+Giya · Nakita nato ang gilakip sa Aether. Kinahanglang sulayan paglain ang Yahoo ug streaming.
+
+00:12:10.000 --> 00:12:17.000
+Giya · Karon ang bahin nga may hulagway. Gipadala ni Mina ang scan kang Tom ug nagtipig siyag kopya.
+
+00:12:17.000 --> 00:12:23.000
+Giya · Gamita ang paper clip tapad sa To aron molakip og ordinaryong file.
+
+00:12:23.000 --> 00:12:30.000
+Giya · Susiha ang gamayng hulagway ug ngalan sa file sa ubos una i-klik ang Send.
+
+00:12:30.000 --> 00:12:37.000
+Giya · Anaa sa Outbox ang postcard samtang naghulat.
+
+00:12:37.000 --> 00:12:44.000
+Giya · Kon napadala na, tan-awa ang Sent. Susiha ang ulohan ug folder.
+
+00:12:44.000 --> 00:12:50.000
+Giya · Karon sa nakadawat. Giablihan ni Mina ang kopya sa Aether.
+
+00:12:50.000 --> 00:12:57.000
+Giya · Makita ang litrato sa sulat ug ang gamayng hulagway sa hanay sa gilakip.
+
+00:12:57.000 --> 00:13:01.440
+Giya · I-right click kini aron makita ang Preview, Save attachment o Print.
+
+00:13:01.440 --> 00:13:03.160
+[Napuno sa postcard ang screen.]
+
+00:13:03.160 --> 00:13:04.000
+[Tingog sa itik.]
+
+00:13:04.000 --> 00:13:10.000
+Mina · Ibutang ko na sa album tupad sa mga programa sa Domingo.
+
+00:13:10.000 --> 00:13:17.000
+Giya · Ang mga libro sa ubos moabli sa Library. Magamit sab ang gitipig nga Echo sa pagpadala og hulagway.
+
+00:13:17.000 --> 00:13:24.000
+Giya · Sugdi sa hulagway ug titulo. Tawgon nato kining kard og Willowbank Park.
+
+00:13:24.000 --> 00:13:26.000
+Giya · Gilista dinhi ang mga kategoriya.
+
+00:13:26.000 --> 00:13:28.000
+[Ablihi ang Print, dayon Documents.]
+
+00:13:28.000 --> 00:13:31.000
+[Adto sa ibabaw. Ang tuyok mao ang Create Echo.]
+
+00:13:31.000 --> 00:13:38.000
+Giya · Sa draft, i-klik ang tuyok tapad sa paper clip aron mangita sa gitipig nga kard.
+
+00:13:38.000 --> 00:13:45.000
+Giya · Sa Attach Echo from Library, pilia ang folder sa wala ug kard sa tuo.
+
+00:13:45.000 --> 00:13:52.000
+Giya · Abohon ang Attach kay wala pay kard nga napili. Susiha ang duha una ipadala.
+
+00:13:52.000 --> 00:13:59.000
+Giya · Sa Library, adto sa Incoming Feeds ug pilia ang Email aron makita ang nadawat.
+
+00:13:59.000 --> 00:14:06.000
+Giya · Gamita ang account nga nakadawat. Pangitaa ang petsa sa pag-abot.
+
+00:14:06.000 --> 00:14:13.000
+Giya · Importante ang sero tapad sa adres ni Mina. Ang JPEG naa sa Mail, pero walay kard diri nga mahipos sumala sa petsa.
+
+00:14:13.000 --> 00:14:20.000
+Giya · Duha ang sudlanan. Aron tipigan ang nadawat nga kard, pangitaa ang Move to permanent Library.
+
+00:14:20.000 --> 00:14:27.000
+Giya · Sa Private Library itipig ni Mina ang kopya. Ang Public Library alang sa pagpaambit.
+
+00:14:27.000 --> 00:14:34.000
+Giya · Human ibalhin, ablihi balik ang folder ug susiha ang hulagway. Naa pa sa Mail ang orihinal.
+
+00:14:34.000 --> 00:14:38.680
+Mina · Bahin sa programa… asa man ang karong Domingo?
+
+00:14:38.680 --> 00:14:42.020
+June · “Ania ang programa sa Domingo.” Asa, Lo?
+
+00:14:42.020 --> 00:14:43.330
+Mina · Ingani na lang.
+
+00:14:43.330 --> 00:14:46.120
+Mina · Padalhi kog mapa aron makit-an ang miagi.
+
+00:14:54.000 --> 00:14:59.000
+[Kapitulo 2 · Pahimusli ang inbox]
+
+00:14:59.000 --> 00:15:05.000
+Giya · Balik ta sa sobre. Kahibalo na tang naa sa sulod ang sulat.
+
+00:15:05.000 --> 00:15:12.000
+Giya · Mao gihapong mga sulat. Lahi-lahi ang piknik, ensayo ug postcard.
+
+00:15:12.000 --> 00:15:18.000
+Mina · Atong tan-awon unsang orasa magsugod ang unang balse.
+
+00:15:18.000 --> 00:15:25.000
+Giya · Hatagan og kaugalingong lugar ang mga newsletter. Kini gikan sa kompanya sa binhi.
+
+00:15:25.000 --> 00:15:31.000
+Giya · Pangitaa ang asul nga hashtag sa tuo sa linya sa nagpadala.
+
+00:15:31.000 --> 00:15:38.000
+Giya · Moabli ang Edit hashtags. Ang tag magtapok sa mga sulat nga usa rag gigikanan.
+
+00:15:38.000 --> 00:15:45.000
+Giya · I-type ang Newsletters sa wala sa taas. I-klik ang Add tupad sa ngalan.
+
+00:15:45.000 --> 00:15:52.000
+Giya · Sa tuo ang bag-ong tag. Filed ang pana paubos.
+
+00:15:52.000 --> 00:15:59.000
+Giya · Inbox ang sobre, Filed ang pana. Susiha kinsay nag-ambit sa tag una usba.
+
+00:15:59.000 --> 00:16:06.000
+Giya · Pagbantay sa pulang basurahan. Mahimong maapektuhan ang tanan nga naggamit sa maong tag.
+
+00:16:06.000 --> 00:16:12.000
+Giya · Ablihi ang menu sa paghipos sa ibabaw. Atong tagsa-tagsaon ang lima ka paagi sa pagtan-aw.
+
+00:16:12.000 --> 00:16:19.000
+Giya · All Excluding Filed ang inadlaw-adlaw. Dili apil ang nahipos.
+
+00:16:19.000 --> 00:16:25.000
+Giya · Sa Filed nimo makit-an ang mga sulat nga gilain.
+
+00:16:25.000 --> 00:16:32.000
+Giya · Mao kini. Gipili ang Filed ug mitungha ang newsletter sa binhi sa ubos.
+
+00:16:32.000 --> 00:16:38.000
+Giya · Walay sulod ang Priority Filed. Sa Filed ra ang newsletter.
+
+00:16:38.000 --> 00:16:45.000
+Giya · Sa All Including Filed, kuyog ang inbox ug mga sulat nga nahipos.
+
+00:16:45.000 --> 00:16:53.000
+Giya · Sa All Including Priority Filed madugang ang prayoridad sa inbox. Walay pananglitan dinhi.
+
+00:16:53.000 --> 00:16:59.000
+Giya · Para sa usa ka tag, tan-aw sa ubos pa. Naa ang Newsletters.
+
+00:16:59.000 --> 00:17:05.000
+Mina · Masulatan ba nako ang tibuok banda sa usa ka higayon?
+
+00:17:05.000 --> 00:17:12.000
+Giya · Ang ubeng mga tawo tapad sa hashtag moabli sa Mailing lists.
+
+00:17:12.000 --> 00:17:19.000
+Giya · Nganli aron mailhan nimo kon mosulat na ka.
+
+00:17:19.000 --> 00:17:25.000
+Giya · Dinhi Bandstand rehearsal ang ngalan. I-klik ang Add sa tupad.
+
+00:17:25.000 --> 00:17:32.000
+Giya · Pilia ang usa sa Suggestions. Gamita ang pana patuo aron idugang sa listahan.
+
+00:17:32.000 --> 00:17:39.000
+Giya · Duha na sa tuo. Ang pana pawala motangtang sa napiling miyembro.
+
+00:17:39.000 --> 00:17:46.000
+Giya · I-klik ang OK. Kon magamit sa Compose, susiha ang mga adres una ipadala.
+
+00:17:46.000 --> 00:17:49.320
+June · Kadiyot. Kinsay motugtog sa piccolo?
+
+00:17:49.320 --> 00:17:50.780
+Mina · Kinsay akong nalimtan?
+
+00:17:50.780 --> 00:17:54.540
+June · Akong gamayng higala sa bintana? Niapil siyag audition.
+
+00:17:54.540 --> 00:18:00.160
+Mina · Ah, naa siya sa laing listahan. Kasagaran gipanitan nga liso sa sunflower.
+
+00:18:06.000 --> 00:18:13.000
+Giya · Ang mailing list para sa pagpadala. Sa paghan-ay sa tubag, gamita ang hashtag sa nagpadala.
+
+00:18:13.000 --> 00:18:20.000
+Giya · Lain nga tag sa grupo sa ensayo ug itakda sa Filed. Pasagdi ang Newsletters.
+
+00:18:20.000 --> 00:18:27.000
+Giya · Ang sobre para niining nagpadala. Susiha ang tag ug gidaghanon sa nagpadala una usba ang prayoridad.
+
+00:18:27.000 --> 00:18:34.000
+Giya · Sa Priority Filed tan-awa ang resulta. Wala nato usba ang prayoridad sa grupo.
+
+00:18:34.000 --> 00:18:41.000
+Giya · Aron ilabay ang usa ka sulat, gamita ang pulang basurahan sa linya niini.
+
+00:18:41.000 --> 00:18:48.000
+Giya · Susiha ang Trash sa wala. Itipig ang kang Tom para sa sunod.
+
+00:18:48.000 --> 00:18:54.000
+Giya · Sa ibabaw sa inbox dunay duha ka From.
+
+00:18:54.000 --> 00:19:01.000
+Giya · Petsa ang una. Itakda ang pagsugod ug kataposan sa panahon nga gusto nimo.
+
+00:19:01.000 --> 00:19:08.000
+Giya · Ang All time mopalapad sa panahon. Bantayi ang petsa inigpili sa nagpadala.
+
+00:19:08.000 --> 00:19:15.000
+Giya · Ang ikaduhang From mao ang nagpadala. Ablihi ang Anyone ug pilia ang adres ni Tom.
+
+00:19:15.000 --> 00:19:22.000
+Giya · Tulo ka sulat ni Tom. Gibadlisan ang Search Results sa wala ug natsekan ang All time.
+
+00:19:22.000 --> 00:19:29.000
+Giya · Tseki ang Attachment. Bandstand rehearsal na lang, ang may programa.
+
+00:19:29.000 --> 00:19:36.000
+Giya · Kuhaa ang tsek. Mobalik ang tulo. I-type ang rehearsal tupad sa Search.
+
+00:19:36.000 --> 00:19:43.000
+Giya · I-klik ang Search. Usa ka sulat ang makita sa resulta. I-klik ang Inbox para sa orihinal.
+
+00:19:43.000 --> 00:19:49.000
+Giya · Aniay Bandstand rehearsal sa unang listahan. Hinumdomi ang ulohan.
+
+00:19:49.000 --> 00:19:55.100
+Giya · Nahinumdom sa nawalang programa? I-klik ang bulawang yawe sa ubos sa mga shortcut.
+
+00:19:55.100 --> 00:20:02.000
+Giya · Tseki ang Received sa matag posibleng adres. Pangitaon sa tanang inbox nga napili sa makausa.
+
+00:20:02.000 --> 00:20:09.000
+Giya · Karong pananglitan, Received lang ni Mina ang tseki. I-type ang bandstand sa Must have.
+
+00:20:09.000 --> 00:20:15.000
+Giya · I-klik ang Search sa ubos. Tan-awa ang ihap una ilisi ang lagda.
+
+00:20:15.000 --> 00:20:22.000
+Giya · Tulo ka resulta. Mao ni ang unang ihap niini nga mailbox.
+
+00:20:22.000 --> 00:20:29.000
+Giya · Ang tulo mao ang bandstand, Bandstand postcard ug Bandstand rehearsal.
+
+00:20:29.000 --> 00:20:36.000
+Giya · Pasagdi ang bandstand. Sa tunga nga May have, i-type ang picnic.
+
+00:20:36.000 --> 00:20:43.000
+Giya · Ang May have nagpasabot og unahon. Mauna ang picnic, magpabilin ang tulo ka sulat nga may bandstand.
+
+00:20:43.000 --> 00:20:50.000
+Giya · Aron klaro ang kausaban, ilisi ang picnic og waltz ug i-klik ang Search.
+
+00:20:50.000 --> 00:20:56.000
+Giya · Nauna ang ensayo. Hawani karon ang tunga.
+
+00:20:56.000 --> 00:21:03.000
+Giya · Ibutang ang waltz sa Must not have. Mawala ang ensayo ug duha ang mahibilin.
+
+00:21:03.000 --> 00:21:09.000
+Giya · Aron magsugod pag-usab, pilia ang Reset Filter. Siguroa nga haw-ang ang tulo ka kahon.
+
+00:21:09.000 --> 00:21:15.000
+Mina · Puwede sa banda ang programa. Para ra nako ang akong mga sinulat sa lapis.
+
+00:21:15.000 --> 00:21:22.000
+Giya · Pilia kinsay makakita. Sa Private Library pangitaon ni Mina ang iyang kopya.
+
+00:21:22.000 --> 00:21:30.000
+Giya · Sa dakong file, susiha kinsay makaabli sa gipaambit. Sulayi og lain ang katungod sa modawat.
+
+00:21:30.000 --> 00:21:37.000
+Giya · Sa dili pa tangtangon sa feed, ablihi balik ang permanenteng kopya ug susiha kon kompleto.
+
+00:21:37.000 --> 00:21:44.000
+Giya · Susiha usab ang orihinal sa provider. Di makita sa lokal nga kopya lang unsay nahibilin didto.
+
+00:21:44.000 --> 00:21:51.000
+Giya · Gitipig ni Mina ang orihinal nga postcard. Wala tay gipaambit o gipapas.
+
+00:21:51.000 --> 00:21:58.000
+Giya · Balik sa Bandstand rehearsal. Gipangutana ni Tom ang unang balse ug pagsulay sa tingog.
+
+00:21:58.000 --> 00:22:05.000
+Giya · Pangitaa ang dokumento sa ubos. Sa Search Results ablihi ang Attachments.
+
+00:22:05.000 --> 00:22:13.000
+Giya · Ang optical character recognition o OCR mohimo sa mga pulong sa gi-scan nga hulagway nga teksto.
+
+00:22:13.000 --> 00:22:21.000
+Giya · Mapangita ang “waltz”, mapapilit ang teksto sa editor o mahubad.
+
+00:22:21.000 --> 00:22:29.000
+Giya · Kon teksto lang ang tipigan, kasagaran mas gamay ang file kay sa scan.
+
+00:22:29.000 --> 00:22:36.000
+Giya · Pilia ang PDF. Bandstand rehearsal ang ulohan. “(no file name)” ang naa sa File name.
+
+00:22:36.000 --> 00:22:43.000
+Giya · I-klik ang View. Dili maablihan sa Aether ang lokal nga PDF. Ipasusi kon nahuman na ang download.
+
+00:22:43.000 --> 00:22:50.000
+Giya · Balik sa Attachments, sa ubos nag-ingon “Attachment unavailable locally”.
+
+00:22:50.000 --> 00:22:57.000
+Giya · Abohon ang Create OCR. Hangtod di maablihan ang scan, misteryo pa ang oras sa unang balse.
+
+00:22:57.000 --> 00:22:59.320
+June · Isul-ob nako akong suwerteng botas.
+
+00:22:59.320 --> 00:23:02.330
+Mina · Kahibalo ko kanus-a ka madungog nga moabot.
+
+00:23:02.330 --> 00:23:06.000
+Mina · Mga napulo ka minuto una pa moabot ang botas.
+
+00:23:08.000 --> 00:23:15.000
+Giya · Hawani ang mga lagda sa pulong. Gamiton ang duha sa walo ka sulat ganina.
+
+00:23:15.000 --> 00:23:21.000
+Giya · Napili na ang unang sulat.
+
+00:23:21.000 --> 00:23:28.000
+Giya · Susiha ang unang ulohan. Ang Sunday picnic bahin sa termos ug habol.
+
+00:23:28.000 --> 00:23:35.000
+Giya · Idugang ang Bandstand rehearsal. Pabiling asul ang duha ka linya.
+
+00:23:35.000 --> 00:23:42.000
+Giya · Sa ubos, duha sa walo ang napili. Susiha una iusa.
+
+00:23:42.000 --> 00:23:48.000
+Giya · I-klik ang Combine now ug bantayi ang kahimtang sa ubos.
+
+00:23:48.000 --> 00:23:54.000
+Giya · Sa 100%, mahimo kining PDF ready.
+
+00:23:54.000 --> 00:24:01.000
+Giya · Pilia ang Save combined PDF, pagpili og folder ug ablihi ang gitipig nga dokumento.
+
+00:24:01.000 --> 00:24:09.000
+Giya · Unang panid ang Sunday picnic. Kang Tom ang termos, si Mina modala sa habol.
+
+00:24:09.000 --> 00:24:17.000
+Giya · Ikaduhang panid ang Bandstand rehearsal. Pangutana ang sulat. Lahi ang programa.
+
+00:24:17.000 --> 00:24:22.140
+June · “Mosaad ko nga magbilin kog luna sa bukag para sa mga sandwich.”
+
+00:24:22.140 --> 00:24:26.020
+June · Agoy, Lo. Sa taklob ta nanginom og tsa sa miaging tuig.
+
+00:24:26.020 --> 00:24:28.550
+Mina · Nindot unta kon naay duha ka tasa.
+
+00:24:28.550 --> 00:24:32.470
+June · Kadiyot. Nakita ko na man siguro kining imbitasyon?
+
+00:24:32.470 --> 00:24:37.340
+Mina · Balihon ang postcard. Oo, sa miaging tuig.
+
+00:24:37.340 --> 00:24:41.180
+Mina · Karon dungan sa tulo. Andam na?
+
+00:24:41.180 --> 00:24:43.030
+Mina · Ug usa…
+
+00:24:43.030 --> 00:24:44.770
+[Mihuni ang chickadee una sa “duha”.]
+
+00:24:44.770 --> 00:24:46.630
+June · Giunhan ko niya!
+
+00:24:46.630 --> 00:24:49.440
+Mina · Hapit na unta maabot ang duha.
+
+00:24:54.000 --> 00:25:00.000
+[Willowbank Park]
+

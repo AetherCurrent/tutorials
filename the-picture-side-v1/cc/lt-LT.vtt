@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Gidas · Kur sekmadienio koncerto programa? Ją atsiuntė paštu, bet kuriuo adresu?
+
+00:00:06.600 --> 00:00:13.900
+Gidas · Šeima turi Gmail, Yahoo, Hotmail ir interneto tiekėjo adresą.
+
+00:00:13.900 --> 00:00:19.700
+Gidas · Aether Current pradžios puslapio apačioje iškart už drugelio spausk mėlyną voką.
+
+00:00:19.700 --> 00:00:25.400
+Gidas · Čia pašto skydelis. Iš pradžių tai didelis tuščias kambarys.
+
+00:00:25.400 --> 00:00:31.100
+Gidas · Pasilik adresus. Po vieną prijunk paskyras, kuriomis turi teisę naudotis.
+
+00:00:31.100 --> 00:00:36.900
+Gidas · Tada programos ieškosi keliose dėžutėse vienu metu. Parodysiu kaip.
+
+00:00:36.900 --> 00:00:42.800
+Gidas · Spalvotos nuorodos atveria svetaines. Pirmai paskyrai rask tuščią lauką po Compose.
+
+00:00:42.800 --> 00:00:48.600
+Gidas · Spausk rodyklę dešinėje. Rinkis Add or reconnect email.
+
+00:00:48.600 --> 00:00:54.300
+Gidas · Lange spausk Choose provider. Rask savo pašto teikėją.
+
+00:00:54.300 --> 00:01:01.100
+Gidas · Jei jo nėra, rinkis Other provider / ISP. Tuoj parodysime su Mina.
+
+00:01:01.100 --> 00:01:08.000
+Gidas · Sek tik tavo paskyrai tinkantį pavyzdį. Pradėkime nuo draugo Tomo.
+
+00:01:08.000 --> 00:01:15.000
+Gidas · Tomas renkasi savo Yahoo Mail. Paskui aptarsime trūkstamas paslaugas.
+
+00:01:15.000 --> 00:01:21.000
+Gidas · Tomui reikia dviejų dalykų. Visas adresas nurodo Yahoo tinkamą dėžutę.
+
+00:01:21.000 --> 00:01:28.000
+Gidas · Programos slaptažodis suteikia Aether prieigą. Svetainėje Tomas jungiasi kaip įprasta.
+
+00:01:28.000 --> 00:01:35.000
+Gidas · Į Email address rašyk visą adresą, įskaitant dalį po eta ženklo.
+
+00:01:35.000 --> 00:01:42.000
+Gidas · Reply name yra vardas, kurį matys kiti. Tomas rašo Tom Mercer.
+
+00:01:42.000 --> 00:01:49.000
+Gidas · Vardas tėra žyma. Jį pakeitus dėžutė nesikeičia.
+
+00:01:49.000 --> 00:01:57.000
+Gidas · Programos slaptažodis leidžia pasiekti dėžutę. Rinkis Create app password.
+
+00:01:57.000 --> 00:02:05.000
+Gidas · Prisijunk prie Yahoo svetainės kaip įprasta. Tapatybę patvirtink privačiai.
+
+00:02:05.000 --> 00:02:12.000
+Gidas · Jei meniu pasikeitė, žinyne ieškok programų slaptažodžių. Patikrink paskyrą.
+
+00:02:12.000 --> 00:02:20.000
+Gidas · Po Account Security rask External connections ir rinkis Create app password.
+
+00:02:20.000 --> 00:02:27.000
+Gidas · Pavadink programą Aether, kad atpažintum. Rinkis Generate password. Slaptažodžio neatskleisk.
+
+00:02:27.000 --> 00:02:35.000
+Gidas · Įklijuok Yahoo sukurtą slaptažodį į App password for Aether Current.
+
+00:02:35.000 --> 00:02:42.000
+Gidas · Savo kompiuteryje nuspręsk, ar Windows jį įsimins. Rinkis Connect.
+
+00:02:42.000 --> 00:02:49.000
+Gidas · Connect pilkas, nes privatūs laukai tušti. Ekrane Tomo paskyros neprijungėme.
+
+00:02:49.000 --> 00:02:54.000
+Mina · Ar Mailo reikės kito adreso?
+
+00:02:54.000 --> 00:02:59.000
+Gidas · Pasilik savąjį, Mina. Grįžkime į sąrašą.
+
+00:02:59.000 --> 00:03:05.000
+Gidas · Jei paslaugos nėra, rinkis Other provider / ISP.
+
+00:03:05.000 --> 00:03:13.000
+Gidas · Čia Minos forma. Reikės ir teikėjo gaunamo bei siunčiamo pašto nuostatų.
+
+00:03:13.000 --> 00:03:20.000
+Gidas · Nurodyk visą adresą ir vardą, kurį žmonės matys atsakymuose.
+
+00:03:20.000 --> 00:03:28.000
+Gidas · Email or app password reiškia, kad teikėjas nustato, kurio slaptažodžio reikia.
+
+00:03:28.000 --> 00:03:35.000
+Gidas · Mailo programų slaptažodžiai yra saugos nuostatose. Kuriant reikia patvirtinimo dviem veiksmais.
+
+00:03:35.000 --> 00:03:42.000
+Gidas · Dabartinių Mailo serverių ieškok žiniatinklio pašto sinchronizavimo nuostatose.
+
+00:03:42.000 --> 00:03:49.000
+Gidas · Palygink serverių vardus, prievadus ir saugą su naujausiais teikėjo nurodymais.
+
+00:03:49.000 --> 00:03:57.000
+Gidas · IMAP priima paštą. Mina naudoja mail.mailo.com, prievadas 993, SSL/TLS.
+
+00:03:57.000 --> 00:04:05.000
+Gidas · SMTP siunčia. Vėl mail.mailo.com, šįkart prievadas 465 ir SSL/TLS.
+
+00:04:05.000 --> 00:04:12.000
+Mina · Aha, vardai sutampa. Reikia žiūrėti tų dviejų mažų skaičių.
+
+00:04:12.000 --> 00:04:20.000
+Gidas · Patikrink abi eilutes ir spausk Connect. Aether išbando abu ryšius prieš įrašydama paskyrą.
+
+00:04:20.000 --> 00:04:28.000
+Gidas · Užstrigai? Kuris mygtukas pilkas ir kieno puslapyje esi?
+
+00:04:28.000 --> 00:04:36.000
+Gidas · Pažiūrėk į Tomo formą. Vardas įrašytas. Ko trūksta?
+
+00:04:36.000 --> 00:04:44.000
+Gidas · Adresas ir programos slaptažodis vis dar tušti.
+
+00:04:44.000 --> 00:04:52.000
+Gidas · O jei teikėjo svetainė neleidžia sukurti programos slaptažodžio?
+
+00:04:52.000 --> 00:05:00.000
+Gidas · Ar ten gali skaityti paštą? Jei ne, pirmiausia išspręsk tai su teikėju.
+
+00:05:00.000 --> 00:05:08.000
+Gidas · Jei gali, žinyne ieškok trečiųjų šalių pašto programų. Tai tokios programos kaip ši.
+
+00:05:08.000 --> 00:05:16.000
+Gidas · Kai kurie prašo patvirtinti programą svetainėje. Kiti išduoda atskirą slaptažodį.
+
+00:05:16.000 --> 00:05:24.000
+Gidas · Jei nėra parinkties, patikrink, ar reikia dviejų veiksmų tapatybės patvirtinimo.
+
+00:05:24.000 --> 00:05:32.000
+Gidas · Nauja paskyra? Paklausk, ar reikia palaukti. Taisyklės skiriasi.
+
+00:05:32.000 --> 00:05:40.000
+Gidas · Yahoo pataria naudoti naršyklę, kuria jungiesi jau kelias dienas.
+
+00:05:40.000 --> 00:05:48.000
+Gidas · Darbe ar mokykloje gali reikėti administratoriaus leidimo pašto programoms.
+
+00:05:48.000 --> 00:05:56.000
+Gidas · Klausčiau, ar su savo adresu galiu naudoti kitą programą ir kaip prisijungti.
+
+00:05:56.000 --> 00:06:04.000
+Gidas · Pasakyk, kurios parinkties trūksta. Slaptažodžių ir patvirtinimo kodų neatskleisk.
+
+00:06:04.000 --> 00:06:12.000
+Gidas · Prisijungus paprašyk draugo parašyti. Atsakyk ir patikrink, ar gavo.
+
+00:06:12.000 --> 00:06:20.000
+Gidas · Jei ateina tik jo laiškas, tikrink siuntimo nuostatas. Gavimo nekeisk.
+
+00:06:20.000 --> 00:06:28.000
+Gidas · Jei gali tik siųsti, palygink gavimo nuostatas su teikėjo nurodymais.
+
+00:06:28.000 --> 00:06:35.600
+Gidas · Pridėk paskyrą tame pačiame meniu po Compose. Dėžutę pakeisi pasirinkęs adresą.
+
+00:06:35.600 --> 00:06:42.000
+Gidas · Minos dėžutė. Rask Tomo laišką tema The Bandstand.
+
+00:06:42.000 --> 00:06:47.120
+Gidas · Mina iš Niujorko atvyko pas draugą Tomą į Vankuverio salą.
+
+00:06:47.120 --> 00:06:52.360
+Gidas · Čia June, devynmetė Tomo anūkė. Mama ją atvežė į salę.
+
+00:06:52.360 --> 00:06:56.680
+Gidas · Ji su Mina repetuoja sekmadienio koncertui. June skambina pianinu.
+
+00:06:56.680 --> 00:07:02.600
+Gidas · Tomas namie pianino suolelyje rado atviruką ir apie tai parašė Minai.
+
+00:07:02.600 --> 00:07:06.380
+June · Paklausyk. Senelis tau parašė.
+
+00:07:06.380 --> 00:07:10.720
+June · „Nuskaityti tavo albumui?“ Oi, seneli.
+
+00:07:10.720 --> 00:07:14.730
+June · Tas atvirukas buvo skirtukas mano pirmoje pianino vadovėlio knygoje.
+
+00:07:14.730 --> 00:07:17.330
+Mina · Kada paskutinį kartą ją atsivertei?
+
+00:07:17.330 --> 00:07:20.620
+June · Kojomis nepasiekiau pedalų.
+
+00:07:20.620 --> 00:07:25.000
+Mina · Štai raudona vėliavėlė! Atsiųsi paveikslėlį?
+
+00:07:25.000 --> 00:07:31.000
+Gidas · Atverk laišką skaityti. Štai dar vienas Tomo laiškas apie repeticiją.
+
+00:07:31.000 --> 00:07:38.000
+Gidas · Pirma mėlyna rodyklė viršuje dešinėje atsako siuntėjui.
+
+00:07:38.000 --> 00:07:45.000
+Gidas · Prieš siųsdamas tikrink adresą lauke To. Čia jis rašomas naujame laiške.
+
+00:07:45.000 --> 00:07:51.000
+Gidas · Tomas Yahoo mato Minos atsakymą. Taip, tik pusę su paveikslėliu.
+
+00:07:51.000 --> 00:07:57.000
+Mina · Palik kraštus, gerai? Man patinka nudilę kampai.
+
+00:07:57.000 --> 00:08:01.160
+June · Sekmadienį groju pianinu. Dar kartą pasimokom skaičiuoti pradžią?
+
+00:08:01.160 --> 00:08:03.520
+Mina · Iki kiek praeitą kartą nusigavau?
+
+00:08:03.520 --> 00:08:07.640
+June · Pradėjau, kai įkvėpei prieš skaičiuodama.
+
+00:08:13.000 --> 00:08:19.000
+Gidas · Pašte viršuje kairėje rinkis Compose.
+
+00:08:19.000 --> 00:08:26.000
+Gidas · New message sujungia adresus, temą ir teksto lauką.
+
+00:08:26.000 --> 00:08:33.000
+Gidas · Pirma tikrink From. Mina temą pradeda žodžiais Bandstand rehearsal.
+
+00:08:33.000 --> 00:08:40.000
+Gidas · Parašyk kelis žodžius. Juodraštis praverčia ir be gavėjo.
+
+00:08:40.000 --> 00:08:46.000
+Gidas · Užverk nebaigtą žinutę kryželiu viršuje dešinėje.
+
+00:08:46.000 --> 00:08:52.000
+Gidas · Atverk Drafts. Laukia vienas laiškas.
+
+00:08:52.000 --> 00:08:59.000
+Gidas · Pagal temą pasirink skaičiavimą. Rask pirmą savo eilutę.
+
+00:08:59.000 --> 00:09:06.000
+Gidas · Tekstas vėl Compose lange. Kad išsiųstume, dar reikia Tomo adreso.
+
+00:09:06.000 --> 00:09:13.000
+Gidas · Mikrofonas lauko To gale atveria Audio email.
+
+00:09:13.000 --> 00:09:20.000
+Gidas · Matai tiesioginį kameros vaizdą. Dėl privatumo jį uždengėme.
+
+00:09:20.000 --> 00:09:27.000
+Gidas · Attach leidžia dešimt sekundžių. Pasirinkta Stream audio leidžia minutę.
+
+00:09:27.000 --> 00:09:34.000
+Gidas · Transliuojant BBS turi būti prisijungusi gavimo metu. Trumpam skaičiavimui rinkis Attach.
+
+00:09:34.000 --> 00:09:42.000
+Gidas · Kai pasiruoši, spausk Record. Prieš skaičiuodama palauk vieną dūžį.
+
+00:09:42.000 --> 00:09:49.000
+Mina · Vienas… du… trys. Puiku! Suskaičiavau iki trijų.
+
+00:09:49.000 --> 00:09:57.000
+Gidas · Prieš siųsdama perklausyk ir tikrink To. Minos juodraštyje dar trūksta Tomo adreso.
+
+00:09:57.000 --> 00:10:05.000
+Gidas · Tai dar juodraštis. Aether ar Yahoo nėra garso priedo perklausyti.
+
+00:10:05.000 --> 00:10:11.000
+Mina · Palauk. Ant palangės turime žiūrovą.
+
+00:10:11.000 --> 00:10:18.000
+Gidas · Šalia mikrofono spausk kamerą, kad atvertum Video email.
+
+00:10:18.000 --> 00:10:24.000
+Gidas · Peržiūra virš Record. Po mygtuku du siuntimo būdai.
+
+00:10:24.000 --> 00:10:31.000
+Gidas · Attach leidžia pridėti dešimties sekundžių filmuką.
+
+00:10:31.000 --> 00:10:38.000
+Gidas · Pasirinkta Stream video. Mina turi iki šešiasdešimties sekundžių.
+
+00:10:38.000 --> 00:10:46.000
+Gidas · Perskaityk pranešimą. BBS turi veikti internete, kai gavėjas gauna laišką.
+
+00:10:46.000 --> 00:10:52.000
+Gidas · Scena suvaidinta. Stebėk šaką už Minos lango.
+
+00:10:52.000 --> 00:10:58.010
+[Zylė sučiulba ir nuskrenda.]
+
+00:10:58.010 --> 00:11:00.080
+June · Ar jis ką tik nusilenkė?
+
+00:11:00.080 --> 00:11:04.000
+Mina · Taip. Bisui groja gyvatvorėje.
+
+00:11:07.000 --> 00:11:14.000
+Gidas · Sustabdyk įrašą ir peržiūrėk. Prieš patvirtindamas pasirink kortelės vaizdą.
+
+00:11:14.000 --> 00:11:21.000
+Gidas · Sekime kitą pavyzdį iki Minos dėžutės.
+
+00:11:21.000 --> 00:11:28.000
+Gidas · Paprastas MP4 priedas. Po laišku rask vaizdo plytelę.
+
+00:11:28.000 --> 00:11:35.000
+Gidas · Tomas lauke To. Mina pridėjo save į Bcc, kad gautų slaptą kopiją.
+
+00:11:35.000 --> 00:11:41.000
+Gidas · Žalias popierinis lėktuvėlis išsiunčia laišką. Tikrink gavėjo dėžutę.
+
+00:11:41.000 --> 00:11:48.000
+Gidas · Štai Minos kopija. Po laišku rask vaizdo miniatiūrą.
+
+00:11:48.000 --> 00:11:55.000
+Gidas · Spustelėk. Aether atveria MP4 ir rodo zylės skrydį.
+
+00:11:55.000 --> 00:12:03.000
+Gidas · Mina gavo failą. Naršyklėje prie tos pačios temos ieškok leistuvo, atsisiuntimo ar nuorodos.
+
+00:12:03.000 --> 00:12:10.000
+Gidas · Aether priedą paleido. Yahoo ir transliavimą dar reikia tikrinti atskirai.
+
+00:12:10.000 --> 00:12:17.000
+Gidas · Dabar paveikslėlio pusė. Mina siunčia skeną Tomui ir pasilieka kopiją.
+
+00:12:17.000 --> 00:12:23.000
+Gidas · Paprastą failą pridėk sąvaržėle prie To.
+
+00:12:23.000 --> 00:12:30.000
+Gidas · Prieš spausdamas Send patikrink miniatiūrą ir failo vardą po laišku.
+
+00:12:30.000 --> 00:12:37.000
+Gidas · Atvirukas laukia siuntimo aplanke Outbox.
+
+00:12:37.000 --> 00:12:44.000
+Gidas · Išsiuntęs pažiūrėk Sent. Tikrink aplanką ir temą.
+
+00:12:44.000 --> 00:12:50.000
+Gidas · Gavėja Mina atveria kopiją per Aether.
+
+00:12:50.000 --> 00:12:57.000
+Gidas · Nuotrauka laiške, miniatiūra priedų juostoje.
+
+00:12:57.000 --> 00:13:01.440
+Gidas · Dešinysis pelės mygtukas ant miniatiūros leidžia peržiūrėti, įrašyti ar spausdinti.
+
+00:13:01.440 --> 00:13:03.160
+[Atvirukas užpildo ekraną.]
+
+00:13:03.160 --> 00:13:04.000
+[Antis sukryksi.]
+
+00:13:04.000 --> 00:13:10.000
+Mina · Keliauja į albumą šalia sekmadienių programų.
+
+00:13:10.000 --> 00:13:17.000
+Gidas · Knygos apačioje atveria biblioteką. Vaizdą galima siųsti ir įrašytu Echo.
+
+00:13:17.000 --> 00:13:24.000
+Gidas · Pradėk nuo vaizdo ir pavadinimo. Pavadinkime kortelę Willowbank Park.
+
+00:13:24.000 --> 00:13:26.000
+Gidas · Štai kategorijos.
+
+00:13:26.000 --> 00:13:28.000
+[Atverk Print, tada Documents.]
+
+00:13:28.000 --> 00:13:31.000
+[Kilk į viršų. Spiralė yra „Create Echo“.]
+
+00:13:31.000 --> 00:13:38.000
+Gidas · Juodraštyje spausk spiralę šalia sąvaržėlės, kad rastum įrašytą kortelę.
+
+00:13:38.000 --> 00:13:45.000
+Gidas · Lange Attach Echo from Library kairėje rinkis aplanką, dešinėje kortelę.
+
+00:13:45.000 --> 00:13:52.000
+Gidas · Attach pilkas, nes nepasirinkta kortelė. Prieš siųsdamas patikrink aplanką ir kortelę.
+
+00:13:52.000 --> 00:13:59.000
+Gidas · Bibliotekoje gautos medžiagos ieškok per Incoming Feeds, Email.
+
+00:13:59.000 --> 00:14:06.000
+Gidas · Pasirink laišką gavusią paskyrą ir rask gavimo datą.
+
+00:14:06.000 --> 00:14:13.000
+Gidas · Pastebėk nulį prie Minos adreso. JPEG yra pašte, bet čia nėra kortelės tvarkyti pagal datą.
+
+00:14:13.000 --> 00:14:20.000
+Gidas · Štai abi vietos. Norėdamas pasilikti kortelę ieškok Move to permanent Library.
+
+00:14:20.000 --> 00:14:27.000
+Gidas · Mina nori kopijos Private Library. Public Library skirta bendrinti.
+
+00:14:27.000 --> 00:14:34.000
+Gidas · Perkėlęs atverk paskirties aplanką ir patikrink vaizdą. Originalas lieka pašte.
+
+00:14:34.000 --> 00:14:38.680
+Mina · Kalbant apie programas… kur šio sekmadienio?
+
+00:14:38.680 --> 00:14:42.020
+June · „Štai sekmadienio programa.“ Kur, seneli?
+
+00:14:42.020 --> 00:14:43.330
+Mina · Žinai ką?
+
+00:14:43.330 --> 00:14:46.120
+Mina · Atsiųsk žemėlapį, kaip rasti praėjusią.
+
+00:14:54.000 --> 00:14:59.000
+[2 skyrius · Sutvarkyti gautus laiškus]
+
+00:14:59.000 --> 00:15:05.000
+Gidas · Grįžkime per voką. Žinome, kad laiškas kažkur ten.
+
+00:15:05.000 --> 00:15:12.000
+Gidas · Tas pats susirašinėjimas. Iškyla, repeticija ir atvirukas yra trys atskiri laiškai.
+
+00:15:12.000 --> 00:15:18.000
+Mina · Sužinokime, kada prasideda pirmasis valsas.
+
+00:15:18.000 --> 00:15:25.000
+Gidas · Skirkime vietą naujienlaiškiams. Čia sėklų įmonės prenumerata.
+
+00:15:25.000 --> 00:15:31.000
+Gidas · Siuntėjo eilutės dešinėje rask mėlynas groteles.
+
+00:15:31.000 --> 00:15:38.000
+Gidas · Atsiveria Edit hashtags. Žyma sujungia vieno siuntėjo laiškus.
+
+00:15:38.000 --> 00:15:45.000
+Gidas · Viršuje kairėje rašyk Newsletters. Prie vardo spausk Add.
+
+00:15:45.000 --> 00:15:52.000
+Gidas · Nauja žyma dešinėje. Rodyklė žemyn reiškia Filed, archyvuota.
+
+00:15:52.000 --> 00:15:59.000
+Gidas · Vokas nustato Inbox, rodyklė Filed. Prieš keisdamas tikrink, kas dalijasi žyma.
+
+00:15:59.000 --> 00:16:06.000
+Gidas · Atsargiai su raudona šiukšline. Ji gali paveikti visus siuntėjus su ta žyma.
+
+00:16:06.000 --> 00:16:12.000
+Gidas · Virš laiškų atverk archyvavimo meniu. Apžiūrėkime penkis rodinius iš eilės.
+
+00:16:12.000 --> 00:16:19.000
+Gidas · All Excluding Filed yra kasdienis rodinys be archyvuotų laiškų.
+
+00:16:19.000 --> 00:16:25.000
+Gidas · Filed rodo atidėtus laiškus.
+
+00:16:25.000 --> 00:16:32.000
+Gidas · Štai. Pasirinkta Filed, apačioje sėklų įmonės laiškas.
+
+00:16:32.000 --> 00:16:38.000
+Gidas · Priority Filed tuščias. Naujienlaiškis yra Filed, bet ne čia.
+
+00:16:38.000 --> 00:16:45.000
+Gidas · All Including Filed sujungia įprastus ir archyvuotus laiškus.
+
+00:16:45.000 --> 00:16:53.000
+Gidas · All Including Priority Filed prideda svarbius laiškus. Čia tokių nėra.
+
+00:16:53.000 --> 00:16:59.000
+Gidas · Vienos žymos ieškok žemiau. Štai Newsletters.
+
+00:16:59.000 --> 00:17:05.000
+Mina · Ar galiu parašyti visam orkestrui iš karto?
+
+00:17:05.000 --> 00:17:12.000
+Gidas · Violetinės figūros šalia grotelių atveria Mailing lists.
+
+00:17:12.000 --> 00:17:19.000
+Gidas · Pavadink sąrašą taip, kad rašydamas jį atpažintum.
+
+00:17:19.000 --> 00:17:25.000
+Gidas · Čia Bandstand rehearsal. Prie pavadinimo spausk Add.
+
+00:17:25.000 --> 00:17:32.000
+Gidas · Pasirink ką nors iš Suggestions ir pridėk rodykle dešinėn.
+
+00:17:32.000 --> 00:17:39.000
+Gidas · Dešinėje jau du žmonės. Kairioji rodyklė pašalina pasirinktą narį.
+
+00:17:39.000 --> 00:17:46.000
+Gidas · Spausk OK. Prieš siųsdamas patikrink sąrašo adresus Compose lange.
+
+00:17:46.000 --> 00:17:49.320
+June · Palauk. Kas gros pikolo fleita?
+
+00:17:49.320 --> 00:17:50.780
+Mina · Ką pamiršau?
+
+00:17:50.780 --> 00:17:54.540
+June · Mano draugelį nuo palangės? Jis dalyvavo perklausoje.
+
+00:17:54.540 --> 00:18:00.160
+Mina · Jis kitame sąraše. Daugiausia lukštentos saulėgrąžos.
+
+00:18:06.000 --> 00:18:13.000
+Gidas · Sąrašas skirtas siųsti. Atsakymams tvarkyti naudok siuntėjo žymą.
+
+00:18:13.000 --> 00:18:20.000
+Gidas · Repeticijos grupei suteik atskirą žymą su Filed. Newsletters nekeisk.
+
+00:18:20.000 --> 00:18:27.000
+Gidas · Vokas priklauso šiam siuntėjui. Prieš keisdamas svarbą patikrink žymą ir siuntėjų skaičių.
+
+00:18:27.000 --> 00:18:34.000
+Gidas · Pažiūrėk Priority Filed. Grupės svarbos nekeitėme.
+
+00:18:34.000 --> 00:18:41.000
+Gidas · Vieną laišką išmesk raudona šiukšline jo eilutėje.
+
+00:18:41.000 --> 00:18:48.000
+Gidas · Kairėje patikrink Trash. Tomo laiškų dar reikės.
+
+00:18:48.000 --> 00:18:54.000
+Gidas · Gautų laiškų viršuje du laukai From.
+
+00:18:54.000 --> 00:19:01.000
+Gidas · Pirmasis yra data. Nustatyk laikotarpio pradžią ir pabaigą.
+
+00:19:01.000 --> 00:19:08.000
+Gidas · All time išplečia laikotarpį. Stebėk datas, kai renkamės siuntėją.
+
+00:19:08.000 --> 00:19:15.000
+Gidas · Antrasis From yra siuntėjas. Atverk Anyone ir pasirink Tomo adresą.
+
+00:19:15.000 --> 00:19:22.000
+Gidas · Trys Tomo laiškai. Kairėje pabraukta Search Results ir pažymėta All time.
+
+00:19:22.000 --> 00:19:29.000
+Gidas · Pažymėk Attachment. Lieka tik Bandstand rehearsal su programa.
+
+00:19:29.000 --> 00:19:36.000
+Gidas · Nuimk varnelę. Grįžta visi trys. Šalia Search rašyk rehearsal.
+
+00:19:36.000 --> 00:19:43.000
+Gidas · Spausk Search. Vienas laiškas Search Results. Spausk Inbox originalui patikrinti.
+
+00:19:43.000 --> 00:19:49.000
+Gidas · Štai Bandstand rehearsal pradiniame sąraše. Prisimink temą.
+
+00:19:49.000 --> 00:19:55.100
+Gidas · Pameni dingusią programą? Spausk auksinį raktą po svetainių nuorodomis.
+
+00:19:55.100 --> 00:20:02.000
+Gidas · Po kiekvienu galimu adresu pažymėk Received. Viena paieška apima visas dėžutes.
+
+00:20:02.000 --> 00:20:09.000
+Gidas · Palik pažymėtą tik Minos Received. Į Must have rašyk bandstand.
+
+00:20:09.000 --> 00:20:15.000
+Gidas · Apačioje spausk Search. Prieš keisdamas taisyklę pažiūrėk skaičių.
+
+00:20:15.000 --> 00:20:22.000
+Gidas · Trys rezultatai. Tai pradinis šios dėžutės skaičius.
+
+00:20:22.000 --> 00:20:29.000
+Gidas · Perskaityk tris temas. bandstand, Bandstand postcard ir Bandstand rehearsal.
+
+00:20:29.000 --> 00:20:36.000
+Gidas · Palik bandstand. Viduriniame lauke May have rašyk picnic.
+
+00:20:36.000 --> 00:20:43.000
+Gidas · May have teikia pirmenybę. Pirma picnic atitikmenys, bet lieka visi trys su bandstand.
+
+00:20:43.000 --> 00:20:50.000
+Gidas · Kad matytum skirtumą, pakeisk picnic į waltz ir spausk Search.
+
+00:20:50.000 --> 00:20:56.000
+Gidas · Repeticija pirma. Dabar išvalyk vidurinį lauką.
+
+00:20:56.000 --> 00:21:03.000
+Gidas · Į Must not have rašyk waltz. Repeticija dingsta, kiti du lieka.
+
+00:21:03.000 --> 00:21:09.000
+Gidas · Pradžiai iš naujo rinkis Reset Filter. Patikrink, ar trys laukai tušti.
+
+00:21:09.000 --> 00:21:15.000
+Mina · Orkestras gali gauti programą. Pieštuko pastabos tik man.
+
+00:21:15.000 --> 00:21:22.000
+Gidas · Pasirink, kas matys turinį. Mina kopijos ieško Private Library.
+
+00:21:22.000 --> 00:21:30.000
+Gidas · Dideliam failui tikrink, kas gali atverti bendrinamą kopiją. Gavėjo prieigą išbandyk atskirai.
+
+00:21:30.000 --> 00:21:37.000
+Gidas · Prieš šalindamas iš srauto atverk nuolatinę kopiją ir patikrink, ar ji visa.
+
+00:21:37.000 --> 00:21:44.000
+Gidas · Atskirai patikrink originalą pas teikėją. Vietinis rodinys neparodo, kas ten liko.
+
+00:21:44.000 --> 00:21:51.000
+Gidas · Mina pasilieka originalą. Nieko nebendrinome ir netrynėme.
+
+00:21:51.000 --> 00:21:58.000
+Gidas · Grįžkime prie Bandstand rehearsal. Tomas klausia apie pirmąjį valsą ir garso patikrą.
+
+00:21:58.000 --> 00:22:05.000
+Gidas · Po laišku rask dokumentą. Per Search Results atverk Attachments.
+
+00:22:05.000 --> 00:22:13.000
+Gidas · Optinis ženklų atpažinimas, OCR, paverčia nuskaityto vaizdo žodžius tekstu.
+
+00:22:13.000 --> 00:22:21.000
+Gidas · Gali ieškoti „waltz“, įklijuoti tekstą į rengyklę arba išversti.
+
+00:22:21.000 --> 00:22:29.000
+Gidas · Vien tekstas paprastai užima daug mažiau vietos nei skenas.
+
+00:22:29.000 --> 00:22:36.000
+Gidas · Rinkis PDF tema Bandstand rehearsal. Po File name yra „(no file name)“.
+
+00:22:36.000 --> 00:22:43.000
+Gidas · Spausk View. Aether negali atverti vietinio PDF ir prašo patikrinti, ar siuntimas baigtas.
+
+00:22:43.000 --> 00:22:50.000
+Gidas · Attachments apačioje būsena rodo, kad priedas vietoje nepasiekiamas.
+
+00:22:50.000 --> 00:22:57.000
+Gidas · Create OCR pilkas. Be skeno pirmojo valso laikas lieka paslaptis.
+
+00:22:57.000 --> 00:22:59.320
+June · Apsiaviau laimingus batus.
+
+00:22:59.320 --> 00:23:02.330
+Mina · Žinau, kada išgirsime tave ateinant.
+
+00:23:02.330 --> 00:23:06.000
+Mina · Dešimt minučių prieš pasirodant batams.
+
+00:23:08.000 --> 00:23:15.000
+Gidas · Išvalyk frazių taisykles. Paimsime du laiškus iš ankstesnių aštuonių.
+
+00:23:15.000 --> 00:23:21.000
+Gidas · Pirmasis jau pasirinktas.
+
+00:23:21.000 --> 00:23:28.000
+Gidas · Tikrink temą. Sunday picnic apie termosą ir apklotą.
+
+00:23:28.000 --> 00:23:35.000
+Gidas · Pridėk Bandstand rehearsal. Abi eilutės turi būti mėlynos.
+
+00:23:35.000 --> 00:23:42.000
+Gidas · Apačioje pasirinkti du iš aštuonių. Patikrink prieš sujungdamas.
+
+00:23:42.000 --> 00:23:48.000
+Gidas · Spausk Combine now ir stebėk būseną apačioje.
+
+00:23:48.000 --> 00:23:54.000
+Gidas · Pasiekus šimtą procentų pasirodo PDF ready.
+
+00:23:54.000 --> 00:24:01.000
+Gidas · Rinkis Save combined PDF, nurodyk aplanką ir atverk įrašytą dokumentą.
+
+00:24:01.000 --> 00:24:09.000
+Gidas · Pirmas puslapis, Sunday picnic. Tomas turi termosą. Mina atsineš apklotą.
+
+00:24:09.000 --> 00:24:17.000
+Gidas · Antras puslapis, Bandstand rehearsal. Laiške klausimas. Programa atskirai.
+
+00:24:17.000 --> 00:24:22.140
+June · „Pažadu šįkart krepšyje palikti vietos sumuštiniams.“
+
+00:24:22.140 --> 00:24:26.020
+June · Oi, seneli. Pernai arbatą gėrėme iš dangtelio.
+
+00:24:26.020 --> 00:24:28.550
+Mina · Du puodeliai būtų puiku.
+
+00:24:28.550 --> 00:24:32.470
+June · Palauk. Ar nemačiau šio kvietimo?
+
+00:24:32.470 --> 00:24:37.340
+Mina · Apversk atviruką. Taip, pernai.
+
+00:24:37.340 --> 00:24:41.180
+Mina · Dabar kartu sulig trimis. Pasiruošusi?
+
+00:24:41.180 --> 00:24:43.030
+Mina · Ir vienas…
+
+00:24:43.030 --> 00:24:44.770
+[Zylė sučirškia prieš „du“.]
+
+00:24:44.770 --> 00:24:46.630
+June · Jis mane aplenkė!
+
+00:24:46.630 --> 00:24:49.440
+Mina · Beveik iki dviejų.
+
+00:24:54.000 --> 00:25:00.000
+[Willowbank Park]
+

@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.600
+Guia · On és el programa del concert de diumenge? Te’l van enviar per correu, però a quina adreça?
+
+00:00:06.600 --> 00:00:13.900
+Guia · Entre la parella, la canalla i tu, teniu Gmail, Yahoo, Hotmail i una adreça del proveïdor d’internet.
+
+00:00:13.900 --> 00:00:19.700
+Guia · A baix a la pàgina inicial d’Aether Current, just després de la papallona, prem el sobre blau.
+
+00:00:19.700 --> 00:00:25.400
+Guia · Aquest és el tauler del correu. Al principi és una sala gran i buida.
+
+00:00:25.400 --> 00:00:31.100
+Guia · Conserva les adreces. Connecta un a un els comptes que tens permís per utilitzar.
+
+00:00:31.100 --> 00:00:36.900
+Guia · Així pots cercar el programa en diverses bústies alhora. Vegem com.
+
+00:00:36.900 --> 00:00:42.800
+Guia · Les dreceres de colors obren webs. Per al primer compte, busca la casella buida sota Compose.
+
+00:00:42.800 --> 00:00:48.600
+Guia · Prem la fletxa de la dreta. Tria Add or reconnect email.
+
+00:00:48.600 --> 00:00:54.300
+Guia · A la finestra prem Choose provider. Cerca el teu servei de correu.
+
+00:00:54.300 --> 00:01:01.100
+Guia · Si no hi és, tria Other provider / ISP. De seguida ho veurem amb la Mina.
+
+00:01:01.100 --> 00:01:08.000
+Guia · Segueix només l’exemple del teu tipus de compte. Comencem pel nostre amic Tom.
+
+00:01:08.000 --> 00:01:15.000
+Guia · En Tom tria el seu servei Yahoo Mail. Després veurem què fer si el teu no hi surt.
+
+00:01:15.000 --> 00:01:21.000
+Guia · En Tom necessita dues coses. L’adreça sencera indica a Yahoo de quina bústia es tracta.
+
+00:01:21.000 --> 00:01:28.000
+Guia · La contrasenya d’aplicació dona accés a Aether. Al web en Tom entra com sempre.
+
+00:01:28.000 --> 00:01:35.000
+Guia · A Email address escriu tota l’adreça, també la part després de l’arrova.
+
+00:01:35.000 --> 00:01:42.000
+Guia · Reply name és el nom que veuran els altres. En Tom posa Tom Mercer.
+
+00:01:42.000 --> 00:01:49.000
+Guia · És una etiqueta. Canviar-la no canvia la bústia que obres.
+
+00:01:49.000 --> 00:01:57.000
+Guia · La contrasenya d’aplicació dona accés a la bústia. Tria Create app password.
+
+00:01:57.000 --> 00:02:05.000
+Guia · Entra al web de Yahoo com sempre. Verifica la identitat en privat.
+
+00:02:05.000 --> 00:02:12.000
+Guia · Si els menús han canviat, cerca «contrasenyes d’aplicació» a l’ajuda. Comprova el compte.
+
+00:02:12.000 --> 00:02:20.000
+Guia · A Account Security busca External connections i tria Create app password.
+
+00:02:20.000 --> 00:02:27.000
+Guia · Posa-li Aether per reconèixer-la. Prem Generate password. Mantén la contrasenya en secret.
+
+00:02:27.000 --> 00:02:35.000
+Guia · Enganxa la contrasenya de Yahoo a App password for Aether Current.
+
+00:02:35.000 --> 00:02:42.000
+Guia · Al teu PC decideix si el Windows l’ha de recordar. Tria Connect.
+
+00:02:42.000 --> 00:02:49.000
+Guia · Connect és gris perquè els camps privats són buits. No hem connectat el compte d’en Tom en pantalla.
+
+00:02:49.000 --> 00:02:54.000
+Mina · Em caldrà una altra adreça per a Mailo?
+
+00:02:54.000 --> 00:02:59.000
+Guia · Pots conservar la teva, Mina. Tornem a la llista.
+
+00:02:59.000 --> 00:03:05.000
+Guia · Si el servei no hi surt, tria Other provider / ISP.
+
+00:03:05.000 --> 00:03:13.000
+Guia · Aquest és el formulari de la Mina. També li calen els ajustos d’entrada i sortida del proveïdor.
+
+00:03:13.000 --> 00:03:20.000
+Guia · Fes servir l’adreça completa i el nom que vols mostrar quan responguis.
+
+00:03:20.000 --> 00:03:28.000
+Guia · Email or app password vol dir que el proveïdor decideix quina contrasenya cal.
+
+00:03:28.000 --> 00:03:35.000
+Guia · A Mailo ves a Opcions i Seguretat. Per crear una contrasenya d’aplicació cal verificació en dos passos.
+
+00:03:35.000 --> 00:03:42.000
+Guia · Per als servidors actuals de Mailo, cerca Sincronització a les opcions del correu web.
+
+00:03:42.000 --> 00:03:49.000
+Guia · Compara servidors, ports i seguretat amb les instruccions actuals del proveïdor.
+
+00:03:49.000 --> 00:03:57.000
+Guia · IMAP rep el correu. La Mina fa servir mail.mailo.com, port 993, amb SSL/TLS.
+
+00:03:57.000 --> 00:04:05.000
+Guia · SMTP l’envia. Un altre cop mail.mailo.com, ara amb el port 465 i SSL/TLS.
+
+00:04:05.000 --> 00:04:12.000
+Mina · Ah, els noms coincideixen. M’he de fixar en aquests dos numerets.
+
+00:04:12.000 --> 00:04:20.000
+Guia · Comprova les dues files i prem Connect. Aether prova les dues connexions abans de desar el compte.
+
+00:04:20.000 --> 00:04:28.000
+Guia · Si t’encalles, quin botó és gris i de qui és la pàgina?
+
+00:04:28.000 --> 00:04:36.000
+Guia · Mira el formulari d’en Tom. Hi ha posat el nom. Què hi falta?
+
+00:04:36.000 --> 00:04:44.000
+Guia · L’adreça i la contrasenya d’aplicació encara són buides.
+
+00:04:44.000 --> 00:04:52.000
+Guia · I si el web del proveïdor no et deixa crear una contrasenya d’aplicació?
+
+00:04:52.000 --> 00:05:00.000
+Guia · Pots llegir-hi el correu? Si no, resol això primer amb ells.
+
+00:05:00.000 --> 00:05:08.000
+Guia · Si pots, cerca «aplicacions de correu de tercers» a l’ajuda. Són programes com aquest.
+
+00:05:08.000 --> 00:05:16.000
+Guia · Alguns demanen autoritzar l’aplicació al web. Altres donen una contrasenya a part.
+
+00:05:16.000 --> 00:05:24.000
+Guia · Si falta l’opció, comprova si cal verificació en dos passos, una segona comprovació d’identitat.
+
+00:05:24.000 --> 00:05:32.000
+Guia · És nou el compte? Pregunta si cal esperar. Cada proveïdor té les seves regles.
+
+00:05:32.000 --> 00:05:40.000
+Guia · Yahoo recomana un navegador que faci dies que fas servir per entrar.
+
+00:05:40.000 --> 00:05:48.000
+Guia · A la feina o a l’escola potser l’administrador ha d’autoritzar les aplicacions de correu.
+
+00:05:48.000 --> 00:05:56.000
+Guia · Jo preguntaria si puc usar l’adreça amb una altra aplicació i com iniciar sessió.
+
+00:05:56.000 --> 00:06:04.000
+Guia · Digues quina opció falta. No comparteixis contrasenyes ni codis de verificació.
+
+00:06:04.000 --> 00:06:12.000
+Guia · Quan et connectis, demana a un amic que escrigui. Respon i confirma que ho ha rebut.
+
+00:06:12.000 --> 00:06:20.000
+Guia · Si només arriba la seva carta, revisa la sortida. No toquis l’entrada.
+
+00:06:20.000 --> 00:06:28.000
+Guia · Si només pots enviar, compara l’entrada amb les instruccions del proveïdor.
+
+00:06:28.000 --> 00:06:35.600
+Guia · Afegeix un altre compte al mateix menú sota Compose. Tria l’adreça per canviar de bústia.
+
+00:06:35.600 --> 00:06:42.000
+Guia · Aquesta és l’entrada de la Mina. Busca el missatge d’en Tom amb l’assumpte The Bandstand.
+
+00:06:42.000 --> 00:06:47.120
+Guia · La Mina ha vingut de Nova York a veure el seu amic Tom a l’illa de Vancouver.
+
+00:06:47.120 --> 00:06:52.360
+Guia · Aquesta és la June, la neta d’en Tom, de nou anys. La mare l’ha portada a la sala.
+
+00:06:52.360 --> 00:06:56.680
+Guia · Assaja amb la Mina per al concert de diumenge. La June toca el piano.
+
+00:06:56.680 --> 00:07:02.600
+Guia · A casa, en Tom ha trobat una postal al tamboret del piano i ha escrit a la Mina.
+
+00:07:02.600 --> 00:07:06.380
+June · Escolta això. T’ha escrit l’avi.
+
+00:07:06.380 --> 00:07:10.720
+June · «L’escanejo per al teu àlbum?» Ai, avi.
+
+00:07:10.720 --> 00:07:14.730
+June · Aquesta postal era el punt del meu primer llibre de piano.
+
+00:07:14.730 --> 00:07:17.330
+Mina · Quan vas obrir el llibre per darrera vegada?
+
+00:07:17.330 --> 00:07:20.620
+June · No arribava als pedals.
+
+00:07:20.620 --> 00:07:25.000
+Mina · Mira la bandereta vermella! M’envies la imatge?
+
+00:07:25.000 --> 00:07:31.000
+Guia · Obre un missatge per llegir-lo. Una altra carta d’en Tom sobre l’assaig.
+
+00:07:31.000 --> 00:07:38.000
+Guia · La primera fletxa blava de dalt a la dreta respon al remitent.
+
+00:07:38.000 --> 00:07:45.000
+Guia · Abans d’enviar comprova l’adreça a To. Aquí va en un missatge nou.
+
+00:07:45.000 --> 00:07:51.000
+Guia · A Yahoo en Tom veu la resposta de la Mina. Sí, només la cara de la imatge.
+
+00:07:51.000 --> 00:07:57.000
+Mina · Deixa-hi les vores, d’acord? M’agraden les cantonades gastades.
+
+00:07:57.000 --> 00:08:01.160
+June · Diumenge toco el piano. Practiquem l’entrada un altre cop?
+
+00:08:01.160 --> 00:08:03.520
+Mina · Fins on vaig arribar l’última vegada?
+
+00:08:03.520 --> 00:08:07.640
+June · Vaig entrar quan vas agafar aire abans de començar.
+
+00:08:13.000 --> 00:08:19.000
+Guia · A Correu tria Compose a dalt a l’esquerra.
+
+00:08:19.000 --> 00:08:26.000
+Guia · New message reuneix adreces, assumpte i text.
+
+00:08:26.000 --> 00:08:33.000
+Guia · Comprova primer From. La Mina comença l’assumpte amb Bandstand rehearsal.
+
+00:08:33.000 --> 00:08:40.000
+Guia · Escriu unes paraules. L’esborrany serveix fins i tot sense destinatari.
+
+00:08:40.000 --> 00:08:46.000
+Guia · Tanca la nota a mig fer amb la creu de dalt a la dreta.
+
+00:08:46.000 --> 00:08:52.000
+Guia · Obre Drafts. Hi ha un missatge esperant.
+
+00:08:52.000 --> 00:08:59.000
+Guia · Tria per l’assumpte la nota de l’entrada. Busca la primera línia.
+
+00:08:59.000 --> 00:09:06.000
+Guia · La nota torna a Compose. Encara falta l’adreça d’en Tom per enviar-la.
+
+00:09:06.000 --> 00:09:13.000
+Guia · Al final de To el micròfon obre Audio email.
+
+00:09:13.000 --> 00:09:20.000
+Guia · Es veu la càmera en directe. Hem tapat la imatge per privacitat.
+
+00:09:20.000 --> 00:09:27.000
+Guia · Attach permet deu segons. Aquí s’ha triat Stream audio, que permet un minut.
+
+00:09:27.000 --> 00:09:34.000
+Guia · Per transmetre, el BBS ha d’estar en línia quan arribi el correu. Per comptar, tria Attach.
+
+00:09:34.000 --> 00:09:42.000
+Guia · Prem Record quan vulguis. Deixa passar un temps abans de comptar.
+
+00:09:42.000 --> 00:09:49.000
+Mina · Un… dos… tres. Que bé! He arribat fins a tres.
+
+00:09:49.000 --> 00:09:57.000
+Guia · Abans d’enviar escolta i comprova To. A l’esborrany de la Mina falta l’adreça d’en Tom.
+
+00:09:57.000 --> 00:10:05.000
+Guia · Encara és un esborrany. No hi ha àudio adjunt per reproduir a Aether o Yahoo.
+
+00:10:05.000 --> 00:10:11.000
+Mina · Espera. Tenim públic a l’ampit de la finestra.
+
+00:10:11.000 --> 00:10:18.000
+Guia · Al costat del micròfon prem la càmera per obrir Video email.
+
+00:10:18.000 --> 00:10:24.000
+Guia · La previsualització és sobre Record. A sota hi ha les dues formes d’enviament.
+
+00:10:24.000 --> 00:10:31.000
+Guia · Attach permet adjuntar un vídeo curt de deu segons.
+
+00:10:31.000 --> 00:10:38.000
+Guia · S’ha triat Stream video. La Mina té fins a seixanta segons.
+
+00:10:38.000 --> 00:10:46.000
+Guia · Llegeix l’avís. El BBS ha d’estar en línia quan l’altra persona rebi el correu.
+
+00:10:46.000 --> 00:10:52.000
+Guia · L’escena és preparada. Mira la branca a la finestra de la Mina.
+
+00:10:52.000 --> 00:10:58.010
+[Una mallerenga canta i aixeca el vol.]
+
+00:10:58.010 --> 00:11:00.080
+June · Acaba de fer una reverència?
+
+00:11:00.080 --> 00:11:04.000
+Mina · Sí. Fa un bis a la bardissa.
+
+00:11:07.000 --> 00:11:14.000
+Guia · Atura i revisa el vídeo. Tria la imatge de la targeta abans d’acceptar.
+
+00:11:14.000 --> 00:11:21.000
+Guia · Seguim un altre exemple fins a la bústia de la Mina.
+
+00:11:21.000 --> 00:11:28.000
+Guia · És un adjunt MP4 normal. Busca el requadre de vídeo sota el missatge.
+
+00:11:28.000 --> 00:11:35.000
+Guia · En Tom és a To. La Mina s’ha afegit en còpia oculta, Bcc, per rebre’n una també.
+
+00:11:35.000 --> 00:11:41.000
+Guia · L’avió verd de paper envia el missatge. Comprova la bústia de destí.
+
+00:11:41.000 --> 00:11:48.000
+Guia · Aquesta és la còpia de la Mina. Busca la miniatura sota el missatge.
+
+00:11:48.000 --> 00:11:55.000
+Guia · Prem-la. Aether obre l’MP4 i mostra el vol de la mallerenga.
+
+00:11:55.000 --> 00:12:03.000
+Guia · La Mina ha rebut un fitxer. Al web busca un reproductor, una descàrrega o un enllaç al mateix assumpte.
+
+00:12:03.000 --> 00:12:10.000
+Guia · L’adjunt es reprodueix a Aether. Falta provar Yahoo i la transmissió per separat.
+
+00:12:10.000 --> 00:12:17.000
+Guia · Ara la cara de la imatge. La Mina envia l’escaneig a en Tom i desa una còpia.
+
+00:12:17.000 --> 00:12:23.000
+Guia · Fes servir el clip al costat de To per adjuntar un fitxer normal.
+
+00:12:23.000 --> 00:12:30.000
+Guia · Revisa la miniatura i el nom del fitxer sota la carta abans de prémer Send.
+
+00:12:30.000 --> 00:12:37.000
+Guia · La postal espera l’enviament a Outbox.
+
+00:12:37.000 --> 00:12:44.000
+Guia · Després mira a Sent. Comprova carpeta i assumpte.
+
+00:12:44.000 --> 00:12:50.000
+Guia · A l’altre extrem la Mina obre la còpia a Aether.
+
+00:12:50.000 --> 00:12:57.000
+Guia · Es veu la foto a la carta i la miniatura a la tira d’adjunts.
+
+00:12:57.000 --> 00:13:01.440
+Guia · Clic dret a la miniatura per veure, desar o imprimir.
+
+00:13:01.440 --> 00:13:03.160
+[La postal omple la pantalla.]
+
+00:13:03.160 --> 00:13:04.000
+[Un ànec claca.]
+
+00:13:04.000 --> 00:13:10.000
+Mina · Anirà al meu àlbum al costat dels programes de diumenge.
+
+00:13:10.000 --> 00:13:17.000
+Guia · Els llibres de baix obren la biblioteca. Un Echo desat també permet enviar una imatge.
+
+00:13:17.000 --> 00:13:24.000
+Guia · Comença amb una imatge i un títol. Diguem-ne Willowbank Park.
+
+00:13:24.000 --> 00:13:26.000
+Guia · Aquí hi ha les categories.
+
+00:13:26.000 --> 00:13:28.000
+[Obre Print i després Documents.]
+
+00:13:28.000 --> 00:13:31.000
+[Ves a dalt de tot. L’espiral és «Create Echo».]
+
+00:13:31.000 --> 00:13:38.000
+Guia · A l’esborrany prem l’espiral al costat del clip per buscar una targeta desada.
+
+00:13:38.000 --> 00:13:45.000
+Guia · A Attach Echo from Library tria carpeta a l’esquerra i targeta a la dreta.
+
+00:13:45.000 --> 00:13:52.000
+Guia · Attach és gris perquè no hi ha cap targeta seleccionada. Revisa totes dues abans d’enviar.
+
+00:13:52.000 --> 00:13:59.000
+Guia · Per veure el que ha arribat a la biblioteca obre Incoming Feeds i tria Email.
+
+00:13:59.000 --> 00:14:06.000
+Guia · Fes servir el compte que ha rebut el missatge. Busca la data d’arribada.
+
+00:14:06.000 --> 00:14:13.000
+Guia · Fixa’t en el zero al costat de la Mina. El JPEG és a Correu, però aquí no hi ha targeta per arxivar per data.
+
+00:14:13.000 --> 00:14:20.000
+Guia · Aquí hi ha les dues destinacions. Per desar una targeta busca Move to permanent Library.
+
+00:14:20.000 --> 00:14:27.000
+Guia · La Mina vol la còpia a Private Library. Public Library és per compartir.
+
+00:14:27.000 --> 00:14:34.000
+Guia · Després de moure-la obre la carpeta de destí i comprova la imatge. L’original segueix a Correu.
+
+00:14:34.000 --> 00:14:38.680
+Mina · Parlant de programes… on és el d’aquest diumenge?
+
+00:14:38.680 --> 00:14:42.020
+June · «Aquí tens el programa de diumenge.» On, avi?
+
+00:14:42.020 --> 00:14:43.330
+Mina · Saps què?
+
+00:14:43.330 --> 00:14:46.120
+Mina · Envia’m un mapa per trobar l’anterior.
+
+00:14:54.000 --> 00:14:59.000
+[Capítol 2 · Organitzar la safata d’entrada]
+
+00:14:59.000 --> 00:15:05.000
+Guia · Tornem pel sobre. Ara sabem que la carta és aquí.
+
+00:15:05.000 --> 00:15:12.000
+Guia · La mateixa correspondència. El pícnic, l’assaig i la postal són tres missatges diferents.
+
+00:15:12.000 --> 00:15:18.000
+Mina · Esbrinem quan comença el primer vals.
+
+00:15:18.000 --> 00:15:25.000
+Guia · Donem als butlletins un lloc propi. Aquí una subscripció d’una empresa de llavors.
+
+00:15:25.000 --> 00:15:31.000
+Guia · Busca el coixinet blau a la dreta de la fila del remitent.
+
+00:15:31.000 --> 00:15:38.000
+Guia · S’obre Edit hashtags. Una etiqueta agrupa cartes del mateix remitent.
+
+00:15:38.000 --> 00:15:45.000
+Guia · Escriu Newsletters a dalt a l’esquerra. Prem Add al costat del nom.
+
+00:15:45.000 --> 00:15:52.000
+Guia · La nova etiqueta és a la dreta. La fletxa avall vol dir Filed, arxivat.
+
+00:15:52.000 --> 00:15:59.000
+Guia · El sobre indica Inbox, la fletxa Filed. Mira qui comparteix l’etiqueta abans de canviar-la.
+
+00:15:59.000 --> 00:16:06.000
+Guia · Compte amb la paperera vermella. Pot afectar tots els remitents de l’etiqueta.
+
+00:16:06.000 --> 00:16:12.000
+Guia · Obre el menú d’arxiu sobre els missatges. Vegem les cinc vistes per ordre.
+
+00:16:12.000 --> 00:16:19.000
+Guia · All Excluding Filed és la vista diària sense correu arxivat.
+
+00:16:19.000 --> 00:16:25.000
+Guia · A Filed trobaràs el correu apartat.
+
+00:16:25.000 --> 00:16:32.000
+Guia · Aquí el tens. S’ha triat Filed i a sota surt el butlletí de llavors.
+
+00:16:32.000 --> 00:16:38.000
+Guia · Priority Filed és buit. El butlletí apareix a Filed, però aquí no.
+
+00:16:38.000 --> 00:16:45.000
+Guia · All Including Filed reuneix l’entrada normal i els missatges arxivats.
+
+00:16:45.000 --> 00:16:53.000
+Guia · All Including Priority Filed afegeix el correu prioritari. En aquesta bústia no n’hi ha.
+
+00:16:53.000 --> 00:16:59.000
+Guia · Per veure una sola etiqueta baixa una mica. Aquí tens Newsletters.
+
+00:16:59.000 --> 00:17:05.000
+Mina · Puc escriure a tota la banda alhora?
+
+00:17:05.000 --> 00:17:12.000
+Guia · Les figures morades al costat del coixinet obren Mailing lists.
+
+00:17:12.000 --> 00:17:19.000
+Guia · Dona a la llista un nom que reconeguis quan escriguis.
+
+00:17:19.000 --> 00:17:25.000
+Guia · Aquí és Bandstand rehearsal. Prem Add al costat del nom.
+
+00:17:25.000 --> 00:17:32.000
+Guia · Tria algú a Suggestions i afegeix-lo amb la fletxa dreta.
+
+00:17:32.000 --> 00:17:39.000
+Guia · Ja hi ha dues persones a la dreta. La fletxa esquerra treu el membre seleccionat.
+
+00:17:39.000 --> 00:17:46.000
+Guia · Prem OK. En fer servir la llista a Compose revisa les adreces abans d’enviar.
+
+00:17:46.000 --> 00:17:49.320
+June · Espera. Qui tocarà el flautí?
+
+00:17:49.320 --> 00:17:50.780
+Mina · De qui m’he oblidat?
+
+00:17:50.780 --> 00:17:54.540
+June · Del meu amiguet de la finestra? Va fer la prova.
+
+00:17:54.540 --> 00:18:00.160
+Mina · Ah, és en una altra llista. Sobretot pipes de gira-sol pelades.
+
+00:18:06.000 --> 00:18:13.000
+Guia · La llista serveix per enviar. Per ordenar respostes usa una etiqueta de remitent.
+
+00:18:13.000 --> 00:18:20.000
+Guia · Crea una etiqueta a part per al grup de l’assaig amb Filed. No toquis Newsletters.
+
+00:18:20.000 --> 00:18:27.000
+Guia · El sobre és d’aquest remitent. Comprova l’etiqueta i quants remitents té abans de canviar la prioritat.
+
+00:18:27.000 --> 00:18:34.000
+Guia · Mira el resultat a Priority Filed. No hem canviat la prioritat del grup.
+
+00:18:34.000 --> 00:18:41.000
+Guia · Per llençar un sol missatge fes servir la paperera vermella de la seva fila.
+
+00:18:41.000 --> 00:18:48.000
+Guia · Mira Trash a l’esquerra. Guardem les cartes d’en Tom per després.
+
+00:18:48.000 --> 00:18:54.000
+Guia · A dalt de l’entrada hi ha dos controls From.
+
+00:18:54.000 --> 00:19:01.000
+Guia · El primer és una data. Fixa l’inici i la fi del període.
+
+00:19:01.000 --> 00:19:08.000
+Guia · All time amplia l’interval. Mira les dates quan triem remitent.
+
+00:19:08.000 --> 00:19:15.000
+Guia · El segon From és el remitent. Obre Anyone i tria l’adreça d’en Tom.
+
+00:19:15.000 --> 00:19:22.000
+Guia · Tres cartes d’en Tom. Search Results està subratllat a l’esquerra i All time marcat.
+
+00:19:22.000 --> 00:19:29.000
+Guia · Marca Attachment. Només queda Bandstand rehearsal, la del programa.
+
+00:19:29.000 --> 00:19:36.000
+Guia · Desmarca Attachment. Tornen totes tres. Escriu rehearsal al costat de Search.
+
+00:19:36.000 --> 00:19:43.000
+Guia · Prem Search. Una carta a Search Results. Prem Inbox per veure l’original.
+
+00:19:43.000 --> 00:19:49.000
+Guia · Aquí tens Bandstand rehearsal a la llista original. Recorda l’assumpte.
+
+00:19:49.000 --> 00:19:55.100
+Guia · Recordes el programa perdut? Prem la clau daurada sota les dreceres web.
+
+00:19:55.100 --> 00:20:02.000
+Guia · Marca Received sota cada adreça possible. Una cerca cobreix totes aquestes bústies.
+
+00:20:02.000 --> 00:20:09.000
+Guia · Aquí deixa marcat només Received de la Mina. Escriu bandstand a Must have.
+
+00:20:09.000 --> 00:20:15.000
+Guia · Prem Search a baix. Mira la xifra abans de canviar la regla.
+
+00:20:15.000 --> 00:20:22.000
+Guia · Tres resultats. És la xifra inicial d’aquesta bústia.
+
+00:20:22.000 --> 00:20:29.000
+Guia · Llegeix els tres assumptes. Són bandstand, Bandstand postcard i Bandstand rehearsal.
+
+00:20:29.000 --> 00:20:36.000
+Guia · Deixa bandstand on és. A May have, al mig, escriu picnic.
+
+00:20:36.000 --> 00:20:43.000
+Guia · May have dona preferència. Els de picnic van primer, però queden tots tres de bandstand.
+
+00:20:43.000 --> 00:20:50.000
+Guia · Per veure el canvi substitueix picnic per waltz i prem Search.
+
+00:20:50.000 --> 00:20:56.000
+Guia · L’assaig passa al davant. Buida el camp central.
+
+00:20:56.000 --> 00:21:03.000
+Guia · Posa waltz a Must not have. Desapareix l’assaig i queden els altres dos.
+
+00:21:03.000 --> 00:21:09.000
+Guia · Per tornar a començar tria Reset Filter. Comprova que els tres camps siguin buits.
+
+00:21:09.000 --> 00:21:15.000
+Mina · La banda pot tenir el programa. Les notes a llapis són només per a mi.
+
+00:21:15.000 --> 00:21:22.000
+Guia · Tria qui veurà l’element. La Mina busca la còpia a Private Library.
+
+00:21:22.000 --> 00:21:30.000
+Guia · Si és gran, mira qui pot obrir la còpia compartida. Prova a part l’accés del destinatari.
+
+00:21:30.000 --> 00:21:37.000
+Guia · Abans de treure un element del canal obre la còpia permanent i comprova que sigui completa.
+
+00:21:37.000 --> 00:21:44.000
+Guia · Comprova l’original al proveïdor. La vista local no indica què hi queda.
+
+00:21:44.000 --> 00:21:51.000
+Guia · La Mina conserva la postal original. No hem compartit ni esborrat res.
+
+00:21:51.000 --> 00:21:58.000
+Guia · Tornem a Bandstand rehearsal. En Tom pregunta pel primer vals i la prova de so.
+
+00:21:58.000 --> 00:22:05.000
+Guia · Busca el document sota la carta. A Search Results obre Attachments.
+
+00:22:05.000 --> 00:22:13.000
+Guia · El reconeixement òptic de caràcters, OCR, converteix les paraules d’una imatge escanejada en text.
+
+00:22:13.000 --> 00:22:21.000
+Guia · Pots cercar «waltz», enganxar el text en un editor o traduir-lo.
+
+00:22:21.000 --> 00:22:29.000
+Guia · Si deses només el text sol ocupar molt menys que l’escaneig.
+
+00:22:29.000 --> 00:22:36.000
+Guia · Tria el PDF amb l’assumpte Bandstand rehearsal. A File name diu «(no file name)».
+
+00:22:36.000 --> 00:22:43.000
+Guia · Prem View. Aether no pot obrir el PDF local i demana comprovar si ha acabat la descàrrega.
+
+00:22:43.000 --> 00:22:50.000
+Guia · A Attachments l’estat de baix indica que l’adjunt no està disponible localment.
+
+00:22:50.000 --> 00:22:57.000
+Guia · Create OCR és gris. Sense obrir l’escaneig l’hora del primer vals segueix sent un misteri.
+
+00:22:57.000 --> 00:22:59.320
+June · Porto les botes de la sort.
+
+00:22:59.320 --> 00:23:02.330
+Mina · Jo sí que sé quan et sentirem venir.
+
+00:23:02.330 --> 00:23:06.000
+Mina · Uns deu minuts abans que arribin aquestes botes.
+
+00:23:08.000 --> 00:23:15.000
+Guia · Esborra les regles de text. Farem servir dues cartes d’un grup anterior de vuit.
+
+00:23:15.000 --> 00:23:21.000
+Guia · La primera ja està seleccionada.
+
+00:23:21.000 --> 00:23:28.000
+Guia · Comprova l’assumpte. Sunday picnic parla del termos i la manta.
+
+00:23:28.000 --> 00:23:35.000
+Guia · Afegeix Bandstand rehearsal a la selecció. Les dues files han de quedar blaves.
+
+00:23:35.000 --> 00:23:42.000
+Guia · A baix diu dues de vuit seleccionades. Comprova-ho abans de combinar.
+
+00:23:42.000 --> 00:23:48.000
+Guia · Prem Combine now i observa l’estat a baix.
+
+00:23:48.000 --> 00:23:54.000
+Guia · Al cent per cent canvia a PDF ready.
+
+00:23:54.000 --> 00:24:01.000
+Guia · Fes servir Save combined PDF, tria una carpeta i obre el document desat.
+
+00:24:01.000 --> 00:24:09.000
+Guia · Primera pàgina, Sunday picnic. En Tom té el termos. La Mina porta la manta.
+
+00:24:09.000 --> 00:24:17.000
+Guia · Segona pàgina, Bandstand rehearsal. La carta fa una pregunta. El programa va a part.
+
+00:24:17.000 --> 00:24:22.140
+June · «Aquest cop prometo deixar lloc al cistell per als entrepans.»
+
+00:24:22.140 --> 00:24:26.020
+June · Ai, avi. L’any passat vam beure te amb la tapa.
+
+00:24:26.020 --> 00:24:28.550
+Mina · Dues tasses serien un detall.
+
+00:24:28.550 --> 00:24:32.470
+June · Espera. No he vist abans aquesta invitació?
+
+00:24:32.470 --> 00:24:37.340
+Mina · Gira la postal. Sí, l’any passat.
+
+00:24:37.340 --> 00:24:41.180
+Mina · Ara juntes a la de tres. A punt?
+
+00:24:41.180 --> 00:24:43.030
+Mina · I un…
+
+00:24:43.030 --> 00:24:44.770
+[La mallerenga piula abans del «dos».]
+
+00:24:44.770 --> 00:24:46.630
+June · M’ha guanyat!
+
+00:24:46.630 --> 00:24:49.440
+Mina · Gairebé arribem al dos.
+
+00:24:54.000 --> 00:25:00.000
+[Willowbank Park]
+
